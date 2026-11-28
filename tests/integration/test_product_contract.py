@@ -90,6 +90,10 @@ def _bazi_covered(chart) -> set[str]:
         cov.add("bz.hidden_stems")
     if chart.element_count8:
         cov |= {"bz.elements.count8", "bz.elements.weighted", "bz.elements.hidden_only"}
+    if chart.ten_gods:
+        cov.add("bz.ten_gods")
+    if chart.month_command:
+        cov.add("bz.month_command")
     cov |= {f"bz.{k}" for k in chart.not_computed}
     return cov
 

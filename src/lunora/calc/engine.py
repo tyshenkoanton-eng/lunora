@@ -34,6 +34,7 @@ from lunora.calc.types import (
     NumerologyChart,
     PlanetPosition,
     PythagorasSquare,
+    TenGod,
     VedicChart,
     WesternChart,
 )
@@ -346,13 +347,21 @@ def _chinese(moment: ResolvedMoment, data: BirthData) -> ChineseChart:
     ]
     bal = bazi_engine.element_balance(ch)
     count8, weighted, hidden_only = bal if bal is not None else ({}, {}, [])
+    ten_gods = [
+        TenGod(position=r.detail["position"], source=r.detail["source"],
+               stem=r.detail["stem"], god=r.value, weight=r.detail.get("weight"))
+        for r in sig if r.rule.id == "bz.ten_gods" and r.is_computed
+    ]
+    month_command = next(
+        (r.value for r in sig if r.rule.id == "bz.month_command" and r.is_computed), "")
 
     return ChineseChart(
         year_pillar=year, month_pillar=month, day_pillar=day, hour_pillar=hour,
         day_master=day_master, day_master_element=day_master_element,
         day_master_yin_yang=day_master_yin_yang, year_animal=_ANIMALS[ch.year.branch],
         visible_stem_counts=counts, hidden_stems=hidden, element_count8=count8,
-        element_weighted=weighted, elements_hidden_only=hidden_only, dayun=dayun,
+        element_weighted=weighted, elements_hidden_only=hidden_only,
+        ten_gods=ten_gods, month_command=month_command, dayun=dayun,
         dayun_not_computed=ch.dayun_not_computed, pillars_not_computed=pillars_nc,
         not_computed=nc,
     )
