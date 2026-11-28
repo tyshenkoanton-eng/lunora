@@ -204,6 +204,8 @@ def _vedic(moment: ResolvedMoment, data: BirthData) -> VedicChart:
     nc: dict[str, str] = {}
 
     rashi_rows = [x for x in rows if x.rule.id == "v.rashi"]
+    dig = {r.detail["body"]: r.value
+           for r in rows if r.rule.id == "v.dignity" and r.is_computed}
     planets: list[PlanetPosition] = []
     nakshatra = None
     lagna_sign = lagna_stab = None
@@ -227,6 +229,7 @@ def _vedic(moment: ResolvedMoment, data: BirthData) -> VedicChart:
             degree_in_sign=round(d["longitude"] % 30.0, 4), house=d["bhava"],
             stability=tag, values=values, near_boundary=(r.stability == "range"),
             navamsa=d["navamsa"], dashamsa=d["dashamsa"], retrograde=bool(d["retrograde"]),
+            dignity=dig.get(body),
         ))
         if body == "Чандра":
             nsig = lambda dt: vedic_engine.NAKSHATRAS[  # noqa: E731

@@ -74,6 +74,7 @@ class PlanetPosition:
     navamsa: str | None = None  # D9 (веда, §4.4)
     dashamsa: str | None = None  # D10 (веда, §4.4)
     retrograde: bool = False
+    dignity: str | None = None  # веда §4.5: класс достоинства грахи (exalted/own/… или дружба)
 
 
 @dataclass
