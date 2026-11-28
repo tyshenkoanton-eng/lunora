@@ -6,8 +6,9 @@
   «пять крыс» (五鼠遁, §5.5);
 - да-юнь — направление по секте и полу, Δ до/от цзе, возраст входа «три дня — год» (§5.10).
 
-Scope S2b — только столпы и да-юнь. Скрытые стволы (§5.6), баланс стихий (§5.7), десять богов
-(§5.8), сила господина дня (§5.11), юншэнь (§5.12) — S4 (`known_gap`): в каноне порогов нет,
+Scope S2b — столпы и да-юнь. S4-2b добавил скрытые стволы (§5.6, `bz.hidden_stems`) и баланс
+стихий (§5.7: `bz.elements.count8`/`weighted`/`hidden_only`). Десять богов (§5.8), сила
+господина дня (§5.11), юншэнь (§5.12) — по-прежнему S4 (`known_gap`): в каноне порогов нет,
 правила авторские. Движок НЕ импортирует оракулы (cnlunar, lunar-python) — ADR-001.
 """
 
@@ -34,8 +35,38 @@ LICHUN_LON = 315.0  # 立春 ли-чунь — долгота Солнца, на
 JIE_STEP = 30.0
 
 
+# §5.6 — скрытые стволы (藏干): ветвь → стволы (本气 главный, 中气 средний, 余气 остаточный).
+# Состав — Юань Хай Цзы Пин / Сань Мин Тун Хуэй. Индексы стволов по `STEMS`.
+HIDDEN_STEMS: dict[int, tuple[int, ...]] = {
+    0: (9,),         # 子 → 癸
+    1: (5, 9, 7),    # 丑 → 己 癸 辛
+    2: (0, 2, 4),    # 寅 → 甲 丙 戊
+    3: (1,),         # 卯 → 乙
+    4: (4, 1, 9),    # 辰 → 戊 乙 癸
+    5: (2, 6, 4),    # 巳 → 丙 庚 戊
+    6: (3, 5),       # 午 → 丁 己
+    7: (5, 3, 1),    # 未 → 己 丁 乙
+    8: (6, 8, 4),    # 申 → 庚 壬 戊
+    9: (7,),         # 酉 → 辛
+    10: (4, 7, 3),   # 戌 → 戊 辛 丁
+    11: (8, 0),      # 亥 → 壬 甲
+}
+# §5.6 — веса по числу стволов в ветви (авторское правило Луноры; в каноне весов нет).
+HIDDEN_WEIGHTS: dict[int, tuple[float, ...]] = {
+    1: (1.0,),
+    2: (0.7, 0.3),
+    3: (0.6, 0.3, 0.1),
+}
+
+
 def _rule(name: str) -> Rule:
     return Rule(f"bz.{name}", RULES_VERSION)
+
+
+def hidden_stems(branch: int) -> tuple[tuple[int, float], ...]:
+    """§5.6: скрытые стволы ветви как пары (индекс ствола, вес). Главный ствол первый."""
+    stems = HIDDEN_STEMS[branch % 12]
+    return tuple(zip(stems, HIDDEN_WEIGHTS[len(stems)], strict=True))
 
 
 def stem_element(stem: int) -> str:
@@ -239,6 +270,28 @@ def snapshot(chart: BaziChart) -> dict:
     return out
 
 
+def element_balance(
+    chart: BaziChart,
+) -> tuple[dict[str, int], dict[str, float], list[str]] | None:
+    """§5.7: (`count8`, `weighted`, `hidden_only`) по четырём столпам. `None` — нет полного
+    времени (день/час), сумма «8» не собирается. `count8` — 4 ствола + 4 ветви по главному ци;
+    `weighted` — стволы ×1,0 + ветви раздают 1,0 скрытым по весам §5.6; `hidden_only` — стихии
+    с нулём в `count8`, но присутствующие в скрытых стволах."""
+    if chart.day is None or chart.hour is None:
+        return None
+    count8 = {e: 0 for e in ELEMENTS}
+    weighted = {e: 0.0 for e in ELEMENTS}
+    for p in (chart.year, chart.month, chart.day, chart.hour):
+        count8[stem_element(p.stem)] += 1
+        weighted[stem_element(p.stem)] += 1.0
+        count8[stem_element(HIDDEN_STEMS[p.branch][0])] += 1  # ветвь по главному ци
+        for s, w in hidden_stems(p.branch):
+            weighted[stem_element(s)] += w
+    weighted = {e: round(v, 4) for e, v in weighted.items()}
+    hidden_only = [e for e in ELEMENTS if count8[e] == 0 and weighted[e] > 0]
+    return count8, weighted, hidden_only
+
+
 def signals(chart: BaziChart) -> list[Result]:
     """Минимальный контракт (решение Антона №5): каждый столп; да-юнь или not_computed."""
     rows: list[Result] = []
@@ -260,6 +313,33 @@ def signals(chart: BaziChart) -> list[Result]:
                 _rule(key), pv.name, stability=chart.stability,
                 stem=STEMS[pv.stem], branch=BRANCHES[pv.branch], element=pv.element,
             ))
+    # §5.6 скрытые стволы каждой присутствующей ветви (день/час — not_computed без времени)
+    for key, pv in (("year", chart.year), ("month", chart.month),
+                    ("day", chart.day), ("hour", chart.hour)):
+        if pv is None:
+            rows.append(Result.missing(_rule("hidden_stems"), "no_birth_time",
+                                       stability=chart.stability, pillar=key))
+            continue
+        hs = hidden_stems(pv.branch)
+        rows.append(Result.computed(
+            _rule("hidden_stems"), "".join(STEMS[s] for s, _ in hs),
+            stability=chart.stability, pillar=key, branch=BRANCHES[pv.branch],
+            stems=[{"stem": STEMS[s], "element": stem_element(s), "weight": w,
+                    "yang": stem_is_yang(s)} for s, w in hs],
+        ))
+    # §5.7 баланс стихий (нужны все четыре столпа, иначе not_computed)
+    bal = element_balance(chart)
+    if bal is None:
+        for rid in ("elements.count8", "elements.weighted", "elements.hidden_only"):
+            rows.append(Result.missing(_rule(rid), "no_birth_time", stability=chart.stability))
+    else:
+        count8, weighted, hidden_only = bal
+        rows.append(Result.computed(_rule("elements.count8"), count8, stability=chart.stability))
+        rows.append(Result.computed(_rule("elements.weighted"), weighted,
+                                    stability=chart.stability))
+        rows.append(Result.computed(_rule("elements.hidden_only"), hidden_only,
+                                    stability=chart.stability))
+
     if chart.dayun is not None:
         d = chart.dayun
         rows.append(Result.computed(

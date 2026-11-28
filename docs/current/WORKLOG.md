@@ -346,3 +346,11 @@
 - Обратная совместимость: сигналов достоинства нет → прежний дефолт (тесты S4-1 зелёные).
 - Тесты +5 в `test_interpret_western_builder.py` (ресурс/дебилитация/перегрин/range/без-сигнала). 46 зелёных в связке builder+dignity+model.
 - **S4-2a (шаги 1–3) готов → собираю PR.** Прогоняю `make verify`+`make slice-check`.
+
+### S4-2b — скрытые стволы (§5.6) + баланс стихий (§5.7) (2026-11-28)
+- `bazi.py`: таблица `HIDDEN_STEMS` (12 ветвей, состав Юань Хай Цзы Пин/Сань Мин Тун Хуэй) + `HIDDEN_WEIGHTS` (1,0 / 0,7·0,3 / 0,6·0,3·0,1 — авторское) + `hidden_stems(branch)`. `element_balance()` → (count8, weighted, hidden_only); нужны все 4 столпа, иначе None.
+- Сигналы: `bz.hidden_stems` на каждую ветвь (день/час — not_computed без времени), `bz.elements.count8`/`weighted`/`hidden_only` (целиком not_computed без полного времени).
+- **Golden GB-14 (карта A):** count8 1/0/5/0/2, weighted 1,7/0,3/3,8/0,1/2,1 — совпало до цифры; hidden_only = Металл+Огонь (0 в count8, есть в скрытых).
+- Продукт `ChineseChart`: `hidden_stems`, `element_count8`, `element_weighted`, `elements_hidden_only`; `_chinese()` собирает из сигналов (signals() один раз). Контракт `_bazi_covered` покрывает новые сигналы.
+- Тесты `test_bazi_hidden_stems.py` (32): состав 12 ветвей, веса+сумма=1, GB-14, сигналы, no-time. Контракт+golden+serialize зелёные (65).
+- **Сила господина дня (§5.11)** — в этот под-слайс НЕ вошла: ждёт эталон Антона (калькулятор «сильный/слабый» на картах A–E). Скрытые стволы — фундамент для неё.
