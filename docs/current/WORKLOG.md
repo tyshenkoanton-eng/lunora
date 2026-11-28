@@ -296,3 +296,22 @@
 - **Микрорешение:** sed по кавыченным токенам знаков (`"Aries"`→`"Овен"`), чтобы не задеть примеры в docstring (там гильеметы).
 - **Проверки:** `make verify` — ruff + 1042 passed + docs_discipline OK; `make slice-check` — golden_audit OK (active 158), payments 44 passed.
 - **Следующий шаг:** PR S4-0 в main; затем S4-1 (контракт Evidence→Claim, западный первым).
+
+## 2026-11-28 — G17-S4-1, шаг 0: метод наполнения таблицы трактовок в план
+- **Сделал:** PR #27 (S4-0) смержен Антоном (squash afbea34). Ветка пересобрана от main (merge main в ветку, merge-base сдвинут — следующий PR будет чистым на S4-1). В `G17-S4-план.md` §S4-1 добавлен метод наполнения таблицы трактовок (решение Антона 2026-11-28): 2–3 варианта справочников на школу из открытых источников/покупки → на каждую ячейку выводим СВОЙ текст; чужой текст дословно в репо не тащим (авторское право), только синтез; провенанс источников как с golden/вендорингом, лицензии проверять. S4-0 отмечен закрытым.
+- **Следующий шаг:** S4-1 код — контракт Evidence→Claim (dataclass-слой), западный движок первым, тесты-первыми на golden-картах A/D. Отдельный PR от main.
+- **Проверки:** план — текст; `docs_discipline` прогоню с кодом S4-1.
+
+## 2026-11-28 — G17-S4-1, шаг 1: контракт Evidence → Claim (тест-первым)
+- **Сделал:** `src/lunora/interpret/model.py` — минимальное верное подмножество data-model §2–3: `Evidence` (signal_refs, semantic_axis, axis_effect [supports/weakens/contextualizes/activates], relation_effect [modifies/cancels] с инвариантом §116 «relation_effect→target_refs непустой», strength, explain_short) и `Claim` (proposition/mechanism раздельно, claim_class, valence, evidence_refs, `Confidence`{data/calc/interpretation} — три вида, НЕ одно число, method_consensus отделён от confidence, salience). Домены значений — frozenset-гарды в `__post_init__`.
+- **Тесты (раньше кода):** `tests/test_interpret_model.py` (11) — валидные конструкции + отбивка неизвестных enum + инвариант §116 + «claim без evidence недопустим».
+- **Scope:** только контракт; полный набор полей (semantic_coordinates, surface_policy, CellBundle) — в S4-3 по мере надобности, не раньше.
+- **Следующий шаг:** шаг 2 — western-builder `evidence(signals)`/`claims(evidence)`: положения планет (planets.py) → Claim.proposition, позиционные сигналы → Evidence; golden на картах A/D.
+- **Проверки:** `pytest tests/test_interpret_model.py` 11 passed; ruff зелёный.
+
+## 2026-11-28 — G17-S4-1, шаг 2: western-builder signals → Evidence → Claim
+- **Сделал:** `src/lunora/interpret/western_builder.py` — личные планеты (Солнце/Луна/Меркурий/Венера/Марс): позиционный сигнал → структурный `Evidence` (смысловая ось планеты, axis_effect=supports, strength=major), и `Claim` с `proposition` из таблицы трактовок `planets.py`, claim_class по планете, confidence.calculation по stability знака, consensus=established. Положение без текста Claim не даёт (смысл не выдумываем).
+- **Тесты (раньше кода):** `tests/test_interpret_western_builder.py` (5) — покрытие только личных планет, перенос трактовки и класса в Claim, ссылки claim→evidence, нет текста→нет claim, и СКВОЗНЯК на реальных эфемеридах (`resolve_moment`→`we.chart`→`signals`→Evidence→Claim, 5 и 5).
+- **Мост (явно в docstring):** `proposition` пока = текст прототипа из `planets.py`; по методу Антона смысл ячеек собирается из 2–3 источников своим текстом и подключается через ту же `planets.py` в S4-3. Аспекты/дома/высшие/веса Лилли — S4-2/S4-3.
+- **Следующий шаг:** `make verify`/`slice-check`, затем PR по S4-1.
+- **Проверки:** `pytest tests/test_interpret_*` зелёные (model 11 + builder 5); ruff зелёный.
