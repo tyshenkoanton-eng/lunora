@@ -62,111 +62,54 @@ PII_PATTERNS = {
 
 # ── Карта: градусы, знаки, дома и тексты интерпретаций ─────────────────────
 
+# Форма карты — как её отдаёт `chart_to_dict(FullChart)` (data-model v3, calc/types.py):
+# западные планеты — СПИСОК `PlanetPosition`, где `name` кириллическое («Солнце»), а
+# `sign` — английский код движка («Leo»); Ба-Цзы — `ChineseChart` с `year_animal` и
+# `day_master_element`; нумерология — `NumerologyChart` с `life_path`.
+def _planet(name, sign, lon, deg, house, retro=False):
+    return {
+        "name": name, "longitude": lon, "sign": sign, "degree_in_sign": deg,
+        "house": house, "house_whole": house, "stability": "stable",
+        "retrograde": retro, "values": None,
+    }
+
+
 CLEAN_CHART = {
     "western": {
         "planets": [
-            {
-                "name": "Sun",
-                "longitude": 15.2,
-                "sign": "Aries",
-                "degree_in_sign": 15.2,
-                "house": 11,
-                "stability": "stable",
-            },
-            {
-                "name": "Moon",
-                "longitude": 223.42,
-                "sign": "Scorpio",
-                "degree_in_sign": 13.42,
-                "house": 3,
-                "stability": "stable",
-            },
-            {
-                "name": "Venus",
-                "longitude": 310.1,
-                "sign": "Aquarius",
-                "degree_in_sign": 10.1,
-                "house": 7,
-                "stability": "stable",
-            },
-            {
-                "name": "Mercury",
-                "longitude": 118.0,
-                "sign": "Scorpio",
-                "degree_in_sign": 28.0,
-                "house": 3,
-                "stability": "stable",
-            },
-            {
-                "name": "Mars",
-                "longitude": 45.0,
-                "sign": "Taurus",
-                "degree_in_sign": 15.0,
-                "house": 2,
-                "stability": "stable",
-            },
-            {
-                "name": "Jupiter",
-                "longitude": 210.0,
-                "sign": "Libra",
-                "degree_in_sign": 0.5,
-                "house": 9,
-                "stability": "stable",
-            },
-            {
-                "name": "Saturn",
-                "longitude": 288.0,
-                "sign": "Capricorn",
-                "degree_in_sign": 18.0,
-                "house": 5,
-                "stability": "stable",
-            },
+            _planet("Солнце", "Овен", 15.2, 15.2, 11),
+            _planet("Луна", "Скорпион", 223.42, 13.42, 3),
+            _planet("Меркурий", "Скорпион", 118.0, 28.0, 3),
+            _planet("Венера", "Водолей", 310.1, 10.1, 7),
+            _planet("Марс", "Телец", 45.0, 15.0, 2),
+            # высшие тела без текста интерпретации — блоки отбрасываются сборкой
+            _planet("Юпитер", "Весы", 210.0, 0.5, 9),
+            _planet("Сатурн", "Козерог", 288.0, 18.0, 5),
         ],
         "aspects": [
-            {
-                "planet1": "Mars",
-                "planet2": "Venus",
-                "aspect_type": "соединение",
-                "angle": 0.0,
-                "orb": 1.1,
-            },
-            {
-                "planet1": "Sun",
-                "planet2": "Jupiter",
-                "aspect_type": "квадрат",
-                "angle": 90.0,
-                "orb": 2.4,
-            },
+            {"planet1": "Марс", "planet2": "Венера", "aspect_type": "соединение",
+             "angle": 0.0, "orb": 1.1},
         ],
+        "asc": {"sign": "Рак", "longitude": 100.0},
+        "mc": {"sign": "Овен", "longitude": 10.0},
     },
     "vedic": {
         "planets": [
-            {"name": "Moon", "sign": "Scorpio", "degree_in_sign": 13.42},
-            {"name": "Sun", "sign": "Aries", "degree_in_sign": 15.2},
+            {"name": "Луна", "sign": "Скорпион", "degree_in_sign": 13.42},
+            {"name": "Солнце", "sign": "Овен", "degree_in_sign": 15.2},
         ],
         "moon_nakshatra": {"name": "Пурва Пудар", "pada": 2, "lord": "Дхарма"},
-        "dasha_periods": [
-            {"planet": "Moon", "start_year": 2016.0, "end_year": 2026.0, "years": 10.0},
-            {"planet": "Mars", "start_year": 2026.0, "end_year": 2036.0, "years": 10.0},
-        ],
     },
     "chinese": {
-        "year_pillar": {
-            "stem": "Динь",
-            "branch": "Хай",
-            "element": "Вода",
-            "yin_yang": "ян",
-        },
-        "day_master": "Гэнь",
+        "year_pillar": {"stem": "Динь", "branch": "Хай", "element": "Вода", "yin_yang": "ян"},
+        "day_master": "Гэн",
         "day_master_element": "Дерево",
-        "day_master_yin_yang": "инь",
+        "day_master_yin_yang": "ян",
         "year_animal": "Крыса",
-        "visible_stem_counts": {"Динь": 2, "Гэнь": 1},
     },
     "numerology": {
         "life_path": 7,
         "birthday_number": 23,
-        "pythagoras": {"cells": {1: 3, 2: 2, 3: 4}, "working_numbers": [1, 2, 3, 4]},
     },
 }
 
@@ -328,7 +271,7 @@ class TestPortraitPackagePrivacy:
         chart["western"]["planets"][0]["text"] = PII_FULL_NAME
         package = portrait_package(chart)
         assert find_personal_data(package) == []
-        assert PLANET_INTERPRETATIONS["Sun"]["Aries"] in user_prompt(package)
+        assert PLANET_INTERPRETATIONS["Солнце"]["Овен"] in user_prompt(package)
 
     @pytest.mark.parametrize("field", ["name", "sign"])
     def test_unknown_planet_position_drops_block_and_keeps_pii_out(self, field):
@@ -384,7 +327,7 @@ class TestPortraitPackageContent:
             planet["name"]: planet["sign"]
             for planet in CLEAN_CHART["western"]["planets"]
         }
-        for planet in ("Sun", "Moon", "Venus", "Mercury", "Mars"):
+        for planet in ("Солнце", "Луна", "Венера", "Меркурий", "Марс"):
             assert PLANET_INTERPRETATIONS[planet][signs[planet]] in prompt
 
     def test_package_contains_zodiac_and_numerology(self):
