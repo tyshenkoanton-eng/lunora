@@ -63,6 +63,8 @@ def _vedic_covered(chart) -> set[str]:
         cov.add("v.rashi")
     if chart.active_maha is not None or "dasha.vimshottari" in chart.not_computed:
         cov.add("v.dasha.vimshottari")
+    if any(p.dignity for p in chart.planets):
+        cov.add("v.dignity")
     cov |= {f"v.{k}" for k in chart.not_computed}
     return cov
 

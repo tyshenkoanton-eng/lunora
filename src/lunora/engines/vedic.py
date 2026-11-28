@@ -8,7 +8,9 @@
 
 Scope S2d — раши, лагна, бхавы (§4.1); накшатры и пады (§4.2); Вимшоттари-даша (§4.3, длина
 года Y=365,25 сут — рабочее значение, даты `can_vote: false`, продукт до года); варги D1/D9/D10
-(§4.4). Достоинства, Жребий/каракамша, сад-сати, шад-бала, остальные варги — S4 (`out_of_v1`).
+(§4.4). S4-2 добавил достоинства граха (§4.5, `v.dignity`: экзальтация/мулатрикона/своя раши/
+дебилитация + пятеричная дружба). Жребий/каракамша, сад-сати, шад-бала, сожжение, аспекты,
+остальные варги — по-прежнему S4 (`out_of_v1`/`known_gap`).
 AGPL-оракулы (PyJHora) НИКОГДА в рантайм — только внешний эталон (ADR-001).
 """
 
@@ -55,6 +57,88 @@ DASHA_YEAR_DAYS = 365.25  # Y, рабочее (§4.3); JH — true sidereal sola
 NAK_ARC = 360.0 / 27.0  # 13°20′
 PADA_ARC = NAK_ARC / 4.0  # 3°20′
 BOUNDARY_RANGE_DEG = 0.05  # у границы раши/накшатры (< 3′) — stability `range` (чувств. §4.3)
+
+# §4.5 — достоинства граха (БПХС). Экзальтация/дебилитация — на весь знак; мулатрикона — с
+# градусным диапазоном; своя раши выводится из RASHI_LORDS. Класс по первому совпавшему:
+# exalted → moolatrikona → own → debilitated → иначе пятеричная дружба к управителю знака.
+EXALTATION: dict[str, str] = {
+    "Сурья": "Меша", "Чандра": "Вришабха", "Мангала": "Макара", "Будха": "Канья",
+    "Гуру": "Карка", "Шукра": "Мина", "Шани": "Тула",
+}
+DEBILITATION: dict[str, str] = {
+    "Сурья": "Тула", "Чандра": "Вришчика", "Мангала": "Карка", "Будха": "Мина",
+    "Гуру": "Макара", "Шукра": "Канья", "Шани": "Меша",
+}
+# мулатрикона: знак и диапазон градусов [начало, конец) внутри знака.
+MOOLATRIKONA: dict[str, tuple[str, float, float]] = {
+    "Сурья": ("Симха", 0.0, 20.0), "Чандра": ("Вришабха", 3.0, 30.0),
+    "Мангала": ("Меша", 0.0, 12.0), "Будха": ("Канья", 15.0, 20.0),
+    "Гуру": ("Дхану", 0.0, 10.0), "Шукра": ("Тула", 0.0, 15.0),
+    "Шани": ("Кумбха", 0.0, 20.0),
+}
+GRAHAS_CLASSICAL = frozenset(ru for _, ru in _GRAHA_NAMES)
+
+# §4.5 — природная (найсаргика) дружба: друзья / враги; остальные классические — нейтральны.
+NATURAL_FRIENDS: dict[str, frozenset[str]] = {
+    "Сурья": frozenset({"Чандра", "Мангала", "Гуру"}),
+    "Чандра": frozenset({"Сурья", "Будха"}),
+    "Мангала": frozenset({"Сурья", "Чандра", "Гуру"}),
+    "Будха": frozenset({"Сурья", "Шукра"}),
+    "Гуру": frozenset({"Сурья", "Чандра", "Мангала"}),
+    "Шукра": frozenset({"Будха", "Шани"}),
+    "Шани": frozenset({"Будха", "Шукра"}),
+}
+NATURAL_ENEMIES: dict[str, frozenset[str]] = {
+    "Сурья": frozenset({"Шукра", "Шани"}),
+    "Чандра": frozenset(),
+    "Мангала": frozenset({"Будха"}),
+    "Будха": frozenset({"Чандра"}),
+    "Гуру": frozenset({"Будха", "Шукра"}),
+    "Шукра": frozenset({"Сурья", "Чандра"}),
+    "Шани": frozenset({"Сурья", "Чандра", "Мангала"}),
+}
+# свод природной (3) и временной (2) дружбы → пятеричный класс (§4.5).
+_COMPOSITE: dict[tuple[str, str], str] = {
+    ("friend", "friend"): "great_friend", ("friend", "enemy"): "neutral",
+    ("neutral", "friend"): "friend", ("neutral", "enemy"): "enemy",
+    ("enemy", "friend"): "neutral", ("enemy", "enemy"): "great_enemy",
+}
+
+
+def _natural_relation(graha: str, other: str) -> str:
+    if other in NATURAL_FRIENDS[graha]:
+        return "friend"
+    if other in NATURAL_ENEMIES[graha]:
+        return "enemy"
+    return "neutral"
+
+
+def _temporal_relation(graha_rashi: int, other_rashi: int) -> str:
+    """§4.5: граха во 2,3,4,10,11,12-м знаке от данной — временный друг, иначе враг."""
+    house = (other_rashi - graha_rashi) % 12 + 1
+    return "friend" if house in (2, 3, 4, 10, 11, 12) else "enemy"
+
+
+def dignity(graha: str, rashi: str, degree: float, positions: dict[str, int]) -> str | None:
+    """§4.5: класс достоинства грахи. `positions` — раши-индексы классических грах (для
+    временной дружбы). Узлы и неизвестные тела — `None` (rule_not_formalized)."""
+    if graha not in GRAHAS_CLASSICAL:
+        return None
+    if EXALTATION[graha] == rashi:
+        return "exalted"
+    mt_sign, mt_lo, mt_hi = MOOLATRIKONA[graha]
+    if rashi == mt_sign and mt_lo <= degree < mt_hi:
+        return "moolatrikona"
+    ri = RASHIS.index(rashi)
+    if RASHI_LORDS[ri] == graha:
+        return "own"
+    if DEBILITATION[graha] == rashi:
+        return "debilitated"
+    # чужой знак → отношение к управителю знака (свод природной и временной дружбы)
+    lord = RASHI_LORDS[ri]
+    natural = _natural_relation(graha, lord)
+    temporal = _temporal_relation(positions[graha], positions[lord])
+    return _COMPOSITE[(natural, temporal)]
 
 
 def _rule(name: str, version: str = RULES_VERSION) -> Rule:
@@ -282,6 +366,18 @@ def signals(chart: VedicChart) -> list[Result]:
             longitude=round(g.longitude, 4), nakshatra=g.nakshatra, pada=g.pada,
             bhava=g.bhava, navamsa=g.navamsa, dashamsa=g.dashamsa, retrograde=g.retrograde,
         ))
+    # §4.5 достоинства граха (не зависят от времени: раши из долготы). Узлы — rule_not_formalized.
+    positions = {name: rashi_index(g.longitude) for name, g in chart.grahas.items()
+                 if name in GRAHAS_CLASSICAL}
+    for name, g in chart.grahas.items():
+        d = dignity(name, g.rashi, g.degree_in_rashi, positions)
+        if d is None:
+            rows.append(Result.missing(
+                _rule("dignity", "0.1.0"), "rule_not_formalized", body=name))
+        else:
+            rows.append(Result.computed(
+                _rule("dignity", "0.1.0"), d, stability=g.stability, body=name, rashi=g.rashi,
+            ))
     if chart.active_maha is not None:
         rows.append(Result.computed(
             _rule("dasha.vimshottari", DASHA_VERSION), chart.active_maha,

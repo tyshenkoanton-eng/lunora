@@ -362,3 +362,11 @@
 - Продукт `ChineseChart`: `ten_gods` (list `TenGod`), `month_command`; `_chinese()` из сигналов. Контракт покрывает оба.
 - Тесты `test_bazi_ten_gods.py` (12): формула vs 戊, полнота таблицы, карта A проявленные/скрытые/командование, no-time. Контракт+serialize+скрытые стволы зелёные (60).
 - Звезда/дворец супруга (§5.8, нужен sex) — отдельно, не в этом коммите.
+
+### S4-2 (веда) — достоинства граха (§4.5) (2026-11-28)
+- `vedic.py`: таблицы EXALTATION/DEBILITATION/MOOLATRIKONA (БПХС) + своя раши из RASHI_LORDS; природная дружба NATURAL_FRIENDS/ENEMIES + временная (2,3,4,10,11,12-й знак) + свод `_COMPOSITE`. `dignity(graha, rashi, degree, positions)` → класс по приоритету exalted→moolatrikona→own→debilitated→дружба; узлы None.
+- Сигнал `v.dignity` (0.1.0) на каждую граху; Раху/Кету — `rule_not_formalized`. Не зависит от времени (раши из долготы).
+- Квирк: у Будха и Чандра знак мулатрикона = знак экзальтации → на весь знак exalted (мулатрикона недостижима) — зафиксировано тестами.
+- Продукт: `PlanetPosition.dignity` (веда); `_vedic()` проставляет из сигналов. Контракт `_vedic_covered` покрывает `v.dignity`.
+- Тесты `test_vedic_dignity.py` (33): экзальтация/падение/мулатрикона/своя раши построчно, границы диапазона, приоритет exalted, 5 классов дружбы (свод), карта A (Шани exalted, Гуру moolatrikona, узлы not_formalized). Контракт+golden-веда+serialize зелёные (62).
+- Сожжение (`v.combustion`), дружба как отдельный сигнал, аспекты, шад-бала — дальше по S4.
