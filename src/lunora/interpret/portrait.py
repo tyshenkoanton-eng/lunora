@@ -1,6 +1,12 @@
-"""
-Build a structured interpretation from chart data,
-then ask LLM to synthesize into a unified personality portrait.
+"""Сборка структурированной интерпретации из продуктовой карты (data-model v3),
+затем синтез единого портрета личности моделью.
+
+Вход — сериализованная карта `chart_to_dict(FullChart)` (ключи `western`/`vedic`/
+`chinese`/`numerology`). Западные планеты — список `PlanetPosition`, где `name`
+кириллическое («Солнце»), а `sign` — английский код движка («Leo»). Интерпретации
+в `planets.py` раньше ключевались английскими именами планет, из-за чего западные
+положения не находились и не доходили до текста (хвост S2e). Теперь ключи —
+кириллические имена, как в карте.
 """
 
 from lunora.interpret.planets import (
@@ -10,32 +16,58 @@ from lunora.interpret.planets import (
     SIGN_SYMBOLS,
 )
 
+# Канонический порядок вывода — стабильный и совпадает с порядком движка.
+_PLANET_ORDER = ("Солнце", "Луна", "Меркурий", "Венера", "Марс")
+
+
+def _planet_items(planets) -> list[dict]:
+    """Нормализует контейнер планет к списку view-словарей.
+
+    Продуктовая карта (`chart_to_dict(FullChart).western`) хранит планеты списком
+    `PlanetPosition`; поддерживаем и словарь `{имя: view}` на случай иных источников.
+    """
+    if isinstance(planets, list):
+        return [v for v in planets if isinstance(v, dict)]
+    if isinstance(planets, dict):
+        return [v for v in planets.values() if isinstance(v, dict)]
+    return []
+
 
 def build_interpretation_blocks(chart_data: dict) -> list[dict]:
-    """Return list of {planet, planet_ru, sign, sign_ru, symbol, text} dicts."""
-    blocks = []
-    western = chart_data.get("western")
-    if not western:
-        return blocks
+    """Список блоков {planet, planet_ru, sign, sign_ru, symbol, house, degree, text}.
 
-    for p in western.get("planets", []):
-        name = p.get("name", "")
-        sign = p.get("sign", "")
-        interps = PLANET_INTERPRETATIONS.get(name, {})
-        text = interps.get(sign)
-        if text:
-            blocks.append(
-                {
-                    "planet": name,
-                    "planet_ru": PLANET_LABELS.get(name, name),
-                    "sign": sign,
-                    "sign_ru": SIGN_LABELS.get(sign, sign),
-                    "symbol": SIGN_SYMBOLS.get(sign, ""),
-                    "house": p.get("house"),
-                    "degree": round(p.get("degree_in_sign", 0), 1),
-                    "text": text,
-                }
-            )
+    Блок строится только для тех положений, у которых есть текст интерпретации
+    (сейчас — Солнце/Луна/Меркурий/Венера/Марс × 12 знаков). Порядок — канонический.
+    """
+    western = chart_data.get("western") or {}
+    items = _planet_items(western.get("planets"))
+    by_name = {it.get("name"): it for it in items if it.get("name")}
+
+    ordered_names = [n for n in _PLANET_ORDER if n in by_name]
+    ordered_names += [n for n in by_name if n not in _PLANET_ORDER]
+
+    blocks: list[dict] = []
+    for name in ordered_names:
+        it = by_name[name]
+        sign = it.get("sign", "")
+        text = PLANET_INTERPRETATIONS.get(name, {}).get(sign)
+        if not text:
+            continue
+        house = it.get("house_whole")
+        if house is None:
+            house = it.get("house")
+        blocks.append(
+            {
+                "planet": name,
+                "planet_ru": PLANET_LABELS.get(name, name),
+                "sign": sign,
+                "sign_ru": SIGN_LABELS.get(sign, sign),
+                "symbol": SIGN_SYMBOLS.get(sign, ""),
+                "house": house,
+                "degree": round(float(it.get("degree_in_sign", 0) or 0), 1),
+                "text": text,
+            }
+        )
     return blocks
 
 
@@ -59,27 +91,38 @@ PORTRAIT_SYSTEM_PROMPT = """Ты — Лунора, мудрый и тёплый 
 Формат ответа — чистый текст без заголовков и маркеров. Каждая тема — отдельный абзац."""
 
 
+def _bazi_line(chart_data: dict) -> str | None:
+    """Короткая строка по Ба-Цзы из полей `ChineseChart` (пол в текст не идёт)."""
+    chinese = chart_data.get("chinese") or {}
+    animal = chinese.get("year_animal") or ""
+    element = chinese.get("day_master_element") or ""
+    if not animal:
+        return None
+    tail = f", стихия дневного мастера — {element}" if element else ""
+    return f"**Китайская астрология**: год {animal}{tail}."
+
+
+def _life_path(chart_data: dict):
+    """Число жизненного пути из `NumerologyChart.life_path` (0 — не задано)."""
+    numerology = chart_data.get("numerology") or {}
+    lp = numerology.get("life_path")
+    return lp or None
+
+
 def build_portrait_prompt(blocks: list[dict], chart_data: dict) -> str:
-    """Build user prompt for LLM portrait synthesis."""
+    """Промпт пользователя для синтеза портрета моделью."""
     lines = ["Вот интерпретации положений натальной карты этого человека:\n"]
 
     for b in blocks:
         lines.append(f"**{b['planet_ru']} в {b['sign_ru']}**: {b['text']}")
 
-    chinese = chart_data.get("chinese")
-    if chinese:
-        animal = chinese.get("year_animal", "")
-        element = chinese.get("day_master_element", "")
-        if animal:
-            lines.append(
-                f"\n**Китайская астрология**: год {animal}, стихия дневного мастера — {element}."
-            )
+    bazi = _bazi_line(chart_data)
+    if bazi:
+        lines.append("\n" + bazi)
 
-    numerology = chart_data.get("numerology")
-    if numerology:
-        lp = numerology.get("life_path", 0)
-        if lp:
-            lines.append(f"\n**Нумерология**: число жизненного пути — {lp}.")
+    lp = _life_path(chart_data)
+    if lp is not None:
+        lines.append(f"\n**Нумерология**: число жизненного пути — {lp}.")
 
     lines.append("\nСобери из этого единый портрет личности.")
     return "\n".join(lines)

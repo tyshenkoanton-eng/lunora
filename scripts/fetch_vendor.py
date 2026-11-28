@@ -18,11 +18,42 @@ import argparse
 import hashlib
 import pathlib
 import sys
+import time
+import urllib.error
 import urllib.request
 
 import yaml
 
 DEFAULT = pathlib.Path(__file__).resolve().parents[1] / "data" / "vendor"
+
+# Повторяем при временных сбоях зеркал (JPL/GeoNames периодически отдают 5xx/429
+# или рвут соединение). Это только докачка данных — повтор идемпотентен.
+_RETRIES = 4
+_RETRY_HTTP_CODES = frozenset({408, 425, 429, 500, 502, 503, 504})
+
+
+def _download(url: str, part: pathlib.Path) -> None:
+    """Качает `url` в `part` с повтором при временных сетевых ошибках."""
+    for attempt in range(1, _RETRIES + 1):
+        try:
+            with (
+                urllib.request.urlopen(url, timeout=120) as resp,  # noqa: S310
+                part.open("wb") as fh,
+            ):
+                while chunk := resp.read(1 << 20):
+                    fh.write(chunk)
+            return
+        except urllib.error.HTTPError as exc:
+            part.unlink(missing_ok=True)
+            if exc.code not in _RETRY_HTTP_CODES or attempt == _RETRIES:
+                raise
+        except OSError:
+            part.unlink(missing_ok=True)
+            if attempt == _RETRIES:
+                raise
+        delay = 2 ** (attempt - 1)  # 1с, 2с, 4с …
+        print(f"retry {attempt}/{_RETRIES - 1} через {delay}с: {url}")
+        time.sleep(delay)
 
 
 def _sha256(path: pathlib.Path) -> str:
@@ -57,12 +88,7 @@ def fetch(root: pathlib.Path, groups: set[str]) -> list[str]:
             part = dest.with_name(dest.name + ".part")
             print(f"fetch {name}: {entry['url']}")
             try:
-                with (
-                    urllib.request.urlopen(entry["url"], timeout=120) as resp,  # noqa: S310
-                    part.open("wb") as fh,
-                ):
-                    while chunk := resp.read(1 << 20):
-                        fh.write(chunk)
+                _download(entry["url"], part)
             except OSError as exc:
                 part.unlink(missing_ok=True)
                 errors.append(f"{name}: {entry['path']}: загрузка не удалась ({exc})")
