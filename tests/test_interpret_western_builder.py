@@ -27,6 +27,13 @@ def _pos(body: str, sign: str, stability: str = "stable") -> Result:
     )
 
 
+def _dig(body, value, components, *, peregrine=False, stability="stable") -> Result:
+    return Result.computed(
+        Rule("w.dignity.essential_own", "0.1.0"), value, stability=stability,
+        body=body, peregrine=peregrine, components=components,
+    )
+
+
 def _signals() -> list[Result]:
     return [
         _pos("Солнце", "Рак"),
@@ -88,6 +95,55 @@ def test_no_claim_without_interpretation_text():
     ev = western_evidence(signals)
     assert len(ev) == 1          # Evidence структурный — есть
     assert western_claims(signals, ev) == []  # Claim — нет текста, нет claim
+
+
+# ── S4-2a шаг 3: вес по эссенциальному баллу ─────────────────────────────────────
+
+def test_dignity_resource_marks_axis_supports_and_valence_resource():
+    # Марс в Скорпионе: обитель+5, триплицитет+3 = 8 → ось-ресурс, сильный вклад.
+    signals = [_pos("Марс", "Скорпион"),
+               _dig("Марс", 8, {"domicile": 5, "triplicity": 3})]
+    ev = {e.signal_refs[0].split(":", 1)[1]: e for e in western_evidence(signals)}["Марс"]
+    assert ev.axis_effect == "supports" and ev.strength == "major"
+    assert ev.signal_refs == ("w.position:Марс", "w.dignity.essential_own:Марс")
+    claim = western_claims(signals, western_evidence(signals))[0]
+    assert claim.valence == "resource" and claim.salience == "major"
+
+
+def test_dignity_debility_marks_axis_weakens_and_valence_tension():
+    # Солнце в Водолее: изгнание −5 → ось ослаблена, напряжение.
+    signals = [_pos("Солнце", "Водолей"),
+               _dig("Солнце", -5, {"detriment": -5}, peregrine=True)]
+    ev = western_evidence(signals)[0]
+    assert ev.axis_effect == "weakens" and ev.strength == "major"
+    claim = western_claims(signals, [ev])[0]
+    assert claim.valence == "tension" and claim.salience == "major"
+
+
+def test_pure_peregrine_is_weak_neutral_not_debility():
+    # Перегрин без изгнания/падения: балл −5 — конвенция, не сила оси → нейтрально, слабо.
+    signals = [_pos("Луна", "Овен"), _dig("Луна", -5, {}, peregrine=True)]
+    ev = western_evidence(signals)[0]
+    assert ev.axis_effect == "supports" and ev.strength == "minor"
+    assert western_claims(signals, [ev])[0].valence == "neutral"
+
+
+def test_range_dignity_falls_back_to_structural_default():
+    # Балл-range (секта неопределена) → структурный дефолт, без ложной силы.
+    signals = [_pos("Венера", "Козерог"),
+               _dig("Венера", [-5, 3], {}, stability="range")]
+    ev = western_evidence(signals)[0]
+    assert ev.axis_effect == "supports" and ev.strength == "major"
+    assert western_claims(signals, [ev])[0].valence == "neutral"
+
+
+def test_no_dignity_signal_keeps_structural_default():
+    # Обратная совместимость: сигналов достоинства нет → supports/major/neutral.
+    signals = [_pos("Меркурий", "Лев")]
+    ev = western_evidence(signals)[0]
+    assert ev.axis_effect == "supports" and ev.strength == "major"
+    assert ev.signal_refs == ("w.position:Меркурий",)
+    assert western_claims(signals, [ev])[0].valence == "neutral"
 
 
 def test_builder_on_real_engine_signals():

@@ -41,6 +41,10 @@ def _western_covered(chart) -> set[str]:
         cov.add("w.angle.mc")
     if chart.houses:
         cov.add("w.house.cusp")
+    if chart.sect is not None:
+        cov.add("w.sect")
+    if chart.dignities:
+        cov.add("w.dignity.essential_own")
     cov |= {f"w.{k}" for k in chart.not_computed}
     return cov
 

@@ -338,3 +338,11 @@
 - Разорван цикл импорта: `western_dignity` держит свой `SIGNS` (сторож `test_signs_match_western`).
 - Тесты `tests/engines/test_western_sect_dignity.py` (8): секта A=дневная, no_time→not_computed, допуск→range; балл Марс +8/Солнце −5/Венера +3; Венера без времени range [−5,3], Марс stable. Golden/builder зелёные (34).
 - **Следующий шаг:** шаг 3 — проводка веса достоинства в `western_builder` (сильное достоинство → strength Evidence; изгнание/падение → ослабляет axis_effect).
+
+### S4-2a шаг 3 — вес достоинства в western-builder (2026-11-28)
+- `western_builder.py`: `_dignities()` собирает `w.dignity.essential_own` по личным планетам; `_weight()` → (axis_effect, strength, valence) по баллу §3.4.
+- Маппинг: достоинство (val>0) → supports + ресурс, сила по величине (≥4 major, 2–3 medium, 1 minor); изгнание/падение (val<0) → weakens + tension (≤−4 major); перегрин без дебилитации → supports/minor/neutral (−5 — конвенция, не сила оси); балл-range / нет сигнала → структурный дефолт supports/major/neutral.
+- `Evidence`: axis_effect/strength взвешены; второй `signal_ref` `w.dignity.essential_own:<body>` когда балл есть. `Claim`: valence и salience из веса. explain_short отражает тон («усиливает/ослабляет/держит ось»).
+- Обратная совместимость: сигналов достоинства нет → прежний дефолт (тесты S4-1 зелёные).
+- Тесты +5 в `test_interpret_western_builder.py` (ресурс/дебилитация/перегрин/range/без-сигнала). 46 зелёных в связке builder+dignity+model.
+- **S4-2a (шаги 1–3) готов → собираю PR.** Прогоняю `make verify`+`make slice-check`.

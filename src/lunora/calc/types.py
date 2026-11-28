@@ -103,12 +103,27 @@ class Angle:
 
 
 @dataclass
+class EssentialDignity:
+    """Эссенциальный балл планеты по Лилли (§3.4). `value` — число (или пара при `range`
+    секты); `components` — применённые достоинства; `peregrine` — ни одного из пяти."""
+
+    name: str
+    value: Any  # int при stable, list[int] при range (секта неопределена)
+    stability: str = "stable"
+    peregrine: bool = False
+    components: dict[str, int] = field(default_factory=dict)
+
+
+@dataclass
 class WesternChart:
     planets: list[PlanetPosition] = field(default_factory=list)
     houses: list[HousePosition] = field(default_factory=list)
     aspects: list[Aspect] = field(default_factory=list)
     asc: Angle | None = None  # §2.4
     mc: Angle | None = None
+    sect: str | None = None  # §3.2 «дневная»/«ночная»; None — no_birth_time (в not_computed)
+    sect_stability: str = "stable"  # «range» у горизонта (GW-06)
+    dignities: list[EssentialDignity] = field(default_factory=list)  # §3.4, 7 классических
     houses_not_computed: str | None = None  # no_birth_time | not_applicable_latitude
     # явный манифест непосчитанных v1-величин (data-model: not_computed с причиной, не пропуск)
     not_computed: dict[str, str] = field(default_factory=dict)
