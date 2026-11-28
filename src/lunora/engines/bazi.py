@@ -69,6 +69,24 @@ def hidden_stems(branch: int) -> tuple[tuple[int, float], ...]:
     return tuple(zip(stems, HIDDEN_WEIGHTS[len(stems)], strict=True))
 
 
+# §5.8 — десять богов (十神) по (r, та же полярность с господином дня). Порядок ELEMENTS —
+# цикл порождения (Дерево→Огонь→Земля→Металл→Вода), поэтому r = разница индексов стихий mod 5.
+TEN_GODS: dict[tuple[int, bool], str] = {
+    (0, True): "比肩", (0, False): "劫财",    # та же стихия
+    (1, True): "食神", (1, False): "伤官",    # господин порождает (выход)
+    (2, True): "偏财", (2, False): "正财",    # господин контролирует (богатство)
+    (3, True): "七杀", (3, False): "正官",    # контролирует господина (власть)
+    (4, True): "偏印", (4, False): "正印",    # порождает господина (ресурс)
+}
+
+
+def ten_god(stem: int, day_master: int) -> str:
+    """§5.8: десять богов — отношение ствола к господину дня. r по стихии, p по полярности."""
+    r = (stem // 2 - day_master // 2) % 5
+    same_polarity = (stem % 2) == (day_master % 2)
+    return TEN_GODS[(r, same_polarity)]
+
+
 def stem_element(stem: int) -> str:
     return ELEMENTS[stem // 2]
 
@@ -339,6 +357,32 @@ def signals(chart: BaziChart) -> list[Result]:
                                     stability=chart.stability))
         rows.append(Result.computed(_rule("elements.hidden_only"), hidden_only,
                                     stability=chart.stability))
+
+    # §5.8 десять богов: для проявленных (кроме господина дня) и всех скрытых стволов; плюс
+    # командование месяца (бог главного скрытого ствола ветви месяца). Нужен господин дня (день).
+    if chart.day is None:
+        rows.append(Result.missing(_rule("ten_gods"), "no_birth_time", stability=chart.stability))
+        rows.append(Result.missing(_rule("month_command"), "no_birth_time",
+                                   stability=chart.stability))
+    else:
+        dm = chart.day.stem
+        for key, pv in (("year", chart.year), ("month", chart.month), ("hour", chart.hour)):
+            rows.append(Result.computed(
+                _rule("ten_gods"), ten_god(pv.stem, dm), stability=chart.stability,
+                position=f"{key}.stem", source="manifest", stem=STEMS[pv.stem],
+            ))
+        for key, pv in (("year", chart.year), ("month", chart.month),
+                        ("day", chart.day), ("hour", chart.hour)):
+            for i, (s, w) in enumerate(hidden_stems(pv.branch)):
+                rows.append(Result.computed(
+                    _rule("ten_gods"), ten_god(s, dm), stability=chart.stability,
+                    position=f"{key}.hidden.{i}", source="hidden", stem=STEMS[s], weight=w,
+                ))
+        main = HIDDEN_STEMS[chart.month.branch][0]
+        rows.append(Result.computed(
+            _rule("month_command"), ten_god(main, dm), stability=chart.stability,
+            stem=STEMS[main], branch=BRANCHES[chart.month.branch],
+        ))
 
     if chart.dayun is not None:
         d = chart.dayun

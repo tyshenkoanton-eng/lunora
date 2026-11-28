@@ -193,6 +193,17 @@ class HiddenStemsPillar:
 
 
 @dataclass
+class TenGod:
+    """Один из десяти богов (§5.8): позиция, источник ствола, сам ствол, бог и вес (у скрытых)."""
+
+    position: str  # year.stem | month.hidden.0 | ...
+    source: str  # manifest | hidden
+    stem: str
+    god: str
+    weight: float | None = None
+
+
+@dataclass
 class DaYun:
     direction: str  # 順 | 逆
     entry_date: str  # ISO
@@ -217,6 +228,8 @@ class ChineseChart:
     element_count8: dict[str, int] = field(default_factory=dict)  # 4 ствола + 4 ветви главным ци
     element_weighted: dict[str, float] = field(default_factory=dict)  # ветви по весам §5.6
     elements_hidden_only: list[str] = field(default_factory=list)  # 0 в count8, но есть в скрытых
+    ten_gods: list[TenGod] = field(default_factory=list)  # §5.8 для проявленных и скрытых стволов
+    month_command: str = ""  # §5.8 бог главного скрытого ствола ветви месяца
     dayun: DaYun | None = None
     dayun_not_computed: str | None = None  # no_sex | no_birth_time
     pillars_not_computed: str | None = None  # no_birth_time (день/час)
