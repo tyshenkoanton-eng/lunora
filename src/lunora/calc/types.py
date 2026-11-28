@@ -174,6 +174,25 @@ class BaziPillar:
 
 
 @dataclass
+class HiddenStem:
+    """Один скрытый ствол ветви (§5.6): ствол, стихия, вес, полярность."""
+
+    stem: str
+    element: str
+    weight: float
+    yang: bool
+
+
+@dataclass
+class HiddenStemsPillar:
+    """Скрытые стволы одной ветви столпа (§5.6)."""
+
+    pillar: str  # year | month | day | hour
+    branch: str
+    stems: list[HiddenStem] = field(default_factory=list)
+
+
+@dataclass
 class DaYun:
     direction: str  # 順 | 逆
     entry_date: str  # ISO
@@ -191,8 +210,13 @@ class ChineseChart:
     day_master_element: str = ""
     day_master_yin_yang: str = ""
     year_animal: str = ""
-    # F10: счёт стихий только видимых стволов (полный баланс §5.7 со скрытыми стволами — S4)
+    # F10: счёт стихий только видимых стволов (исторический; полный баланс — поля ниже)
     visible_stem_counts: dict[str, int] = field(default_factory=dict)
+    # §5.6/§5.7 (S4-2b): скрытые стволы и два счётчика стихий со скрытыми стволами
+    hidden_stems: list[HiddenStemsPillar] = field(default_factory=list)
+    element_count8: dict[str, int] = field(default_factory=dict)  # 4 ствола + 4 ветви главным ци
+    element_weighted: dict[str, float] = field(default_factory=dict)  # ветви по весам §5.6
+    elements_hidden_only: list[str] = field(default_factory=list)  # 0 в count8, но есть в скрытых
     dayun: DaYun | None = None
     dayun_not_computed: str | None = None  # no_sex | no_birth_time
     pillars_not_computed: str | None = None  # no_birth_time (день/час)

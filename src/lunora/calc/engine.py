@@ -26,6 +26,8 @@ from lunora.calc.types import (
     DaYun,
     EssentialDignity,
     FullChart,
+    HiddenStem,
+    HiddenStemsPillar,
     HousePosition,
     Nakshatra,
     NameNumber,
@@ -331,15 +333,26 @@ def _chinese(moment: ResolvedMoment, data: BirthData) -> ChineseChart:
         dayun = DaYun(direction="順" if d.forward else "逆", entry_date=d.entry_date.isoformat(),
                       entry_years=d.years, decades=list(d.decades))
 
-    # явный манифест непосчитанного из сигнального слоя (день/час — no_birth_time; да-юнь —
-    # no_sex/no_birth_time), чтобы ничего не терялось молча (анти-F04)
-    nc = {r.rule.id[3:]: r.not_computed for r in bazi_engine.signals(ch) if not r.is_computed}
+    # сигнальный слой считаем один раз: из него — манифест непосчитанного (анти-F04),
+    # скрытые стволы (§5.6) и баланс стихий (§5.7)
+    sig = bazi_engine.signals(ch)
+    nc = {r.rule.id[3:]: r.not_computed for r in sig if not r.is_computed}
+    hidden = [
+        HiddenStemsPillar(
+            pillar=r.detail["pillar"], branch=r.detail["branch"],
+            stems=[HiddenStem(**s) for s in r.detail["stems"]],
+        )
+        for r in sig if r.rule.id == "bz.hidden_stems" and r.is_computed
+    ]
+    bal = bazi_engine.element_balance(ch)
+    count8, weighted, hidden_only = bal if bal is not None else ({}, {}, [])
 
     return ChineseChart(
         year_pillar=year, month_pillar=month, day_pillar=day, hour_pillar=hour,
         day_master=day_master, day_master_element=day_master_element,
         day_master_yin_yang=day_master_yin_yang, year_animal=_ANIMALS[ch.year.branch],
-        visible_stem_counts=counts, dayun=dayun,
+        visible_stem_counts=counts, hidden_stems=hidden, element_count8=count8,
+        element_weighted=weighted, elements_hidden_only=hidden_only, dayun=dayun,
         dayun_not_computed=ch.dayun_not_computed, pillars_not_computed=pillars_nc,
         not_computed=nc,
     )
