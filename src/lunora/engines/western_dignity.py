@@ -15,7 +15,13 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from lunora.engines.western import SIGNS
+# Порядок знаков (стандартный зодиак) — локально, чтобы не было цикла импорта с `western`
+# (`western` опирается на достоинства в своих сигналах). Совпадает с `western.SIGNS`;
+# сторож совпадения — тест `test_signs_match_western`.
+SIGNS = (
+    "Овен", "Телец", "Близнецы", "Рак", "Лев", "Дева",
+    "Весы", "Скорпион", "Стрелец", "Козерог", "Водолей", "Рыбы",
+)
 
 CLASSICAL = frozenset({"Солнце", "Луна", "Меркурий", "Венера", "Марс", "Юпитер", "Сатурн"})
 
