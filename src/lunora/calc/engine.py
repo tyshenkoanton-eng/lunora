@@ -24,6 +24,7 @@ from lunora.calc.types import (
     ChineseChart,
     DashaPeriod,
     DaYun,
+    EssentialDignity,
     FullChart,
     HousePosition,
     Nakshatra,
@@ -135,8 +136,28 @@ def _western(moment: ResolvedMoment, data: BirthData) -> WesternChart:
         Aspect(planet1=a.a, planet2=a.b, aspect_type=a.type, angle=a.angle, orb=a.orb)
         for a in ch.aspects
     ]
+
+    # секта (§3.2) и эссенциальные баллы (§3.4) — из сигнального слоя, без ручной проекции
+    sect = None
+    sect_stability = "stable"
+    sect_row = next((x for x in rows if x.rule.id == "w.sect"), None)
+    if sect_row is not None:
+        if sect_row.is_computed:
+            sect, sect_stability = sect_row.value, sect_row.stability
+        else:
+            nc["sect"] = sect_row.not_computed
+    dignities = [
+        EssentialDignity(
+            name=r.detail["body"], value=r.value, stability=r.stability,
+            peregrine=bool(r.detail.get("peregrine")),
+            components=dict(r.detail.get("components", {})),
+        )
+        for r in rows if r.rule.id == "w.dignity.essential_own" and r.is_computed
+    ]
+
     return WesternChart(
         planets=planets, houses=houses, aspects=aspects, asc=asc, mc=mc,
+        sect=sect, sect_stability=sect_stability, dignities=dignities,
         houses_not_computed=houses_nc, not_computed=nc,
     )
 

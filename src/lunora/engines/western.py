@@ -4,9 +4,10 @@
 цельным знакам и по Плацидусу (на полярных широтах — `not_applicable_latitude`), лунные узлы,
 аспекты пяти птолемеевых видов по орбисам §3.7 (меньший ряд Лилли).
 
-Scope S2c — только расчёт и регрессия ошибок прототипа (пропуск Солнца; высшие планеты —
-сигнал по дому и аспектам, не по знаку). Эссенциальные и акцидентальные достоинства, Жребий,
-профекции, фирдария, диспозиторы, альмутен, секта, сожжение — S4 (`known_gap`).
+Scope S2c — расчёт и регрессия ошибок прототипа (пропуск Солнца; высшие планеты — сигнал по
+дому и аспектам, не по знаку). S4-2a добавил секту (§3.2) и эссенциальный балл по Лилли
+(§3.4, `w.dignity.essential_own`). Акцидентальные достоинства, Жребий, профекции, фирдария,
+диспозиторы, альмутен, сожжение — по-прежнему S4 (`known_gap`).
 """
 
 from __future__ import annotations
@@ -17,6 +18,7 @@ from datetime import UTC
 
 from lunora.calc import _ephem as eph
 from lunora.engines.result import Result, Rule
+from lunora.engines.western_dignity import CLASSICAL, essential_own
 from lunora.timeplace.resolve import ResolvedMoment
 
 RULES_VERSION = "0.1.0"  # 0.x — до подписи практика (ENGINE-SPEC §1.3)
@@ -101,11 +103,23 @@ class WesternChart:
     placidus_not_computed: str | None
     has_time: bool
     stability: str = "stable"
+    # §3.2 — секта: "дневная"/"ночная" при наличии времени, иначе None (no_birth_time).
+    sect: str | None = None
+    # "range", если в пределах допуска времени Солнце пересекает горизонт (GW-06), иначе "stable".
+    sect_stability: str = "stable"
+
+
+def _primary_hypothesis(moment: ResolvedMoment):
+    return next((h for h in moment.hypotheses if h.weight == "primary"), moment.hypotheses[0])
 
 
 def _primary_instant(moment: ResolvedMoment):
-    hyp = next((h for h in moment.hypotheses if h.weight == "primary"), moment.hypotheses[0])
-    return eph.instant(hyp.utc_start.astimezone(UTC))
+    return eph.instant(_primary_hypothesis(moment).utc_start.astimezone(UTC))
+
+
+def _sect(sun_lon: float, asc: float) -> str:
+    """§3.2: дневная ⇔ (λ☉ − ASC) mod 360° > 180° (Солнце над горизонтом, дуга DC→MC→ASC)."""
+    return "дневная" if (sun_lon - asc) % 360.0 > 180.0 else "ночная"
 
 
 def _find_house(lon: float, cusps: tuple[float, ...]) -> int:
@@ -184,10 +198,23 @@ def chart(moment: ResolvedMoment, lat: float, lon: float) -> WesternChart:
             house_whole=hw, house_placidus=hp,
         )
 
+    # §3.2 — секта по Солнцу и ASC карты (тот же инстант, что asc/Солнце: начало окна).
+    sect = None
+    sect_stability = "stable"
+    if has_time and asc is not None:
+        sect = _sect(planets["Солнце"].longitude, asc)
+        hyp = _primary_hypothesis(moment)
+        if hyp.utc_end != hyp.utc_start:  # ненулевой допуск времени — проверяем другой край окна
+            t_end = eph.instant(hyp.utc_end.astimezone(UTC))
+            asc_end = eph.angles(t_end, lat, lon).asc
+            if _sect(eph.body(t_end, "sun").lon, asc_end) != sect:
+                sect_stability = "range"  # GW-06: горизонт пересечён внутри допуска
+
     planet_only = {k: v for k, v in planets.items() if k not in ("Раху", "Кету")}
     return WesternChart(
         planets=planets, aspects=_aspects(planet_only), asc=asc, mc=mc,
         placidus=placidus, placidus_not_computed=placidus_nc, has_time=has_time,
+        sect=sect, sect_stability=sect_stability,
     )
 
 
@@ -234,6 +261,37 @@ class _Signals:
     rows: list[Result] = field(default_factory=list)
 
 
+def _dignity_row(name: str, pv: PlanetView, chart: WesternChart) -> Result:
+    """Эссенциальный балл планеты как сигнал `w.dignity.essential_own` (§3.4).
+
+    Триплицитет зависит от секты. Если секта известна и стабильна — один балл. Если секта
+    неизвестна (нет времени) или `range` (у горизонта) — считаем оба варианта: при равенстве
+    баллов — `stable` (неопределённость секты на результат не влияет), при расхождении —
+    `range` c обоими значениями (§8.4; §134 «балл целиком становится range»).
+    """
+    if chart.sect is not None and chart.sect_stability == "stable":
+        candidates = (chart.sect == "дневная",)
+    else:
+        candidates = (True, False)
+    scored = {is_day: essential_own(name, pv.sign, pv.degree_in_sign, is_day=is_day)
+              for is_day in candidates}
+    rep = scored[candidates[0]]
+    assert rep is not None  # name ∈ CLASSICAL, essential_own не вернёт None
+    if len({s.value for s in scored.values()}) == 1:
+        return Result.computed(
+            _rule("dignity.essential_own"), rep.value, stability="stable",
+            body=name, peregrine=rep.peregrine, components=rep.components,
+        )
+    day, night = scored[True], scored[False]
+    return Result.computed(
+        _rule("dignity.essential_own"), sorted({day.value, night.value}), stability="range",
+        body=name,
+        day_value=day.value, night_value=night.value,
+        day_peregrine=day.peregrine, night_peregrine=night.peregrine,
+        day_components=day.components, night_components=night.components,
+    )
+
+
 def signals(chart: WesternChart) -> list[Result]:
     """Контракт продукта (data-model §1, решение №5): знак и дом тел, углы ASC/MC, куспиды
     домов (цельнознаковые — в `house_whole` тел; Плацидус — отдельные сигналы), аспекты.
@@ -261,6 +319,14 @@ def signals(chart: WesternChart) -> list[Result]:
                 _rule(f"angle.{key}"), sign_name(value), stability=chart.stability,
                 longitude=round(value, 4),
             ))
+    # секта (§3.2) и эссенциальные достоинства семи классических планет (§3.4)
+    if chart.sect is None:
+        rows.append(Result.missing(_rule("sect"), "no_birth_time"))
+    else:
+        rows.append(Result.computed(_rule("sect"), chart.sect, stability=chart.sect_stability))
+    for name, pv in chart.planets.items():
+        if name in CLASSICAL:
+            rows.append(_dignity_row(name, pv, chart))
     # куспиды домов Плацидуса (§2.5)
     if chart.placidus is not None:
         for i, cusp in enumerate(chart.placidus):
