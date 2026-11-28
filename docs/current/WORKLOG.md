@@ -301,3 +301,10 @@
 - **Сделал:** PR #27 (S4-0) смержен Антоном (squash afbea34). Ветка пересобрана от main (merge main в ветку, merge-base сдвинут — следующий PR будет чистым на S4-1). В `G17-S4-план.md` §S4-1 добавлен метод наполнения таблицы трактовок (решение Антона 2026-11-28): 2–3 варианта справочников на школу из открытых источников/покупки → на каждую ячейку выводим СВОЙ текст; чужой текст дословно в репо не тащим (авторское право), только синтез; провенанс источников как с golden/вендорингом, лицензии проверять. S4-0 отмечен закрытым.
 - **Следующий шаг:** S4-1 код — контракт Evidence→Claim (dataclass-слой), западный движок первым, тесты-первыми на golden-картах A/D. Отдельный PR от main.
 - **Проверки:** план — текст; `docs_discipline` прогоню с кодом S4-1.
+
+## 2026-11-28 — G17-S4-1, шаг 1: контракт Evidence → Claim (тест-первым)
+- **Сделал:** `src/lunora/interpret/model.py` — минимальное верное подмножество data-model §2–3: `Evidence` (signal_refs, semantic_axis, axis_effect [supports/weakens/contextualizes/activates], relation_effect [modifies/cancels] с инвариантом §116 «relation_effect→target_refs непустой», strength, explain_short) и `Claim` (proposition/mechanism раздельно, claim_class, valence, evidence_refs, `Confidence`{data/calc/interpretation} — три вида, НЕ одно число, method_consensus отделён от confidence, salience). Домены значений — frozenset-гарды в `__post_init__`.
+- **Тесты (раньше кода):** `tests/test_interpret_model.py` (11) — валидные конструкции + отбивка неизвестных enum + инвариант §116 + «claim без evidence недопустим».
+- **Scope:** только контракт; полный набор полей (semantic_coordinates, surface_policy, CellBundle) — в S4-3 по мере надобности, не раньше.
+- **Следующий шаг:** шаг 2 — western-builder `evidence(signals)`/`claims(evidence)`: положения планет (planets.py) → Claim.proposition, позиционные сигналы → Evidence; golden на картах A/D.
+- **Проверки:** `pytest tests/test_interpret_model.py` 11 passed; ruff зелёный.
