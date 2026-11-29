@@ -73,6 +73,10 @@ class PlanetPosition:
     near_boundary: bool = False  # F11: близко к границе раши/накшатры (ведич.), отдельно от range
     navamsa: str | None = None  # D9 (веда, §4.4)
     dashamsa: str | None = None  # D10 (веда, §4.4)
+    # §4.5 (B-6): устойчивость варги — деление 3°20′ (D9) мельче знака, поэтому варга может
+    # смениться в пределах допуска времени даже при стабильном раши.
+    navamsa_stability: str = "stable"
+    dashamsa_stability: str = "stable"
     retrograde: bool = False
     dignity: str | None = None  # веда §4.5: класс достоинства грахи (exalted/own/… или дружба)
 
@@ -245,6 +249,8 @@ class DayMasterStrength:
     # допуск к голосованию (ревью S4-2 B-03): свод экспериментальный → в консенсус не идёт
     can_vote: bool = False
     method_status: str = "experimental"
+    # §4.5 (B-6): «range», если свод меняется в пределах допуска времени (столп часа/дня сместился).
+    stability: str = "stable"
 
 
 @dataclass
