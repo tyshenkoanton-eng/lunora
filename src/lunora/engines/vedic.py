@@ -390,7 +390,8 @@ def yogas(chart: VedicChart) -> list[YogaHit]:
         g = chart.grahas.get(graha)
         if g is None or g.bhava not in _KENDRAS:
             continue
-        if dignity(graha, g.rashi, g.degree_in_rashi, positions) in _MP_DIGNITIES:
+        # M5: мулатрикона решается по границам градусов (mt_lo ≤ deg < mt_hi) — полная точность
+        if dignity(graha, g.rashi, g.longitude % 30.0, positions) in _MP_DIGNITIES:
             hits.append(YogaHit(yoga_name, "pancha_mahapurusha", (graha,),
                                 "граха в кендре в своём/экзальтации/мулатрикона знаке"))
     # Будха-Адитья (JH: Nipuna): Солнце и Меркурий в одном знаке
@@ -447,7 +448,8 @@ def signals(chart: VedicChart) -> list[Result]:
     positions = {name: rashi_index(g.longitude) for name, g in chart.grahas.items()
                  if name in GRAHAS_CLASSICAL}
     for name, g in chart.grahas.items():
-        d = dignity(name, g.rashi, g.degree_in_rashi, positions)
+        # M5: мулатрикона — по границам градусов; полная точность, не округлённый degree_in_rashi
+        d = dignity(name, g.rashi, g.longitude % 30.0, positions)
         if d is None:
             rows.append(Result.missing(
                 _rule("dignity", "0.1.0"), "rule_not_formalized", body=name))

@@ -49,6 +49,9 @@ ASPECTS: tuple[tuple[str, float, str], ...] = (
     ("оппозиция", 180.0, "напряжённый"),
 )
 PARTILE_ORB = 1.0  # аспект партильный, если точен до 1° (§3.7, draft)
+# M6: шаг для мгновенного направления аспекта (1 мин в сутках) — мал, чтобы не перескочить
+# точную точку даже для Луны (~0,009° за 1 мин), и достаточен по точности float для знака.
+_APPLY_STEP_DAYS = 1.0 / 1440.0
 
 
 def _rule(name: str) -> Rule:
@@ -144,8 +147,11 @@ def _aspects(planets: dict[str, PlanetView]) -> tuple[AspectView, ...]:
             for name, angle, nature in ASPECTS:
                 orb = abs(sep - angle)
                 if orb <= limit:
-                    sep_next = separation(px.longitude + px.speed * 0.5,
-                                          py.longitude + py.speed * 0.5)
+                    # M6: сходящийся/расходящийся — по МГНОВЕННОМУ направлению орба. Прежний шаг
+                    # 0,5 суток (12 ч) мог перескочить точную точку (Луна ~6,5° за 12 ч) и
+                    # перепутать направление. Малый шаг (1 мин) даёт производную без перескока.
+                    sep_next = separation(px.longitude + px.speed * _APPLY_STEP_DAYS,
+                                          py.longitude + py.speed * _APPLY_STEP_DAYS)
                     applying = bool(abs(sep_next - angle) < orb)
                     # «через знак» (§3.7): фактическое расстояние в знаках ≠ углу / 30 (α/30
                     # знаков — «в знаке»: трин = 4 знака, секстиль = 2 и т.д.; соединение = 0)
@@ -289,7 +295,11 @@ def _dignity_row(name: str, pv: PlanetView, chart: WesternChart) -> Result:
         candidates = (chart.sect == "дневная",)
     else:
         candidates = (True, False)
-    scored = {is_day: essential_own(name, pv.sign, pv.degree_in_sign, is_day=is_day)
+    # M5: достоинства (терм/фас) решаются по ГРАНИЦАМ градусов — передаём полную точность
+    # долготы, а не округлённый для показа degree_in_sign (5,99996° → round → 6,0000° сменил
+    # бы терм). Округление — только в отображении.
+    full_degree = pv.longitude % 30.0
+    scored = {is_day: essential_own(name, pv.sign, full_degree, is_day=is_day)
               for is_day in candidates}
     rep = scored[candidates[0]]
     assert rep is not None  # name ∈ CLASSICAL, essential_own не вернёт None
