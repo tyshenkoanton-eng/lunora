@@ -65,6 +65,8 @@ def _vedic_covered(chart) -> set[str]:
         cov.add("v.dasha.vimshottari")
     if any(p.dignity for p in chart.planets):
         cov.add("v.dignity")
+    if chart.yogas:
+        cov.add("v.yoga")
     cov |= {f"v.{k}" for k in chart.not_computed}
     return cov
 

@@ -148,8 +148,19 @@ class DashaPeriod:
 
 
 @dataclass
+class Yoga:
+    """Йога карты (§4.6, детектор I): каноническое имя, семейство, грахи-образователи, правило."""
+
+    name: str
+    family: str  # pancha_mahapurusha | sun_mercury
+    givers: list[str] = field(default_factory=list)
+    rule: str = ""
+
+
+@dataclass
 class VedicChart:
     planets: list[PlanetPosition] = field(default_factory=list)
+    yogas: list[Yoga] = field(default_factory=list)  # §4.6 (детектор I)
     ayanamsha: float = 0.0
     moon_nakshatra: Nakshatra | None = None
     dasha_periods: list[DashaPeriod] = field(default_factory=list)

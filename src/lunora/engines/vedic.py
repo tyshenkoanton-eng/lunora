@@ -351,6 +351,49 @@ def snapshot(chart: VedicChart) -> dict:
     return out
 
 
+# ── §4.6 йоги (детектор I: позиционные, эталон Jagannatha Hora, карты A–E) ────────────
+# Scope PR-1: Панча-Махапуруша (граха в кендре в своём/экзальт/мулатрикона знаке) + Будха-Адитья
+# (Солнце и Меркурий в одном знаке; JH зовёт её Nipuna). Светильные (Vesi/Vosi), набхаса и
+# Раджа/Дхана-йоги (нужны господа домов и аспекты) — следующими PR. Сверено с JH на A–E:
+# A=Hamsa; B=Malavya+Будха-Адитья; C=Будха-Адитья; D,E — ни одной из этих двух семей.
+_KENDRAS = (1, 4, 7, 10)  # угловые бхавы от лагны
+_MAHAPURUSHA: dict[str, str] = {  # граха → имя Махапуруша-йоги
+    "Мангала": "Ruchaka", "Будха": "Bhadra", "Гуру": "Hamsa", "Шукра": "Malavya", "Шани": "Sasa",
+}
+_MP_DIGNITIES = frozenset({"exalted", "moolatrikona", "own"})  # «сильное» достоинство для МП
+
+
+@dataclass(frozen=True, slots=True)
+class YogaHit:
+    name: str  # каноническое имя (Hamsa, Malavya, Budha-Aditya)
+    family: str  # pancha_mahapurusha | sun_mercury
+    givers: tuple[str, ...]  # грахи, образующие йогу
+    rule: str  # краткое условие образования
+
+
+def yogas(chart: VedicChart) -> list[YogaHit]:
+    """Детектор йог I (§4.6). Нужна лагна (кендры) → без времени йоги не считаются."""
+    if chart.lagna is None:
+        return []
+    positions = {n: rashi_index(g.longitude) for n, g in chart.grahas.items()
+                 if n in GRAHAS_CLASSICAL}
+    hits: list[YogaHit] = []
+    # Панча-Махапуруша: граха в кендре И в своём/экзальтации/мулатрикона знаке
+    for graha, yoga_name in _MAHAPURUSHA.items():
+        g = chart.grahas.get(graha)
+        if g is None or g.bhava not in _KENDRAS:
+            continue
+        if dignity(graha, g.rashi, g.degree_in_rashi, positions) in _MP_DIGNITIES:
+            hits.append(YogaHit(yoga_name, "pancha_mahapurusha", (graha,),
+                                "граха в кендре в своём/экзальтации/мулатрикона знаке"))
+    # Будха-Адитья (JH: Nipuna): Солнце и Меркурий в одном знаке
+    su, bu = chart.grahas.get("Сурья"), chart.grahas.get("Будха")
+    if su is not None and bu is not None and su.rashi == bu.rashi:
+        hits.append(YogaHit("Budha-Aditya", "sun_mercury", ("Сурья", "Будха"),
+                            "Солнце и Меркурий в одном знаке"))
+    return hits
+
+
 def signals(chart: VedicChart) -> list[Result]:
     """Минимальный контракт (решение №5): раши/накшатра грах, лагна, активная даша."""
     rows: list[Result] = []
@@ -377,6 +420,15 @@ def signals(chart: VedicChart) -> list[Result]:
         else:
             rows.append(Result.computed(
                 _rule("dignity", "0.1.0"), d, stability=g.stability, body=name, rashi=g.rashi,
+            ))
+    # §4.6 йоги (детектор I). Нужна лагна → без времени явный not_computed.
+    if chart.lagna is None:
+        rows.append(Result.missing(_rule("yoga", "0.1.0"), "no_birth_time"))
+    else:
+        for y in yogas(chart):
+            rows.append(Result.computed(
+                _rule("yoga", "0.1.0"), y.name, body=",".join(y.givers),
+                family=y.family, givers=list(y.givers), condition=y.rule,
             ))
     if chart.active_maha is not None:
         rows.append(Result.computed(
