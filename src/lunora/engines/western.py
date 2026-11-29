@@ -14,7 +14,7 @@ from __future__ import annotations
 
 import math
 from dataclasses import dataclass, field
-from datetime import UTC
+from datetime import UTC, datetime
 
 from lunora.calc import _ephem as eph
 from lunora.engines.result import Result, Rule
@@ -158,6 +158,22 @@ def _aspects(planets: dict[str, PlanetView]) -> tuple[AspectView, ...]:
                     ))
                     break
     return tuple(out)
+
+
+def aspect_keys_at(dt: datetime, lat: float, lon: float) -> frozenset[tuple[str, str, str]]:
+    """Ключи аспектов (a, b, type) на мгновение `dt` — сигнал устойчивости §4.5. Аспекты
+    зависят только от эклиптических долгот (не от ASC/места; lat/lon — ради единой сигнатуры
+    сигнала). У границы орба быстрое тело (Луна) может образовать/разорвать аспект в пределах
+    допуска времени — такой аспект помечается `range`."""
+    t = eph.instant(dt if dt.tzinfo else dt.replace(tzinfo=UTC))
+    planets: dict[str, PlanetView] = {}
+    for key, ru in _BODY_NAMES:
+        bp = eph.body(t, key)
+        planets[ru] = PlanetView(
+            name=ru, longitude=bp.lon, speed=bp.speed, sign=sign_name(bp.lon),
+            degree_in_sign=round(bp.lon % 30.0, 4), retrograde=bp.retrograde,
+        )
+    return frozenset((a.a, a.b, a.type) for a in _aspects(planets))
 
 
 def chart(moment: ResolvedMoment, lat: float, lon: float) -> WesternChart:

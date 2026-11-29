@@ -139,8 +139,16 @@ def _western(moment: ResolvedMoment, data: BirthData) -> WesternChart:
         houses_nc = cusp_rows[0].not_computed if cusp_rows else "no_birth_time"
         nc["house.cusp"] = houses_nc
 
+    # B-6 (§4.5): устойчивость каждого аспекта по итоговому предикату — аспект, который
+    # образуется/разрывается в пределах допуска времени, помечается range, а не выдаётся
+    # как установленный. Луна медленнее знаковой границы, но у края орба может пройти точку.
+    _atag, akey_configs = _stab(moment, lambda dt: western_engine.aspect_keys_at(dt, lat, lon))
+    center_keys = {(a.a, a.b, a.type) for a in ch.aspects}
+    stable_keys = (center_keys if akey_configs is None
+                   else set.intersection(*(set(c) for c in akey_configs)))
     aspects = [
-        Aspect(planet1=a.a, planet2=a.b, aspect_type=a.type, angle=a.angle, orb=a.orb)
+        Aspect(planet1=a.a, planet2=a.b, aspect_type=a.type, angle=a.angle, orb=a.orb,
+               stability="stable" if (a.a, a.b, a.type) in stable_keys else "range")
         for a in ch.aspects
     ]
 
@@ -264,18 +272,27 @@ def _vedic(moment: ResolvedMoment, data: BirthData,
     ]
     dasha_stab = nakshatra.stability if nakshatra is not None else "stable"
 
-    # §4.6 йоги (детектор I): computed → в карту; no_birth_time → явный not_computed
+    # §4.6 йоги (детектор I): computed → в карту; no_birth_time → явный not_computed.
+    # B-6 (§4.5): устойчивость йоги по итоговому предикату — йога, появляющаяся/исчезающая
+    # в пределах допуска времени (лагна у быстрого асцендента смещает кендру), помечается
+    # range, а не выдаётся как установленная.
     yoga_list: list[Yoga] = []
-    for r in rows:
-        if r.rule.id != "v.yoga":
-            continue
-        if r.is_computed:
+    yoga_rows = [r for r in rows if r.rule.id == "v.yoga"]
+    computed_yogas = [r for r in yoga_rows if r.is_computed]
+    if yoga_rows and not computed_yogas:
+        nc["yoga"] = yoga_rows[0].not_computed
+    elif computed_yogas:
+        _ytag, yname_configs = _stab(
+            moment, lambda dt: vedic_engine.yoga_names_at(dt, lat, lon), rate=_asc_rate(lat, lon))
+        stable_names = (None if yname_configs is None
+                        else set.intersection(*(set(c) for c in yname_configs)))
+        for r in computed_yogas:
+            ytag = "stable" if (stable_names is None or r.value in stable_names) else "range"
             yoga_list.append(Yoga(
                 name=r.value, family=r.detail.get("family", ""),
                 givers=list(r.detail.get("givers", [])), rule=r.detail.get("condition", ""),
+                stability=ytag,
             ))
-        else:
-            nc["yoga"] = r.not_computed
 
     return VedicChart(
         planets=planets, yogas=yoga_list, ayanamsha=round(ch.ayanamsha, 4),
