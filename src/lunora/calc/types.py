@@ -241,6 +241,10 @@ class ChineseChart:
 class PythagorasSquare:
     cells: dict[int, int] = field(default_factory=dict)
     working_numbers: tuple[int, int, int, int] = (0, 0, 0, 0)
+    era: str = "classic"  # classic | post2000 (§5.2 Александров, стр. 51–55)
+    # оверлей «потенциалов» для 2000+ (конвенция «после 2000»): НЕ единый квадрат, а возможности
+    potential_threshold: int | None = None  # N цифр в линии для доп. цифры (период тысячелетия)
+    potential_lines: list[str] = field(default_factory=list)  # линии, дающие опциональную цифру
 
 
 @dataclass
