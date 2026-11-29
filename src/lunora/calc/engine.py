@@ -199,11 +199,14 @@ def _asc_rate(lat: float, lon: float):
 # ─────────────────────────────── ведическая ───────────────────────────────
 
 
-def _vedic(moment: ResolvedMoment, data: BirthData) -> VedicChart:
+def _vedic(moment: ResolvedMoment, data: BirthData,
+           as_of_date: _date | None = None) -> VedicChart:
     """Продукт из `vedic.signals()`: раши/накшатра/пада грах, бхава, D9/D10, лагна, активная
-    даша; непосчитанное (нет времени) — явный `not_computed`."""
+    даша; непосчитанное (нет времени ИЛИ нет даты расчёта) — явный `not_computed`.
+
+    §1.4: `as_of_date` (дата расчёта) приходит параметром; движок не читает часы."""
     lat, lon = data.lat, data.lon
-    ch = vedic_engine.chart(moment, lat, lon)
+    ch = vedic_engine.chart(moment, lat, lon, now=as_of_date)
     rows = vedic_engine.signals(ch)
     nc: dict[str, str] = {}
 
@@ -529,12 +532,20 @@ def provenance(data: BirthData, moment: ResolvedMoment) -> dict:
     }
 
 
-def calculate(data: BirthData, moment: ResolvedMoment | None = None) -> FullChart:
-    """Полная карта по всем четырём системам из доказанных движков `lunora.engines.*`."""
+def calculate(
+    data: BirthData, moment: ResolvedMoment | None = None, *,
+    as_of_date: _date | None = None,
+) -> FullChart:
+    """Полная карта по всем четырём системам из доказанных движков `lunora.engines.*`.
+
+    §1.4 (детерминизм): `as_of_date` — дата расчёта активной даши/периодов. Приходит
+    параметром от границы (API/CLI), а не из часов движка. Без неё активная даша
+    оформляется явным `not_computed:no_as_of_date` (последовательность МД считается всегда).
+    """
     moment = moment or _moment(data)
     return FullChart(
         western=_western(moment, data),
-        vedic=_vedic(moment, data),
+        vedic=_vedic(moment, data, as_of_date),
         chinese=_chinese(moment, data),
         numerology=_numerology(data),
     )

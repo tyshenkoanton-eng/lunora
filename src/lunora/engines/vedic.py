@@ -245,10 +245,13 @@ def _graha_view(name: str, lon: float, retro: bool, lagna: float | None) -> Grah
     )
 
 
-def _vimshottari(moon_lon: float, birth: date, now: date) -> tuple[
+def _vimshottari(moon_lon: float, birth: date, now: date | None) -> tuple[
     tuple[DashaPeriod, ...], float, str | None, str | None
 ]:
-    """Махадаши (9, от накшатры Чандры), остаток первой МД, активные МД/АД на `now` (§4.3)."""
+    """Махадаши (9, от накшатры Чандры), остаток первой МД, активные МД/АД на `now` (§4.3).
+
+    `now is None` (§1.4 детерминизм): последовательность и остаток считаются, активные МД/АД —
+    нет (для них нужна дата расчёта, которая приходит параметром, а не из системных часов)."""
     n = nakshatra_index(moon_lon)
     f = (moon_lon % NAK_ARC) / NAK_ARC  # пройденная доля накшатры
     start_idx = n % 9
@@ -265,11 +268,12 @@ def _vimshottari(moon_lon: float, birth: date, now: date) -> tuple[
         cur = end
 
     active_maha = active_antara = None
-    for p in periods:
-        if p.start <= now < p.end:
-            active_maha = p.lord
-            active_antara = _antardasha(p, now)
-            break
+    if now is not None:
+        for p in periods:
+            if p.start <= now < p.end:
+                active_maha = p.lord
+                active_antara = _antardasha(p, now)
+                break
     return tuple(periods), balance, active_maha, active_antara
 
 
@@ -290,7 +294,10 @@ def _antardasha(maha: DashaPeriod, now: date) -> str | None:
 
 def chart(moment: ResolvedMoment, lat: float, lon: float,
           now: date | None = None) -> VedicChart:
-    """Ведическая карта на момент рождения; `now` — дата для активной даши (умолч. сегодня)."""
+    """Ведическая карта на момент рождения; `now` — дата расчёта для активной даши.
+
+    §1.4 (детерминизм): движок НЕ читает системные часы. `now is None` → активная даша не
+    считается (последовательность и остаток — считаются); дату расчёта передаёт вызывающий слой."""
     birth_utc = _primary(moment)
     t = eph.instant(birth_utc)
     ayan = eph.ayanamsha_lahiri_mean(t)
@@ -314,7 +321,7 @@ def chart(moment: ResolvedMoment, lat: float, lon: float,
     balance = active_maha = active_antara = None
     active_on = None
     if has_time:
-        active_on = now or datetime.now(UTC).date()
+        active_on = now  # §1.4: без даты расчёта (None) активная даша не считается — не часы
         mahadashas, balance, active_maha, active_antara = _vimshottari(
             grahas["Чандра"].longitude, moment.local_date, active_on
         )
@@ -440,4 +447,7 @@ def signals(chart: VedicChart) -> list[Result]:
         ))
     elif not chart.has_time:
         rows.append(Result.missing(_rule("dasha.vimshottari", DASHA_VERSION), "no_birth_time"))
+    else:
+        # есть время, но нет даты расчёта (§1.4) → активная даша не считается (не часы)
+        rows.append(Result.missing(_rule("dasha.vimshottari", DASHA_VERSION), "no_as_of_date"))
     return rows

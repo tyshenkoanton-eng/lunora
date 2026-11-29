@@ -29,6 +29,9 @@ NOT_COMPUTED_REASONS = frozenset(
         "rule_not_formalized",
         "out_of_v1",
         "table_not_verified",
+        # §1.4 детерминизм (ревью S4-2 B-01): «сегодня» приходит параметром, не из часов;
+        # без даты расчёта активная даша/период не считается (сама последовательность — да).
+        "no_as_of_date",
     }
 )
 STABILITY_TAGS = frozenset({"stable", "range", "undetermined", "convention"})

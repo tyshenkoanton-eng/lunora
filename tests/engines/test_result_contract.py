@@ -25,6 +25,9 @@ def test_reason_and_stability_vocabularies_match_spec():
         "rule_not_formalized",
         "out_of_v1",
         "table_not_verified",
+        # §1.4 детерминизм: дата расчёта приходит параметром; без неё активная даша/период
+        # не считается (сама последовательность — да).
+        "no_as_of_date",
     } == NOT_COMPUTED_REASONS
     assert {"stable", "range", "undetermined", "convention"} == STABILITY_TAGS
 
