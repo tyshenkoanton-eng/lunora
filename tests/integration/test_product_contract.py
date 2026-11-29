@@ -241,6 +241,46 @@ def test_derived_stability_signals_return_frozensets():
     assert isinstance(we.aspect_keys_at(dt, BIRTH.lat, BIRTH.lon), frozenset)
 
 
+def test_varga_d9_d10_inherit_range():
+    # B-6 хвост (§4.5): варги D9/D10 мельче раши (3°20′/3°) — при широком допуске времени
+    # Луна пересекает границу варги, и знак навамсы/дашамсы помечается range, даже если сам
+    # раши стабилен. На точном времени ложного range нет.
+    exact = calculate(BIRTH, as_of_date=AS_OF).vedic
+    assert all(p.navamsa_stability == "stable" and p.dashamsa_stability == "stable"
+               for p in exact.planets)
+    fuzzy = BirthData(
+        birth_date=date(1990, 3, 15), birth_time=time(14, 30), precision=P.APPROXIMATE,
+        lat=55.7558, lon=37.6173, timezone="Europe/Moscow", sex="m", full_name=FN, name="Роман")
+    chandra = next(p for p in calculate(fuzzy, as_of_date=AS_OF).vedic.planets
+                   if p.name == "Чандра")
+    assert chandra.navamsa_stability == "range"
+    assert chandra.dashamsa_stability == "range"
+
+
+def test_dm_strength_has_stability_no_false_range_on_exact():
+    # B-6 хвост: свод силы ГД несёт устойчивость; на точном времени — без ложного range
+    dm = calculate(BIRTH, as_of_date=AS_OF).chinese.dm_strength
+    assert dm is not None and dm.stability == "stable"
+
+
+def test_dm_class_signal_recomputable_at_instant():
+    # сигнал устойчивости свода силы ГД — пересчитываемый дискретный класс на мгновение
+    m = _moment(BIRTH)
+    dt = m.hypotheses[0].utc_start
+    cls = bz.day_master_class_at(dt, BIRTH.lon)
+    assert cls in {"strong", "weak", "mixed"}
+
+
+def test_dm_class_inherits_range_near_watch_boundary():
+    # B-6 хвост (§4.5): рождение у границы стражи (14:50) при ±180 мин — столп часа смещается,
+    # и свод силы ГД перестаёт быть определённым классом → stability range.
+    b = BirthData(
+        birth_date=date(1990, 3, 15), birth_time=time(14, 50), precision=P.APPROXIMATE,
+        lat=55.7558, lon=37.6173, timezone="Europe/Moscow", sex="m", full_name=FN, name="Роман")
+    dm = calculate(b, as_of_date=AS_OF).chinese.dm_strength
+    assert dm is not None and dm.stability == "range"
+
+
 def test_active_dasha_needs_as_of_date():
     # §1.4: без даты расчёта активная даша — явный not_computed:no_as_of_date (движок не читает
     # часы). Последовательность МД считается всегда — продукт не теряет её.

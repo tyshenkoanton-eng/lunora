@@ -361,6 +361,27 @@ def day_master_strength(chart: BaziChart) -> dict | None:
     }
 
 
+def day_master_class_at(dt: datetime, lon: float) -> str | None:
+    """Свод силы господина дня (§5.11) на мгновение `dt` — сигнал устойчивости §4.5.
+    Столбцы часа/дня (и значит свод) могут сместиться у границы стражи/23:00 в пределах допуска
+    времени. `None` — расчёт не дал полного набора. `lat` не нужен (столпы от TST и долготы)."""
+    t0 = dt if dt.tzinfo else dt.replace(tzinfo=UTC)
+    t = eph.instant(t0)
+    sun_lon = eph.body(t, "sun").lon
+    m = _month_index(sun_lon)
+    solar_year = _solar_year(t0)
+    year_p, month_p = _year_month_pillars(sun_lon, solar_year, m)
+    tst = eph.true_solar_time(t, lon).tst
+    day_p, hour_p, shifted = _day_hour_pillars(tst)
+    ch = BaziChart(
+        year=year_p, month=month_p, day=day_p, hour=hour_p, dayun=None,
+        sun_longitude=sun_lon, tst=tst, solar_year=solar_year, month_index=m,
+        day_shifted=shifted, has_time=True, dayun_not_computed=None,
+    )
+    dms = day_master_strength(ch)
+    return dms["class"] if dms else None
+
+
 def signals(chart: BaziChart) -> list[Result]:
     """Минимальный контракт (решение Антона №5): каждый столп; да-юнь или not_computed."""
     rows: list[Result] = []

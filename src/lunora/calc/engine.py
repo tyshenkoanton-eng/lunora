@@ -239,12 +239,21 @@ def _vedic(moment: ResolvedMoment, data: BirthData,
         sig = lambda dt, _n=body: vedic_engine.RASHIS[  # noqa: E731
             vedic_engine.rashi_index(_vedic_lon(dt, _n))]
         tag, values = _stab(moment, sig)
+        # B-6 (§4.5): варги D9/D10 — отдельная устойчивость (деление 3°20′/3° мельче раши,
+        # варга может смениться в допуске времени при стабильном знаке).
+        nav_sig = lambda dt, _n=body: vedic_engine.RASHIS[  # noqa: E731
+            vedic_engine.navamsa_sign(_vedic_lon(dt, _n))]
+        das_sig = lambda dt, _n=body: vedic_engine.RASHIS[  # noqa: E731
+            vedic_engine.dashamsa_sign(_vedic_lon(dt, _n))]
+        nav_tag, _ = _stab(moment, nav_sig)
+        das_tag, _ = _stab(moment, das_sig)
         planets.append(PlanetPosition(
             name=body, longitude=d["longitude"], sign=r.value,
             degree_in_sign=round(d["longitude"] % 30.0, 4), house=d["bhava"],
             stability=tag, values=values, near_boundary=(r.stability == "range"),
-            navamsa=d["navamsa"], dashamsa=d["dashamsa"], retrograde=bool(d["retrograde"]),
-            dignity=dig.get(body),
+            navamsa=d["navamsa"], dashamsa=d["dashamsa"],
+            navamsa_stability=nav_tag, dashamsa_stability=das_tag,
+            retrograde=bool(d["retrograde"]), dignity=dig.get(body),
         ))
         if body == "Чандра":
             nsig = lambda dt: vedic_engine.NAKSHATRAS[  # noqa: E731
@@ -403,6 +412,9 @@ def _chinese(moment: ResolvedMoment, data: BirthData) -> ChineseChart:
         season_row = next(r for r in sig if r.rule.id == "bz.dm.season")
         roots_row = next(r for r in sig if r.rule.id == "bz.dm.roots")
         support_row = next(r for r in sig if r.rule.id == "bz.dm.support")
+        # B-6 (§4.5): устойчивость свода по итоговому предикату — у границы стражи/23:00 столп
+        # часа/дня сместится в допуске времени, и свод силы ГД может сменить класс.
+        dm_tag, _ = _stab(moment, lambda dt: bazi_engine.day_master_class_at(dt, lon))
         dm_strength = DayMasterStrength(
             season_support=season_row.value, season_state=season_row.detail["state"],
             roots=[DayMasterRoot(pillar=x["pillar"], level=x["level"])
@@ -410,6 +422,7 @@ def _chinese(moment: ResolvedMoment, data: BirthData) -> ChineseChart:
             roots_support=roots_row.value, support_stems=list(support_row.detail["stems"]),
             support=support_row.value, strength_class=cls_row.value,
             can_vote=cls_row.can_vote, method_status=cls_row.method_status,
+            stability=dm_tag,
         )
 
     return ChineseChart(
