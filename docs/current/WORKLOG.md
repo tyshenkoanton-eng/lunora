@@ -407,3 +407,12 @@
 - **Сторож по значениям, не по ID (B-3/M-12):** новые тесты сверяют тело/значение сигнала с продуктом — позиции планет и достоинства поимённо (запад/веда), столпы и число десяти богов (Ба-Цзы), полный набор нумерологии. Выброс 1 из N или подмена значения теперь ловятся.
 - Тесты: `test_result_contract.py` +7 (M-10, голосование по method_status), `test_product_contract.py` +6 (сверка значений, нумерология в контракте, experimental не голосует). make verify (1197 passed) + slice-check — зелёные.
 - Дальше S4-2g: PR №2 детерминизм (as_of_date), PR №3 неопределённость производных.
+
+### S4-2g PR №2 (укрепление контракта) — детерминизм: as_of_date сквозь calculate() (2026-11-29)
+- Блокер внешнего ревью B-4: движок веды читал стенные часы (`datetime.now`) для активной даши → расчёт недетерминирован (ENGINE-SPEC §1.4). Исправлено: дата расчёта приходит **параметром** от границы, движок часов не читает.
+- `vedic.py`: `_vimshottari(moon_lon, birth, now: date|None)` — активная МД/антара считается только если `now` задан; `chart(..., now=None)` → `active_on = now` (убран `datetime.now(UTC).date()`). `signals()`: есть время, но нет даты расчёта → `Result.missing(..., "no_as_of_date")` (новая причина §1.4). Последовательность МД (`mahadashas`) считается всегда — не теряется.
+- `result.py`: `NOT_COMPUTED_REASONS += {"no_as_of_date"}` (детерминизм §1.4).
+- `engine.py`: `calculate(data, moment=None, *, as_of_date: date|None=None)` протаскивает дату в `_vedic(moment, data, as_of_date)` → `vedic.chart(..., now=as_of_date)`. Без неё активная даша — явный `not_computed:no_as_of_date`, но продукт несёт последовательность МД.
+- `api/routes.py`: часы читаются **на границе** (`as_of_date=datetime.now(UTC).date()`), не внутри движка — так §1.4 соблюдён, а API по-прежнему показывает актуальную дашу.
+- Тесты: `test_product_contract.py` +2 (`test_active_dasha_needs_as_of_date` — без даты `not_computed:no_as_of_date`, последовательность на месте; `test_calculate_is_deterministic_for_given_as_of_date` — повтор при фикс-дате даёт ту же активную дашу). `test_product_carries_active_dasha` теперь передаёт `as_of_date=AS_OF`. Словарь причин в `test_result_contract.py` обновлён. Golden веды (`now=NOW`) не затронут.
+- Дальше S4-2g: PR №3 неопределённость производных.

@@ -19,6 +19,8 @@ from lunora.engines.numerology import FullName
 from lunora.timeplace.resolve import resolve
 
 FN = FullName("Куликов", "Роман", "Николаевич")
+# §1.4: дата расчёта активной даши приходит параметром (не из часов). Фиксируем для golden.
+AS_OF = date(2026, 1, 1)
 BIRTH = BirthData(
     birth_date=date(1990, 3, 15), birth_time=time(14, 30), precision=P.EXACT,
     lat=55.7558, lon=37.6173, timezone="Europe/Moscow", sex="m", full_name=FN, name="Роман",
@@ -209,6 +211,24 @@ def test_no_time_losses_are_explicit_not_computed():
     assert c.chinese.not_computed["dayun"] == "no_birth_time"
 
 
+def test_active_dasha_needs_as_of_date():
+    # §1.4: без даты расчёта активная даша — явный not_computed:no_as_of_date (движок не читает
+    # часы). Последовательность МД считается всегда — продукт не теряет её.
+    c = calculate(BIRTH).vedic  # без as_of_date
+    assert c.active_maha is None
+    assert c.not_computed["dasha.vimshottari"] == "no_as_of_date"
+    assert c.dasha_periods  # последовательность МД на месте
+
+
+def test_calculate_is_deterministic_for_given_as_of_date():
+    # §1.4 детерминизм: при фиксированной as_of_date повторный расчёт даёт ту же активную дашу,
+    # независимо от стенных часов (раньше веда звала datetime.now).
+    a = calculate(BIRTH, as_of_date=AS_OF).vedic
+    b = calculate(BIRTH, as_of_date=AS_OF).vedic
+    assert a.active_maha == b.active_maha is not None
+    assert a.active_antara == b.active_antara
+
+
 def test_no_sex_dayun_is_explicit_not_computed():
     # без пола да-юнь — явный not_computed:no_sex (пол обязателен, но контракт держит причину)
     b = BirthData(birth_date=date(1990, 3, 15), birth_time=time(14, 30), precision=P.EXACT,
@@ -241,7 +261,7 @@ def test_product_carries_navamsa_dashamsa():
 
 
 def test_product_carries_active_dasha():
-    c = calculate(BIRTH).vedic
+    c = calculate(BIRTH, as_of_date=AS_OF).vedic
     assert c.active_maha is not None
     assert c.dasha_periods  # последовательность МД
 

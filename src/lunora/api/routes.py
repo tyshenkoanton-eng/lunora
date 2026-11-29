@@ -2,7 +2,7 @@ import hashlib
 import hmac
 import secrets
 import uuid
-from datetime import datetime
+from datetime import UTC, datetime
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy import select
@@ -154,7 +154,9 @@ async def onboard(req: OnboardRequest, telegram_id: int = Depends(require_telegr
             raise HTTPException(422, _name_reject_detail(exc)) from exc
 
         moment = resolve_moment(birth)
-        full = calculate(birth, moment)
+        # §1.4: часы читаются только на границе (здесь), не внутри движка —
+        # дата расчёта активной даши/периодов приходит параметром.
+        full = calculate(birth, moment, as_of_date=datetime.now(UTC).date())
 
         w = chart_to_dict(full.western)
         v = chart_to_dict(full.vedic)
