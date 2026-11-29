@@ -1,14 +1,21 @@
 """G17-S2: движки не тянут оракулы (ENGINE-SOURCES §6, ADR-001).
 
 pyswisseph и PyJHora — AGPL, только группа `[oracle]`; cnlunar, lunar-python,
-timezonefinder — оракулы тестов. Пакет `lunora.engines` не импортирует ни один из них.
+timezonefinder — оракулы тестов. Рантайм (`lunora.engines` И слой оркестрации `lunora.calc`,
+который зовёт движки) не импортирует ни один из них — иначе оракул попал бы в образ.
 Проверка статическая (по AST), чтобы ловить и ленивые импорты внутри функций.
+
+S4-2g №7 (B из ревью): проверка расширена с `engines/` на `calc/` — оракул, протащенный в
+слой оркестрации, прошёл бы прежнюю проверку мимо.
 """
 
 import ast
 import pathlib
 
-ENGINES = pathlib.Path(__file__).resolve().parents[2] / "src" / "lunora" / "engines"
+SRC = pathlib.Path(__file__).resolve().parents[2] / "src" / "lunora"
+ENGINES = SRC / "engines"
+# рантайм-пакеты, которые НЕ должны тянуть оракулы: движки + слой оркестрации
+RUNTIME_DIRS = (ENGINES, SRC / "calc")
 FORBIDDEN = {"swisseph", "jhora", "pyjhora", "cnlunar", "lunar_python", "timezonefinder"}
 
 
@@ -28,8 +35,9 @@ def test_engines_package_exists():
 
 def test_engines_do_not_import_oracles():
     bad = {
-        str(p.relative_to(ENGINES)): sorted(_imported_roots(p) & FORBIDDEN)
-        for p in ENGINES.rglob("*.py")
+        str(p.relative_to(SRC)): sorted(_imported_roots(p) & FORBIDDEN)
+        for d in RUNTIME_DIRS
+        for p in d.rglob("*.py")
         if _imported_roots(p) & FORBIDDEN
     }
     assert not bad, bad
