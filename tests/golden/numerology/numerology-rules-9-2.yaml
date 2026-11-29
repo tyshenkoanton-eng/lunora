@@ -1,7 +1,8 @@
 # Golden нумерологии G17-S2a — NUMEROLOGY-RULES.md §9.2 (27 кейсов + вариант G-N06 через пробел).
 # Эталон — сама спека: значения расшифрованы из таблицы §9.2 без пересчёта. Не подгонять под код.
-# G-D09/G-D10: эра post2000 — fail closed по решению Антона №2 (квадрат не выдаётся);
-# значения квадрата из §9.2 сохранены в evidence как справка.
+# G-D09/G-D10: эра post2000 — база квадрата считается + оверлей «потенциалов» по конвенции
+# Александрова «после 2000» (стр. 51–55): линия с ≥N цифрами даёт опциональную доп. цифру,
+# N = период тысячелетия (2000–2199 → N=1). Пример 01.01.2000 сверен с книгой дословно (S4-2d).
 id: G-N01
 layer: numerology
 status: active
@@ -983,24 +984,24 @@ expected:
 id: G-D09
 layer: numerology
 status: active
-case: 'первый день эры post2000: квадрат fail closed, числа даты считаются'
+case: 'post2000 01.01.2000: база 11/222/44 (книга стр. 51) + оверлей потенциалов, период N=1'
 input:
   birth_date: 01.01.2000
 reference:
-  source: NUMEROLOGY-RULES.md §9.2 (эталон — сама спека; метод — Баллиетт 1908, Александров)
+  source: Ал. Александров «Даты и судьбы», стр. 51–55 (конвенция «после 2000») + §9.2 (база/числа)
   settings:
     letter_table_id: balliett_ru_33/1
     vowel_set_id: ru_10/1
     normalization_version: norm/1
     summation: сплошь (M-11)
-    post2000: fail closed (решение Антона №2, 2026-11-21; ENGINE-SPEC §8.4)
-  captured_at: '2026-11-21'
-  captured_by: Claude (расшифровка таблицы §9.2 без пересчёта)
+    post2000: база считается; доп. цифры = оверлей «потенциалов» (линия ≥N, N=период), не единый квадрат
+  captured_at: '2026-11-29'
+  captured_by: Антон (стр. 51–55, референс) + Claude (формулировка алгоритма, стр. 51 пример дословно)
   evidence_file: evidence/numerology-rules-9-2.md
 versions:
   tz: not_used
   ephemeris: not_used
-  reference_service: NUMEROLOGY-RULES.md sha256 bb98394d…458d (git 55ea562)
+  reference_service: Александров стр. 51–55 (пример 1 1 2000 → 4 4 2 2 → 11/222/44) + §9.2
 expected:
 - path: LIFE_PATH
   value: 4
@@ -1008,31 +1009,43 @@ expected:
 - path: BIRTHDAY
   value: 1
   exact: true
-- path: PSYCHOMATRIX.not_computed
-  value: rule_not_formalized
+- path: WORK
+  value: [4, 4, 2, 2]
+  exact: true
+- path: CELLS
+  value: [2, 3, 0, 2, 0, 0, 0, 0, 0]
+  exact: true
+- path: PSYCHOMATRIX.era
+  value: post2000
+  exact: true
+- path: POTENTIALS.threshold
+  value: 1
+  exact: true
+- path: POTENTIALS.qualifying
+  value: [LINE_COL_1, LINE_COL_2, LINE_DIAG_DOWN, LINE_ROW_1, LINE_ROW_2]
   exact: true
 ---
 id: G-D10
 layer: numerology
 status: active
-case: 'post2000: квадрат fail closed, числа даты считаются'
+case: 'post2000 14.07.2015: плотная база, период N=1 → квалифицируются все 8 линий'
 input:
   birth_date: 14.07.2015
 reference:
-  source: NUMEROLOGY-RULES.md §9.2 (эталон — сама спека; метод — Баллиетт 1908, Александров)
+  source: Ал. Александров «Даты и судьбы», стр. 51–55 (конвенция «после 2000») + §9.2 (база/числа)
   settings:
     letter_table_id: balliett_ru_33/1
     vowel_set_id: ru_10/1
     normalization_version: norm/1
     summation: сплошь (M-11)
-    post2000: fail closed (решение Антона №2, 2026-11-21; ENGINE-SPEC §8.4)
-  captured_at: '2026-11-21'
-  captured_by: Claude (расшифровка таблицы §9.2 без пересчёта)
+    post2000: база считается; доп. цифры = оверлей «потенциалов» (линия ≥N, N=период), не единый квадрат
+  captured_at: '2026-11-29'
+  captured_by: Антон (стр. 51–55, референс) + Claude (формулировка алгоритма)
   evidence_file: evidence/numerology-rules-9-2.md
 versions:
   tz: not_used
   ephemeris: not_used
-  reference_service: NUMEROLOGY-RULES.md sha256 bb98394d…458d (git 55ea562)
+  reference_service: Александров стр. 51–55 + §9.2 (рабочие 20 2 18 9)
 expected:
 - path: LIFE_PATH
   value: 2
@@ -1040,8 +1053,20 @@ expected:
 - path: BIRTHDAY
   value: 5
   exact: true
-- path: PSYCHOMATRIX.not_computed
-  value: rule_not_formalized
+- path: WORK
+  value: [20, 2, 18, 9]
+  exact: true
+- path: CELLS
+  value: [3, 3, 0, 1, 1, 0, 1, 1, 1]
+  exact: true
+- path: PSYCHOMATRIX.era
+  value: post2000
+  exact: true
+- path: POTENTIALS.threshold
+  value: 1
+  exact: true
+- path: POTENTIALS.qualifying
+  value: [LINE_COL_1, LINE_COL_2, LINE_COL_3, LINE_DIAG_DOWN, LINE_DIAG_UP, LINE_ROW_1, LINE_ROW_2, LINE_ROW_3]
   exact: true
 ---
 id: G-D11

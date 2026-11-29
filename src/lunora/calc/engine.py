@@ -406,7 +406,18 @@ def _numerology(data: BirthData) -> NumerologyChart:
         cells_list = cells_res.value
         cells = {k: cells_list[k - 1] for k in range(1, 10)}
         work = res["WORK"].value if "WORK" in res else (0, 0, 0, 0)
-        square = PythagorasSquare(cells=cells, working_numbers=tuple(work))
+        pm = res.values.get("PSYCHOMATRIX")
+        era = pm.detail.get("era", "classic") if pm is not None else "classic"
+        # оверлей потенциалов 2000+ (Александров, стр. 51–55) — возможности, не единый квадрат
+        pot = res.values.get("POTENTIALS")
+        threshold = lines_opt = None
+        if pot is not None and pot.is_computed:
+            threshold = pot.value["threshold"]
+            lines_opt = list(pot.value["qualifying"])
+        square = PythagorasSquare(
+            cells=cells, working_numbers=tuple(work), era=era,
+            potential_threshold=threshold, potential_lines=lines_opt or [],
+        )
     elif cells_res is not None:
         square_nc = cells_res.not_computed
 

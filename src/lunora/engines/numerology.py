@@ -5,10 +5,12 @@
   - **дата** — квадрат Пифагора по методу Александрова и числа даты западной традиции.
 
 Fail closed (§0.2): вход, который нельзя посчитать однозначно, даёт `NumerologyInputError`
-с кодом; мягкие проверки (§1.4) — предупреждения, а не исправления. Квадрат для дат с
-01.01.2000 не выдаётся (`rule_not_formalized`, решение Антона №2 2026-11-21, ENGINE-SPEC
-§8.4). Проверка «кармический долг» — вне v1 (§4.3). Влияние линий (§5.5) и переходы (§7.2)
-считаются как пометки поверх базового квадрата и его не меняют.
+с кодом; мягкие проверки (§1.4) — предупреждения, а не исправления. Базовый квадрат считается
+для всех эпох; для дат 2000+ сверх базы идёт оверлей «потенциалов» по конвенции Александрова
+«после 2000» (стр. 51–55): тысячелетие ÷ 5 периодов по 200 лет, линия с ≥N цифрами даёт одну
+опциональную доп. цифру (`POTENTIALS`, стабильность `convention` — не единый квадрат). Проверка
+«кармический долг» — вне v1 (§4.3). Влияние линий (§5.5) и переходы (§7.2) считаются как пометки
+поверх базового квадрата и его не меняют.
 
 Тексты значений (охраняемые формулировки Александрова) сюда не входят — только арифметика.
 """
@@ -313,29 +315,68 @@ def _transitions(cells: list[int]) -> dict[str, dict[str, int]]:
     return out
 
 
-_SQUARE_KEYS = ("WORK", "CELLS", "LINES", "LEVELS", "INFLUENCE", "TRANSITIONS")
+_SQUARE_KEYS = ("WORK", "CELLS", "LINES", "LEVELS", "INFLUENCE", "TRANSITIONS", "POTENTIALS")
+
+
+def _period_n(year: int) -> int:
+    """Порог цифр в линии для одной доп. цифры (Александров, «после 2000», стр. 53).
+
+    Тысячелетие делится на 5 периодов по 200 лет; N = номер периода (1..5): 1-й период
+    тысячелетия — 1 цифра в линии достаточно, …, 5-й — 5. ХХ век (2-е тысячелетие, последние
+    200 лет) → N=5 = ровно классический порог «сильной линии»; 2000–2199 → N=1 (разрежённые
+    квадраты нового тысячелетия). `year ≥ 1900` гарантирован входом (`_MIN_DATE`)."""
+    within = year - (year // 1000) * 1000
+    return within // 200 + 1
+
+
+def _potentials(cells: list[int], n: int) -> dict[str, Any]:
+    """Оверлей «потенциалов» (Александров, после 2000): каждая линия с ≥N цифрами может дать
+    ОДНУ опциональную доп. цифру в любую свою ячейку (пустую — новая, занятую — усиление).
+
+    Это НЕ единый квадрат: у даты 2000+ разрежённая база + набор возможностей (книга приводит
+    несколько вариантов на один пример). Поэтому отдаём уровень ЛИНИЙ (какие квалифицируются),
+    а не навязываем раскладку; стабильность результата — `convention`."""
+    strength = {line: sum(cells[k - 1] for k in ks) for line, ks in LINES.items()}
+    qualifying = [line for line in LINES if strength[line] >= n]
+    return {
+        "threshold": n,
+        "qualifying": qualifying,
+        "strength": {line: strength[line] for line in qualifying},
+    }
 
 
 def _psychomatrix(d: date) -> dict[str, Result]:
-    if d >= _POST2000:
-        reason = "rule_not_formalized"  # §5.2, П-5: fail closed до сверки со стр. 51
-        out = {"PSYCHOMATRIX": Result.missing(_rule("PSYCHOMATRIX"), reason, era="post2000")}
-        out.update({k: Result.missing(_rule(k), reason) for k in _SQUARE_KEYS})
-        return out
-    work = _work_numbers(d)
+    era = "post2000" if d >= _POST2000 else "classic"
+    try:
+        work = _work_numbers(d)
+    except NumerologyInputError:
+        # вырожденное доп. число (w3≤0) на разрежённой дате — метод не определён. Для классики
+        # сохраняем прежний контракт (ошибка входа пробрасывается); для 2000+ — явный
+        # not_computed, как было до формализации (fail closed, без падения продукта).
+        if era == "post2000":
+            reason = "rule_not_formalized"
+            out = {"PSYCHOMATRIX": Result.missing(_rule("PSYCHOMATRIX"), reason, era=era)}
+            out.update({k: Result.missing(_rule(k), reason) for k in _SQUARE_KEYS})
+            return out
+        raise
     row = f"{d.day:02d}{d.month:02d}{d.year:04d}" + "".join(str(w) for w in work)
     cells = [row.count(str(k)) for k in range(1, 10)]
     strength = {line: sum(cells[k - 1] for k in ks) for line, ks in LINES.items()}
     levels = {f"CELL_{k}": level(cells[k - 1]) for k in range(1, 10)}
     levels |= {line: level(s) for line, s in strength.items()}
     return {
-        "PSYCHOMATRIX": Result.computed(_rule("PSYCHOMATRIX"), "classic", era="classic"),
+        # §5.2/стр. 51–55: база считается для всех эпох; у 2000+ сверх базы — оверлей потенциалов
+        "PSYCHOMATRIX": Result.computed(_rule("PSYCHOMATRIX"), era, era=era),
         "WORK": Result.computed(_rule("WORK"), work, digit_row=row),
         "CELLS": Result.computed(_rule("CELLS"), cells),
         "LINES": Result.computed(_rule("LINES"), strength),
         "LEVELS": Result.computed(_rule("LEVELS"), levels),
         "INFLUENCE": Result.computed(_rule("INFLUENCE"), _influence(cells, strength)),
         "TRANSITIONS": Result.computed(_rule("TRANSITIONS"), _transitions(cells)),
+        "POTENTIALS": Result.computed(
+            _rule("POTENTIALS"), _potentials(cells, _period_n(d.year)),
+            stability="convention", era=era,
+        ),
     }
 
 
@@ -493,6 +534,12 @@ def snapshot(r: NumerologyResult) -> dict[str, Any]:
         inf = r["INFLUENCE"].value
         out |= {f"INFLUENCE.{k}": inf[k] for k in ("dominant", "captured", "effective")}
         out["INFLUENCE.boosted"] = inf["boosted"]
+    if "PSYCHOMATRIX" in r and r["PSYCHOMATRIX"].is_computed:
+        out["PSYCHOMATRIX.era"] = r["PSYCHOMATRIX"].detail.get("era")
+    if "POTENTIALS" in r and r["POTENTIALS"].is_computed:
+        pot = r["POTENTIALS"].value
+        out["POTENTIALS.threshold"] = pot["threshold"]
+        out["POTENTIALS.qualifying"] = sorted(pot["qualifying"])
     if r.name is not None:
         out["name.working"] = r.name.working
         out["name.flags"] = sorted(r.name.flags)
