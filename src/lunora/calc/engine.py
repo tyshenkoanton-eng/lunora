@@ -34,6 +34,7 @@ from lunora.calc.types import (
     Nakshatra,
     NameNumber,
     NumerologyChart,
+    NumeroSignal,
     PlanetPosition,
     PythagorasSquare,
     TenGod,
@@ -388,6 +389,7 @@ def _chinese(moment: ResolvedMoment, data: BirthData) -> ChineseChart:
                    for x in roots_row.detail["roots"]],
             roots_support=roots_row.value, support_stems=list(support_row.detail["stems"]),
             support=support_row.value, strength_class=cls_row.value,
+            can_vote=cls_row.can_vote, method_status=cls_row.method_status,
         )
 
     return ChineseChart(
@@ -474,10 +476,21 @@ def _numerology(data: BirthData) -> NumerologyChart:
         if cell.not_computed is not None:
             nc[f"name.{store}"] = cell.not_computed
 
+    # канонический носитель (B-03/M-11): каждый сигнал движка в продукте, ничего не теряется молча
+    num_signals = [
+        NumeroSignal(
+            rule_id=r.rule.id, value=(r.value if r.is_computed else None),
+            stability=r.stability, not_computed=r.not_computed,
+            can_vote=r.can_vote, method_status=r.method_status,
+        )
+        for r in num_engine.signals(res)
+    ]
+
     return NumerologyChart(
         life_path=life_path or 0, birthday_number=birthday or 0,
         pythagoras=square, square_not_computed=square_nc,
-        name_numbers=name_numbers, name_change=name_change, not_computed=nc,
+        name_numbers=name_numbers, name_change=name_change,
+        signals=num_signals, not_computed=nc,
     )
 
 

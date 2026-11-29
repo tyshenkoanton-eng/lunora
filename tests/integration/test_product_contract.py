@@ -12,6 +12,7 @@ from lunora.calc.engine import calculate
 from lunora.calc.types import BirthData
 from lunora.calc.types import BirthTimePrecision as P
 from lunora.engines import bazi as bz
+from lunora.engines import numerology as num_engine
 from lunora.engines import vedic as vd
 from lunora.engines import western as we
 from lunora.engines.numerology import FullName
@@ -110,6 +111,90 @@ def test_bazi_product_covers_every_signal():
     product = calculate(BIRTH).chinese
     missing = techniques - _bazi_covered(product)
     assert not missing, f"сигналы Ба-Цзы потеряны в продукте: {missing}"
+
+
+# ──────────── сверка ЗНАЧЕНИЙ, а не только ID правил (ревью S4-2 B-3/M-12) ────────────
+# Старый сторож сравнивал множества ID: выброс 1 из N повторяющихся сигналов (планета, аспект,
+# достоинство, столп) или подмена значения проходили незамеченными. Ниже — сверка по телу сигнала.
+
+
+def _by_body(signals, rule_id: str) -> dict:
+    return {r.detail["body"]: r.value for r in signals
+            if r.rule.id == rule_id and r.is_computed and "body" in r.detail}
+
+
+def test_western_values_reach_product_by_body():
+    chart = we.chart(_moment(BIRTH), BIRTH.lat, BIRTH.lon)
+    sig = we.signals(chart)
+    product = calculate(BIRTH).western
+    # знак каждой планеты сверяем поимённо — ни одна не потеряна и не искажена
+    pos = _by_body(sig, "w.position")
+    prod_pos = {p.name: p.sign for p in product.planets}
+    assert prod_pos == pos, f"позиции планет в продукте ≠ сигналам: {pos} vs {prod_pos}"
+    # эссенциальные достоинства — поимённо
+    dig = _by_body(sig, "w.dignity.essential_own")
+    prod_dig = {d.name: d.value for d in product.dignities}
+    assert prod_dig == dig, f"достоинства в продукте ≠ сигналам: {dig} vs {prod_dig}"
+    # аспекты: число совпадает (ни один не выброшен)
+    n_aspect = sum(1 for r in sig if r.rule.id == "w.aspect" and r.is_computed)
+    assert len(product.aspects) == n_aspect
+
+
+def test_vedic_values_reach_product_by_body():
+    chart = vd.chart(_moment(BIRTH), BIRTH.lat, BIRTH.lon)
+    sig = vd.signals(chart)
+    product = calculate(BIRTH).vedic
+    rashi = _by_body(sig, "v.rashi")
+    rashi.pop("Лагна", None)  # лагна — отдельное поле продукта
+    prod_rashi = {p.name: p.sign for p in product.planets}
+    assert prod_rashi == rashi, f"раши грах в продукте ≠ сигналам: {rashi} vs {prod_rashi}"
+    dig = _by_body(sig, "v.dignity")
+    prod_dig = {p.name: p.dignity for p in product.planets if p.dignity}
+    assert prod_dig == dig, f"достоинства грах в продукте ≠ сигналам: {dig} vs {prod_dig}"
+
+
+def test_bazi_pillar_values_reach_product():
+    chart = bz.chart(_moment(BIRTH), BIRTH.lat, BIRTH.lon, sex=BIRTH.sex)
+    sig = {r.rule.id: r.value for r in bz.signals(chart) if r.is_computed}
+    product = calculate(BIRTH).chinese
+
+    def _name(p):
+        return p.stem + p.branch
+
+    assert _name(product.year_pillar) == sig["bz.pillar.year"]
+    assert _name(product.month_pillar) == sig["bz.pillar.month"]
+    assert _name(product.day_pillar) == sig["bz.pillar.day"]
+    assert _name(product.hour_pillar) == sig["bz.pillar.hour"]
+    # десять богов: ни один не потерян
+    n_gods = sum(1 for r in bz.signals(chart) if r.rule.id == "bz.ten_gods" and r.is_computed)
+    assert len(product.ten_gods) == n_gods
+
+
+def _numerology_covered(chart) -> set[str]:
+    return {s.rule_id for s in chart.signals}
+
+
+def test_numerology_product_covers_every_signal():
+    # B-03: нумерология теперь в контракте — каждый сигнал движка несётся в продукт
+    res = num_engine.calculate(birth_date=BIRTH.birth_date, name_birth=FN)
+    techniques = {r.rule.id for r in num_engine.signals(res)}
+    product = calculate(BIRTH).numerology
+    missing = techniques - _numerology_covered(product)
+    assert not missing, f"нумерологические сигналы потеряны в продукте: {missing}"
+    # значения совпадают с сигналами (не только ID)
+    sig_val = {r.rule.id: r.value for r in num_engine.signals(res) if r.is_computed}
+    prod_val = {s.rule_id: s.value for s in product.signals if s.not_computed is None}
+    assert prod_val == sig_val, "значения нумерологии в продукте разошлись с сигналами"
+
+
+def test_experimental_rule_cannot_vote():
+    # B-03: свод силы ГД — experimental, голосовать не может ни на уровне сигнала, ни в продукте
+    chart = bz.chart(_moment(BIRTH), BIRTH.lat, BIRTH.lon, sex=BIRTH.sex)
+    cls_row = next(r for r in bz.signals(chart) if r.rule.id == "bz.dm.class")
+    assert cls_row.method_status == "experimental"
+    assert cls_row.can_vote is False
+    dm = calculate(BIRTH).chinese.dm_strength
+    assert dm is not None and dm.can_vote is False and dm.method_status == "experimental"
 
 
 def test_no_time_losses_are_explicit_not_computed():

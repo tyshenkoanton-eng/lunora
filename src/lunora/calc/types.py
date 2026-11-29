@@ -237,6 +237,9 @@ class DayMasterStrength:
     support_stems: list[str]
     support: bool
     strength_class: str  # strong | weak | mixed
+    # допуск к голосованию (ревью S4-2 B-03): свод экспериментальный → в консенсус не идёт
+    can_vote: bool = False
+    method_status: str = "experimental"
 
 
 @dataclass
@@ -274,6 +277,19 @@ class ChineseChart:
 
 
 @dataclass
+class NumeroSignal:
+    """Канонический носитель одной величины нумерологии в продукте (ревью S4-2 B-03/M-11):
+    чтобы НИ ОДИН результат движка не терялся молча. UI-проекция (поля ниже) — отдельно."""
+
+    rule_id: str
+    value: Any | None = None
+    stability: str = "stable"
+    not_computed: str | None = None
+    can_vote: bool = True
+    method_status: str = "canonical"
+
+
+@dataclass
 class PythagorasSquare:
     cells: dict[int, int] = field(default_factory=dict)
     working_numbers: tuple[int, int, int, int] = (0, 0, 0, 0)
@@ -302,6 +318,8 @@ class NumerologyChart:
     name_numbers: dict[str, NameNumber] = field(default_factory=dict)
     # дельта «при рождении → сейчас» (§3.5): None, если name_current не задан
     name_change: dict[str, Any] | None = None
+    # канонический набор ВСЕХ сигналов нумерологии (B-03): ничего не теряется молча
+    signals: list[NumeroSignal] = field(default_factory=list)
     not_computed: dict[str, str] = field(default_factory=dict)
 
 
