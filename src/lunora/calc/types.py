@@ -216,6 +216,30 @@ class TenGod:
 
 
 @dataclass
+class DayMasterRoot:
+    """§5.11: корень господина дня — скрытый ствол его стихии в ветви и его уровень."""
+
+    pillar: str  # year | month | day | hour
+    level: str  # main | middle | residual
+
+
+@dataclass
+class DayMasterStrength:
+    """§5.11: сила господина дня — три признака (сезон/корни/опора) + свод «ведущий сезон».
+
+    Свод (`strength_class`) — авторское правило Луноры 0.2.0, `can_vote: false` до подписи
+    практика: strong ⇔ сезон И (корни ИЛИ опора); weak ⇔ ни один; иначе mixed («молчит»)."""
+
+    season_support: bool
+    season_state: str  # 旺 | 相 | 休 | 囚 | 死
+    roots: list[DayMasterRoot]
+    roots_support: bool
+    support_stems: list[str]
+    support: bool
+    strength_class: str  # strong | weak | mixed
+
+
+@dataclass
 class DaYun:
     direction: str  # 順 | 逆
     entry_date: str  # ISO
@@ -242,6 +266,7 @@ class ChineseChart:
     elements_hidden_only: list[str] = field(default_factory=list)  # 0 в count8, но есть в скрытых
     ten_gods: list[TenGod] = field(default_factory=list)  # §5.8 для проявленных и скрытых стволов
     month_command: str = ""  # §5.8 бог главного скрытого ствола ветви месяца
+    dm_strength: DayMasterStrength | None = None  # §5.11 (S4-2f) сила ГД, свод can_vote:false
     dayun: DaYun | None = None
     dayun_not_computed: str | None = None  # no_sex | no_birth_time
     pillars_not_computed: str | None = None  # no_birth_time (день/час)

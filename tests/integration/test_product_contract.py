@@ -98,6 +98,8 @@ def _bazi_covered(chart) -> set[str]:
         cov.add("bz.ten_gods")
     if chart.month_command:
         cov.add("bz.month_command")
+    if chart.dm_strength is not None:
+        cov |= {"bz.dm.season", "bz.dm.roots", "bz.dm.support", "bz.dm.class"}
     cov |= {f"bz.{k}" for k in chart.not_computed}
     return cov
 
