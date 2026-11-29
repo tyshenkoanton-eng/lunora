@@ -310,6 +310,57 @@ def element_balance(
     return count8, weighted, hidden_only
 
 
+# §5.11 — сила господина дня: три классических признака (得令/通根/得势). Числовых порогов в
+# текстах нет — все бинаризации авторские (Лунора). Уровни корня = позиция в скрытых стволах.
+_ROOT_LEVELS = ("main", "middle", "residual")
+# пятиступенчатая шкала 旺相休囚死 по r = (стихия месяца − стихия господина) mod 5
+_SEASON_STATE = {0: "旺", 4: "相", 1: "休", 2: "囚", 3: "死"}
+
+
+def day_master_strength(chart: BaziChart) -> dict | None:
+    """§5.11: три сигнала силы господина дня + свод «ведущий сезон» 0.2.0. `None` — нет полного
+    времени (нужны все четыре столпа). Свод авторский, `can_vote: false` до подписи практика.
+
+    - сезон (得令): стихия главного ци ветви месяца к ГД; поддержка при r ∈ {0 (旺), 4 (相)};
+    - корни (通根): скрытый ствол той же стихии, что ГД, в любой ветви; поддержка ⇔ есть корень
+      уровня «главный» ИЛИ корней ≥ 2;
+    - опора (得势): среди трёх прочих проявленных стволов (год/месяц/час) — той же стихии или
+      стихии ресурса (r ∈ {0, 4}); поддержка ⇔ таких ≥ 2."""
+    if chart.day is None or chart.hour is None:
+        return None
+    dm = chart.day.stem
+    main_month = HIDDEN_STEMS[chart.month.branch][0]
+    r_season = (main_month // 2 - dm // 2) % 5
+    season_support = r_season in (0, 4)
+
+    roots: list[tuple[str, str]] = []
+    for key, pv in (("year", chart.year), ("month", chart.month),
+                    ("day", chart.day), ("hour", chart.hour)):
+        for i, (s, _w) in enumerate(hidden_stems(pv.branch)):
+            if stem_element(s) == stem_element(dm):
+                roots.append((key, _ROOT_LEVELS[i]))
+    roots_support = any(lvl == "main" for _, lvl in roots) or len(roots) >= 2
+
+    support_stems = [key for key, pv in (("year", chart.year), ("month", chart.month),
+                                         ("hour", chart.hour))
+                     if (pv.stem // 2 - dm // 2) % 5 in (0, 4)]
+    support = len(support_stems) >= 2
+
+    if season_support and (roots_support or support):
+        dm_class = "strong"
+    elif not season_support and not roots_support and not support:
+        dm_class = "weak"
+    else:
+        dm_class = "mixed"
+    return {
+        "day_master": STEMS[dm], "element": stem_element(dm),
+        "season_support": season_support, "season_state": _SEASON_STATE[r_season],
+        "roots": roots, "roots_support": roots_support,
+        "support_stems": support_stems, "support": support,
+        "class": dm_class,
+    }
+
+
 def signals(chart: BaziChart) -> list[Result]:
     """Минимальный контракт (решение Антона №5): каждый столп; да-юнь или not_computed."""
     rows: list[Result] = []
@@ -382,6 +433,30 @@ def signals(chart: BaziChart) -> list[Result]:
         rows.append(Result.computed(
             _rule("month_command"), ten_god(main, dm), stability=chart.stability,
             stem=STEMS[main], branch=BRANCHES[chart.month.branch],
+        ))
+
+    # §5.11 сила господина дня: три сигнала + свод (нужны все четыре столпа)
+    dms = day_master_strength(chart)
+    if dms is None:
+        for rid in ("dm.season", "dm.roots", "dm.support", "dm.class"):
+            rows.append(Result.missing(_rule(rid), "no_birth_time", stability=chart.stability))
+    else:
+        rows.append(Result.computed(
+            _rule("dm.season"), dms["season_support"], stability=chart.stability,
+            state=dms["season_state"], day_master=dms["day_master"], element=dms["element"],
+        ))
+        rows.append(Result.computed(
+            _rule("dm.roots"), dms["roots_support"], stability=chart.stability,
+            roots=[{"pillar": p, "level": lvl} for p, lvl in dms["roots"]],
+        ))
+        rows.append(Result.computed(
+            _rule("dm.support"), dms["support"], stability=chart.stability,
+            stems=dms["support_stems"],
+        ))
+        rows.append(Result.computed(
+            _rule("dm.class"), dms["class"], stability="convention",
+            note="can_vote:false, ждёт подписи практика (§5.11)",
+            season=dms["season_support"], roots=dms["roots_support"], support=dms["support"],
         ))
 
     if chart.dayun is not None:

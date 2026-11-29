@@ -23,6 +23,8 @@ from lunora.calc.types import (
     BirthData,
     ChineseChart,
     DashaPeriod,
+    DayMasterRoot,
+    DayMasterStrength,
     DaYun,
     EssentialDignity,
     FullChart,
@@ -373,13 +375,28 @@ def _chinese(moment: ResolvedMoment, data: BirthData) -> ChineseChart:
     month_command = next(
         (r.value for r in sig if r.rule.id == "bz.month_command" and r.is_computed), "")
 
+    # §5.11 сила ГД: собираем из четырёх сигналов bz.dm.* (есть только при полном времени)
+    dm_strength = None
+    cls_row = next((r for r in sig if r.rule.id == "bz.dm.class" and r.is_computed), None)
+    if cls_row is not None:
+        season_row = next(r for r in sig if r.rule.id == "bz.dm.season")
+        roots_row = next(r for r in sig if r.rule.id == "bz.dm.roots")
+        support_row = next(r for r in sig if r.rule.id == "bz.dm.support")
+        dm_strength = DayMasterStrength(
+            season_support=season_row.value, season_state=season_row.detail["state"],
+            roots=[DayMasterRoot(pillar=x["pillar"], level=x["level"])
+                   for x in roots_row.detail["roots"]],
+            roots_support=roots_row.value, support_stems=list(support_row.detail["stems"]),
+            support=support_row.value, strength_class=cls_row.value,
+        )
+
     return ChineseChart(
         year_pillar=year, month_pillar=month, day_pillar=day, hour_pillar=hour,
         day_master=day_master, day_master_element=day_master_element,
         day_master_yin_yang=day_master_yin_yang, year_animal=_ANIMALS[ch.year.branch],
         visible_stem_counts=counts, hidden_stems=hidden, element_count8=count8,
         element_weighted=weighted, elements_hidden_only=hidden_only,
-        ten_gods=ten_gods, month_command=month_command, dayun=dayun,
+        ten_gods=ten_gods, month_command=month_command, dm_strength=dm_strength, dayun=dayun,
         dayun_not_computed=ch.dayun_not_computed, pillars_not_computed=pillars_nc,
         not_computed=nc,
     )
