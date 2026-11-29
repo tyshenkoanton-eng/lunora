@@ -226,6 +226,12 @@ def _vedic(moment: ResolvedMoment, data: BirthData,
     lagna_sign = lagna_stab = None
     lagna_vals = None
     lagna_stab = "stable"
+    # M1 (§1.5, решение Антона 2026-11-29 «вариант B»): без времени рождения пада/D9/D10 —
+    # not_computed ТАМ, ГДЕ значение плывёт за сутки (быстрые грахи: Луна и т.п.); у медленных
+    # грах (D9 Сатурна однозначен) значение сохраняется. Критерий «плывёт» = тег устойчивости
+    # по суткам ≠ stable (гипотеза без времени охватывает сутки целиком). «Недостоверное под
+    # видом посчитанного не отдаём» — не range с выдуманным значением, а явный not_computed.
+    no_time = moment.local_time is None
     for r in rashi_rows:
         d = r.detail
         body = d["body"]
@@ -247,11 +253,19 @@ def _vedic(moment: ResolvedMoment, data: BirthData,
             vedic_engine.dashamsa_sign(_vedic_lon(dt, _n))]
         nav_tag, _ = _stab(moment, nav_sig)
         das_tag, _ = _stab(moment, das_sig)
+        # M1 вариант B: без времени, если варга плывёт за сутки → not_computed (не range).
+        nav_nc = no_time and nav_tag != "stable"
+        das_nc = no_time and das_tag != "stable"
+        if nav_nc:
+            nc[f"grahas.{body}.navamsa"] = "no_birth_time"
+        if das_nc:
+            nc[f"grahas.{body}.dashamsa"] = "no_birth_time"
         planets.append(PlanetPosition(
             name=body, longitude=d["longitude"], sign=r.value,
             degree_in_sign=round(d["longitude"] % 30.0, 4), house=d["bhava"],
             stability=tag, values=values, near_boundary=(r.stability == "range"),
-            navamsa=d["navamsa"], dashamsa=d["dashamsa"],
+            navamsa=None if nav_nc else d["navamsa"],
+            dashamsa=None if das_nc else d["dashamsa"],
             navamsa_stability=nav_tag, dashamsa_stability=das_tag,
             retrograde=bool(d["retrograde"]), dignity=dig.get(body),
         ))
@@ -259,9 +273,17 @@ def _vedic(moment: ResolvedMoment, data: BirthData,
             nsig = lambda dt: vedic_engine.NAKSHATRAS[  # noqa: E731
                 vedic_engine.nakshatra_index(_vedic_lon(dt, "Чандра"))]
             ntag, _ = _stab(moment, nsig)
+            # пада (3°20′) мельче накшатры: без времени Луна проходит несколько пад за сутки →
+            # пада not_computed; сама накшатра Луны остаётся (с пометкой range, §1.5).
+            psig = lambda dt: vedic_engine.pada(_vedic_lon(dt, "Чандра"))  # noqa: E731
+            ptag, _ = _stab(moment, psig)
+            pada_nc = no_time and ptag != "stable"
+            if pada_nc:
+                nc["moon.pada"] = "no_birth_time"
             lord = vedic_engine.nakshatra_lord(vedic_engine.nakshatra_index(d["longitude"]))
-            nakshatra = Nakshatra(name=d["nakshatra"], pada=d["pada"], lord=lord,
-                                  stability=ntag, near_boundary=(r.stability == "range"))
+            nakshatra = Nakshatra(name=d["nakshatra"], pada=None if pada_nc else d["pada"],
+                                  lord=lord, stability=ntag,
+                                  near_boundary=(r.stability == "range"))
 
     active_maha = active_antara = None
     dasha_nc = None

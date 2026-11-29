@@ -211,6 +211,35 @@ def test_no_time_losses_are_explicit_not_computed():
     assert c.chinese.not_computed["dayun"] == "no_birth_time"
 
 
+def test_vedic_no_time_pada_varga_not_computed_per_planet():
+    # M1 (§1.5, вариант B): без времени пада/D9/D10 — not_computed ТАМ, где значение плывёт за
+    # сутки (Луна ~12°/сут → несколько пад/варг), а у медленных грах (D9 однозначен) сохраняются.
+    b = BirthData(birth_date=date(1990, 3, 15), birth_time=None, precision=P.UNKNOWN,
+                  lat=55.7558, lon=37.6173, timezone="Europe/Moscow", sex="m", full_name=FN)
+    v = calculate(b).vedic
+    chandra = next(p for p in v.planets if p.name == "Чандра")
+    # Луна: варги и пада не выдаются как посчитанные — явный not_computed, не выдуманное значение
+    assert chandra.navamsa is None and chandra.dashamsa is None
+    assert v.not_computed["grahas.Чандра.navamsa"] == "no_birth_time"
+    assert v.not_computed["grahas.Чандра.dashamsa"] == "no_birth_time"
+    assert v.moon_nakshatra.pada is None
+    assert v.not_computed["moon.pada"] == "no_birth_time"
+    # накшатра Луны при этом ОСТАЁТСЯ (§1.5: считается, пусть и неточно) — не воздержание
+    assert v.moon_nakshatra.name
+    # вариант B (не «всё подряд»): хотя бы у одной медленной грахи навамса сохранена
+    assert any(p.navamsa is not None for p in v.planets), \
+        [(p.name, p.navamsa) for p in v.planets]
+
+
+def test_vedic_exact_time_varga_pada_present():
+    # контроль: при точном времени пада/D9/D10 посчитаны (не None), not_computed пуст по ним
+    v = calculate(BIRTH, as_of_date=AS_OF).vedic
+    chandra = next(p for p in v.planets if p.name == "Чандра")
+    assert chandra.navamsa is not None and chandra.dashamsa is not None
+    assert v.moon_nakshatra.pada is not None
+    assert "moon.pada" not in v.not_computed
+
+
 def test_conditional_yoga_inherits_range():
     # B-6 (§4.5): при неточном времени (±60 мин) асцендент смещает кендру → йога Ручака
     # появляется/исчезает в пределах допуска. Та же йога помечается range, а не выдаётся

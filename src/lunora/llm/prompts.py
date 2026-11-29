@@ -79,8 +79,10 @@ def format_chart_data(chart_dict: dict) -> str:
                 continue
             lines.append(f"- {p['name']}: {p['degree_in_sign']}° {sign}")
         if nak := v.get("moon_nakshatra"):
+            # M1: без времени пада — not_computed (None); накшатра остаётся, паду не выдумываем.
+            pada = f" (pada {nak['pada']})" if nak.get("pada") is not None else ""
             lines.append(
-                f"- Накшатра Луны: {nak['name']} (pada {nak['pada']}), владыка — {nak['lord']}"
+                f"- Накшатра Луны: {nak['name']}{pada}, владыка — {nak['lord']}"
             )
         if dasha := v.get("dasha_periods"):
             current = next((d for d in dasha if d["start_year"] <= 2026 <= d["end_year"]), None)
