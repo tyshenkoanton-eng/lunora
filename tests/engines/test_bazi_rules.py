@@ -5,6 +5,8 @@
 направление да-юнь по секте и полу. Эталонные карты — в test_golden_bazi.
 """
 
+from datetime import datetime, timedelta
+
 import pytest
 
 from lunora.engines import bazi
@@ -43,27 +45,55 @@ def test_day_pillar_jdn(y, m, d, expect):
     assert bazi.pillar_name((j + 9) % 10, (j + 1) % 12) == expect
 
 
-def test_five_tigers_month_stem():
-    # §5.3 五虎遁: ствол месяца 寅 (m=0) по стволу года
-    table = {0: 2, 1: 4, 2: 6, 3: 8, 4: 0}  # 甲→丙, 乙→戊, 丙→庚, 丁→壬, 戊→甲
-    for y_stem, expect in table.items():
-        assert (2 * y_stem + 2 + 0) % 10 == expect
-        assert (2 * (y_stem + 5) + 2 + 0) % 10 == expect  # 己…癸 повторяют 甲…戊
+# §5.3/§5.5 五虎遁/五鼠遁 — проверяем через ДВИЖОК (bazi._year_month_pillars / _day_hour_pillars),
+# а не повторяя формулу в теле теста (M2 ревью: прежние тесты были тавтологичны). 10 подряд лет и
+# 10 подряд дней перебирают все 10 стволов — покрытие полное.
+
+# 五虎遁: ствол месяца 寅 (m=0) по стволу года. Классическая таблица: 甲/己→丙, 乙/庚→戊,
+# 丙/辛→庚, 丁/壬→壬, 戊/癸→甲.
+_FIVE_TIGERS = {0: 2, 1: 4, 2: 6, 3: 8, 4: 0, 5: 2, 6: 4, 7: 6, 8: 8, 9: 0}
 
 
-def test_five_rats_hour_stem():
-    # §5.5 五鼠遁: ствол часа 子 по стволу дня
-    table = {0: 0, 1: 2, 2: 4, 3: 6, 4: 8}  # 甲→甲, 乙→丙, 丙→戊, 丁→庚, 戊→壬
-    for d_stem, expect in table.items():
-        assert (2 * d_stem + 0) % 10 == expect
+@pytest.mark.parametrize("solar_year", range(1984, 1994))  # стволы года 甲…癸 подряд
+def test_five_tigers_month_stem_via_engine(solar_year):
+    y_stem = (solar_year - 4) % 10
+    _, month = bazi._year_month_pillars(0.0, solar_year, 0)  # m=0 → месяц 寅
+    assert month.branch == 2  # 寅
+    assert month.stem == _FIVE_TIGERS[y_stem], (solar_year, y_stem)
 
 
-@pytest.mark.parametrize("hour,branch", [
-    (23, 0), (0, 0), (1, 1), (13, 7), (15, 8), (21, 11),
+# 五鼠遁: ствол часа 子 по стволу дня. Классическая таблица: 甲/己→甲, 乙/庚→丙, 丙/辛→戊,
+# 丁/壬→庚, 戊/癸→壬.
+_FIVE_RATS = {0: 0, 1: 2, 2: 4, 3: 6, 4: 8, 5: 0, 6: 2, 7: 4, 8: 6, 9: 8}
+
+
+@pytest.mark.parametrize("offset", range(10))  # 10 подряд дней → все 10 стволов дня
+def test_five_rats_hour_stem_via_engine(offset):
+    # час 子 (00:00 TST) — ветвь 0; ствол часа обязан совпасть с таблицей по стволу дня
+    tst = datetime(2000, 1, 1, 0, 0) + timedelta(days=offset)
+    day, hour, shifted = bazi._day_hour_pillars(tst)
+    assert hour.branch == 0 and not shifted  # 子, день не сдвинут
+    assert hour.stem == _FIVE_RATS[day.stem], (tst, day.stem)
+
+
+@pytest.mark.parametrize("hh,mm,branch,shifted", [
+    (22, 59, 11, False),  # 亥, день ещё прежний
+    (23, 0, 0, True),     # 子: вход поздней Крысы → столп дня = дата + 1 (§5.4)
+    (0, 0, 0, False),     # 子, день не сдвинут
+    (0, 59, 0, False),    # 子
+    (1, 0, 1, False),     # 丑
 ])
-def test_hour_branch(hour, branch):
-    # §5.5: ветвь_часа = floor((часы+1)/2) mod 12; 23:00–00:59 → 子
-    assert ((hour + 1) // 2) % 12 == branch
+def test_hour_branch_and_day_shift_at_watch_boundary(hh, mm, branch, shifted):
+    # M2: стык стражи 23:00 — частая ошибка. Проверяем через движок `_day_hour_pillars`: и ветвь
+    # часа, и сдвиг столпа дня на границе. TST (без пояса), соседние дни сверяются по столпу.
+    base = datetime(2000, 1, 1, hh, mm)
+    day, hour, got_shift = bazi._day_hour_pillars(base)
+    assert hour.branch == branch, (hh, mm, hour.branch)
+    assert got_shift is shifted
+    # при сдвиге столп дня = столп следующего календарного дня
+    j_next = bazi.jdn(2000, 1, 2)
+    if shifted:
+        assert day.stem == (j_next + 9) % 10 and day.branch == (j_next + 1) % 12
 
 
 def test_month_index_from_sun_longitude():

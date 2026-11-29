@@ -9,7 +9,6 @@ M6 (сходящийся/расходящийся): направление ас�
 Теперь шаг мгновенный (1 мин).
 """
 
-from lunora.engines import western as we
 from lunora.engines.vedic import dignity
 from lunora.engines.western import PlanetView, WesternChart, _aspects, _dignity_row
 
