@@ -401,6 +401,33 @@ def yogas(chart: VedicChart) -> list[YogaHit]:
     return hits
 
 
+def _natal_grahas(t, lat: float, lon: float) -> tuple[dict[str, GrahaView], float]:
+    """Грахи + лагна на мгновение `t` (без даши) — общая часть для `chart()` и проверки
+    устойчивости производных (§4.5). Возвращает (грахи, сидерическая лагна)."""
+    lagna = eph.sidereal(eph.angles(t, lat, lon).asc, t)
+    grahas: dict[str, GrahaView] = {}
+    for key, ru in _GRAHA_NAMES:
+        slon, retro = _sidereal_geometric(t, key)
+        grahas[ru] = _graha_view(ru, slon, retro, lagna)
+    rahu = eph.sidereal(eph.mean_node(t), t)
+    for nm, nlon in (("Раху", rahu), ("Кету", (rahu + 180.0) % 360.0)):
+        grahas[nm] = _graha_view(nm, nlon, False, lagna)
+    return grahas, lagna
+
+
+def yoga_names_at(dt: datetime, lat: float, lon: float) -> frozenset[str]:
+    """Имена йог (§4.6) на мгновение `dt` — сигнал устойчивости §4.5. Нужна лагна (кендры),
+    поэтому йога может появляться/исчезать в пределах допуска времени у быстрого асцендента."""
+    t = eph.instant(dt if dt.tzinfo else dt.replace(tzinfo=UTC))
+    grahas, lagna = _natal_grahas(t, lat, lon)
+    ch = VedicChart(
+        grahas=grahas, lagna=lagna, lagna_rashi=RASHIS[rashi_index(lagna)],
+        mahadashas=(), dasha_balance_years=None, active_maha=None, active_antara=None,
+        active_on=None, has_time=True, ayanamsha=0.0,
+    )
+    return frozenset(y.name for y in yogas(ch))
+
+
 def signals(chart: VedicChart) -> list[Result]:
     """Минимальный контракт (решение №5): раши/накшатра грах, лагна, активная даша."""
     rows: list[Result] = []

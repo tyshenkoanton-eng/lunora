@@ -93,6 +93,8 @@ class Aspect:
     aspect_type: str
     angle: float
     orb: float
+    # §4.5: «range», если аспект образуется/разрывается в пределах допуска времени (B-6).
+    stability: str = "stable"
 
 
 @dataclass
@@ -155,6 +157,9 @@ class Yoga:
     family: str  # pancha_mahapurusha | sun_mercury
     givers: list[str] = field(default_factory=list)
     rule: str = ""
+    # §4.5: «range», если йога появляется/исчезает в пределах допуска времени (B-6) —
+    # напр. Махапуруша зависит от кендры, а лагна у быстрого асцендента может сместить знак.
+    stability: str = "stable"
 
 
 @dataclass

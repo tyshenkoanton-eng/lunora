@@ -211,6 +211,36 @@ def test_no_time_losses_are_explicit_not_computed():
     assert c.chinese.not_computed["dayun"] == "no_birth_time"
 
 
+def test_conditional_yoga_inherits_range():
+    # B-6 (§4.5): при неточном времени (±60 мин) асцендент смещает кендру → йога Ручака
+    # появляется/исчезает в пределах допуска. Та же йога помечается range, а не выдаётся
+    # как установленная (ложная определённость производного сигнала).
+    exact = BIRTH  # precision EXACT (допуск 0)
+    fuzzy = BirthData(
+        birth_date=date(1990, 3, 15), birth_time=time(14, 30), precision=P.APPROXIMATE_60,
+        lat=55.7558, lon=37.6173, timezone="Europe/Moscow", sex="m", full_name=FN, name="Роман")
+    ye = {y.name: y.stability for y in calculate(exact, as_of_date=AS_OF).vedic.yogas}
+    yf = {y.name: y.stability for y in calculate(fuzzy, as_of_date=AS_OF).vedic.yogas}
+    assert ye.get("Ruchaka") == "stable", ye     # точное время — йога установлена
+    assert yf.get("Ruchaka") == "range", yf       # неточное — та же йога помечена нестабильной
+
+
+def test_aspects_have_stability_and_no_false_range_on_exact():
+    # B-6: на точном времени аспекты не получают ложный range; поле устойчивости присутствует
+    c = calculate(BIRTH, as_of_date=AS_OF).western
+    assert c.aspects
+    assert all(a.stability == "stable" for a in c.aspects), \
+        [(a.planet1, a.planet2, a.stability) for a in c.aspects]
+
+
+def test_derived_stability_signals_return_frozensets():
+    # сигналы устойчивости производных — хешируемые множества (контракт stability())
+    m = _moment(BIRTH)
+    dt = m.hypotheses[0].utc_start
+    assert isinstance(vd.yoga_names_at(dt, BIRTH.lat, BIRTH.lon), frozenset)
+    assert isinstance(we.aspect_keys_at(dt, BIRTH.lat, BIRTH.lon), frozenset)
+
+
 def test_active_dasha_needs_as_of_date():
     # §1.4: без даты расчёта активная даша — явный not_computed:no_as_of_date (движок не читает
     # часы). Последовательность МД считается всегда — продукт не теряет её.
