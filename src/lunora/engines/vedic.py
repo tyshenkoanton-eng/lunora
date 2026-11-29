@@ -312,10 +312,11 @@ def chart(moment: ResolvedMoment, lat: float, lon: float,
     for key, ru in _GRAHA_NAMES:
         slon, retro = _sidereal_geometric(t, key)
         grahas[ru] = _graha_view(ru, slon, retro, lagna)
-    # §2.6/Р-9: в ведической — средние узлы
+    # §2.6/Р-9: в ведической — средние узлы. M4: средний узел ретрограден по природе
+    # (движется по эклиптике назад) → retrograde=True для обоих (Раху/Кету), не зашитый False.
     rahu = eph.sidereal(eph.mean_node(t), t)
     for nm, nlon in (("Раху", rahu), ("Кету", (rahu + 180.0) % 360.0)):
-        grahas[nm] = _graha_view(nm, nlon, False, lagna)
+        grahas[nm] = _graha_view(nm, nlon, True, lagna)
 
     mahadashas: tuple[DashaPeriod, ...] = ()
     balance = active_maha = active_antara = None
@@ -412,7 +413,7 @@ def _natal_grahas(t, lat: float, lon: float) -> tuple[dict[str, GrahaView], floa
         grahas[ru] = _graha_view(ru, slon, retro, lagna)
     rahu = eph.sidereal(eph.mean_node(t), t)
     for nm, nlon in (("Раху", rahu), ("Кету", (rahu + 180.0) % 360.0)):
-        grahas[nm] = _graha_view(nm, nlon, False, lagna)
+        grahas[nm] = _graha_view(nm, nlon, True, lagna)  # M4: средний узел — ретро по природе
     return grahas, lagna
 
 

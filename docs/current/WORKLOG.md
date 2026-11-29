@@ -463,3 +463,8 @@
   - `test_hour_branch_and_day_shift_at_watch_boundary` — 22:59/23:00/00:00/00:59/01:00 через `_day_hour_pillars`: ветвь часа + сдвиг столпа дня на границе 23:00 (§5.4).
 - **M3 (битая ссылка на оракул-дифф):** evidence и docstring ссылались на несуществующий `tests/engines/test_bazi_oracle_diff.py`. Файл независимой сверки существует — `tests/diff/test_bazi_oracle.py` (сверка движка с lunar-python + cnlunar, два известных класса расхождений). Ссылки исправлены; тест проходит (оба оракула в venv).
 - Подчистка lint: убран мёртвый импорт `western as we` в `test_numeric_precision.py`, укорочены 3 комментария >99 симв. verify + slice-check зелёные (44 slice-check, lint All checks passed).
+
+### G17-S4-2g M4 — средний узел ретрограден (2026-11-29)
+- Из внешнего ревью. Раху/Кету строились с зашитым `retrograde=False` в двух местах (`chart` и `_natal_grahas`). Средний узел движется по эклиптике назад → по природе ретрограден. Решение Антона (2026-11-29): средний узел = всегда `retrograde=True`.
+- Движок: оба узлообразующих места → `_graha_view(nm, nlon, True, lagna)`. Классические грахи сохраняют реальное направление из эфемерид.
+- Тест `test_mean_node_is_retrograde`: Раху и Кету ретро, Сурья — нет. Golden веды и оракул-дифф без регрессий (32 passed).

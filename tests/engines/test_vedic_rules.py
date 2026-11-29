@@ -54,3 +54,17 @@ def test_navamsa_vargottama():
     # варготтама: D1 и D9 совпадают (B Гуру 29°46′ Мины → обе Мина)
     lon = 359.766
     assert vedic.rashi_index(lon) == vedic.navamsa_sign(lon) == 11
+
+
+def test_mean_node_is_retrograde():
+    # §2.6/M4: средний узел движется по эклиптике назад → Раху и Кету помечаются
+    # retrograde=True (не зашитым False). Проверяем через общий узлообразующий путь.
+    from datetime import UTC, datetime
+
+    from lunora.calc import _ephem as eph
+
+    t = eph.instant(datetime(2000, 1, 1, 12, 0, tzinfo=UTC))
+    grahas, _ = vedic._natal_grahas(t, 55.75, 37.62)
+    assert grahas["Раху"].retrograde and grahas["Кету"].retrograde
+    # классическая граха сохраняет реальное направление (Солнце не ретроградно)
+    assert not grahas["Сурья"].retrograde
