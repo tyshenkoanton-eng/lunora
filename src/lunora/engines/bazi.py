@@ -455,6 +455,7 @@ def signals(chart: BaziChart) -> list[Result]:
         ))
         rows.append(Result.computed(
             _rule("dm.class"), dms["class"], stability="convention",
+            method_status="experimental",  # свод «ведущий сезон» — не голосует до подписи практика
             note="can_vote:false, ждёт подписи практика (§5.11)",
             season=dms["season_support"], roots=dms["roots_support"], support=dms["support"],
         ))

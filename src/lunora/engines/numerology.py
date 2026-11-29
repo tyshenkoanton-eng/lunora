@@ -514,6 +514,12 @@ def _name_change(birth: NormalizedName, current: FullName) -> dict[str, Result]:
     return out
 
 
+def signals(r: NumerologyResult) -> list[Result]:
+    """Контракт результата (ревью S4-2 B-03): плоский список всех величин нумерологии как
+    `Result`. Раньше нумерология была вне сигнального контракта — сторож продукта её не видел."""
+    return list(r.values.values())
+
+
 def snapshot(r: NumerologyResult) -> dict[str, Any]:
     """Плоская раскладка результата по путям golden-кейсов."""
     out: dict[str, Any] = {}

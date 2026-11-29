@@ -75,3 +75,46 @@ def test_result_is_immutable():
     r = Result.computed(Rule("x", "0.1.0"), 1)
     with pytest.raises(AttributeError):
         r.value = 2  # type: ignore[misc]
+
+
+# ── типизированный допуск к голосованию + инварианты (ревью S4-2 B-03/M-10) ──
+
+
+def test_empty_computed_without_value_or_reason_rejected():
+    # M-10: прямой конструктор не должен давать «пустое посчитанное» (value None без not_computed)
+    with pytest.raises(ValueError, match="M-10"):
+        Result(rule=Rule("x", "0.1.0"))
+
+
+def test_canonical_result_votes_by_default():
+    r = Result.computed(Rule("w.position", "0.1.0"), "Лев")
+    assert r.method_status == "canonical" and r.can_vote is True
+
+
+def test_experimental_rule_defaults_to_no_vote():
+    r = Result.computed(Rule("bz.dm.class", "0.1.0"), "strong",
+                        stability="convention", method_status="experimental")
+    assert r.can_vote is False
+
+
+def test_experimental_cannot_be_forced_to_vote():
+    with pytest.raises(ValueError, match="experimental"):
+        Result.computed(Rule("bz.dm.class", "0.1.0"), "strong",
+                        method_status="experimental", can_vote=True)
+
+
+def test_canonical_rule_may_be_marked_non_voting():
+    # да-юнь: правило каноническое, но даты грубые → явный can_vote=False допустим
+    r = Result.computed(Rule("v.dasha.vimshottari", "0.1.0"), "Будха",
+                        stability="range", can_vote=False)
+    assert r.can_vote is False and r.method_status == "canonical"
+
+
+def test_not_computed_does_not_vote():
+    r = Result.missing(Rule("x", "0.1.0"), "no_birth_time")
+    assert r.can_vote is False
+
+
+def test_unknown_method_status_rejected():
+    with pytest.raises(ValueError, match="method_status"):
+        Result.computed(Rule("x", "0.1.0"), 1, method_status="guessed")

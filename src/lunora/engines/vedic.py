@@ -433,7 +433,8 @@ def signals(chart: VedicChart) -> list[Result]:
     if chart.active_maha is not None:
         rows.append(Result.computed(
             _rule("dasha.vimshottari", DASHA_VERSION), chart.active_maha,
-            stability="range", antara=chart.active_antara, on=chart.active_on.isoformat(),
+            stability="range", can_vote=False,  # даты до года — не голосуют (§4.3)
+            antara=chart.active_antara, on=chart.active_on.isoformat(),
             sequence=[p.lord for p in chart.mahadashas],
             note="can_vote:false, даты до года (§4.3)",
         ))
