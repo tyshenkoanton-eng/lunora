@@ -1,0 +1,82 @@
+# G17-S4-2g №4 (B-7): golden §3.4 — эссенциальные достоинства по Лилли.
+#
+# Пробел ревью: §3.4 (самый проработанный раздел спеки) без единого golden — только юнит с
+# захардкоженными числами. Здесь — независимый эталон по ПУБЛИЧНОЙ классической таблице Лилли
+# (Christian Astrology, «A ready Table… Fortitudes and Debilities», с. 115: обитель +5,
+# экзальтация +4, триплицитет +3, терм +2, фас +1; изгнание −5, падение −4, перегрин −5).
+# Ожидаемые значения выведены ВРУЧНУЮ из классических правил (обитель/экзальтация/триплицитет
+# по секте/термы Птолемея/фасы-деканы халдейского порядка), не из нашего движка. Долгот эфемерид
+# здесь нет: вход — (планета, знак, градус, секта), поэтому эталон не зависит от сервиса-референса.
+# 152-ФЗ: во входе нет ПДн (фиксированные позиции, не карта человека).
+layer: dignity
+source: "Лилли, Christian Astrology, с. 104/115 (public domain); правила §3.1–3.4"
+cases:
+  - id: GW-DIG-01-domicile-triplicity
+    note: "Солнце в Льве днём: обитель (+5) + триплицитет огня днём (+3); фас 10–20° Льва — Юпитер"
+    planet: Солнце
+    sign: Лев
+    degree: 15
+    is_day: true
+    value: 8
+    peregrine: false
+    components: {domicile: 5, triplicity: 3}
+
+  - id: GW-DIG-02-exaltation-face
+    note: "Сатурн в Весах днём: экзальтация (+4) + триплицитет воздуха днём (+3) + фас (+1, Сатурн 10–20° Весов)"
+    planet: Сатурн
+    sign: Весы
+    degree: 10
+    is_day: true
+    value: 8
+    peregrine: false
+    components: {exaltation: 4, triplicity: 3, face: 1}
+
+  - id: GW-DIG-03-fall-offset
+    note: "Марс в Раке ночью: падение (−4), но триплицитет воды (+3) и терм (+2) → итог +1, НЕ перегрин"
+    planet: Марс
+    sign: Рак
+    degree: 5
+    is_day: false
+    value: 1
+    peregrine: false
+    components: {triplicity: 3, term: 2, fall: -4}
+
+  - id: GW-DIG-04-detriment-with-term
+    note: "Венера в Овне днём: изгнание (−5), но собственный терм (+2) → −3, НЕ перегрин (§8.4 Р-4)"
+    planet: Венера
+    sign: Овен
+    degree: 10
+    is_day: true
+    value: -3
+    peregrine: false
+    components: {term: 2, detriment: -5}
+
+  - id: GW-DIG-05-peregrine
+    note: "Луна в Близнецах днём: ни одного достоинства и без изгнания/падения → перегрин, −5 отдельной строкой"
+    planet: Луна
+    sign: Близнецы
+    degree: 25
+    is_day: true
+    value: -5
+    peregrine: true
+    components: {}
+
+  - id: GW-DIG-06-sect-night
+    note: "Юпитер в Овне ночью: триплицитет огня НОЧЬЮ (+3) → +3"
+    planet: Юпитер
+    sign: Овен
+    degree: 25
+    is_day: false
+    value: 3
+    peregrine: false
+    components: {triplicity: 3}
+
+  - id: GW-DIG-07-sect-day-peregrine
+    note: "Тот же Юпитер в Овне ДНЁМ: дневной управитель триплицитета огня — Солнце, не Юпитер → перегрин −5 (зависимость от секты)"
+    planet: Юпитер
+    sign: Овен
+    degree: 25
+    is_day: true
+    value: -5
+    peregrine: true
+    components: {}
