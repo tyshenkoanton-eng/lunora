@@ -139,7 +139,7 @@ class WesternChart:
 @dataclass
 class Nakshatra:
     name: str
-    pada: int
+    pada: int | None  # M1: None = not_computed без времени (пада мельче накшатры, §1.5)
     lord: str
     stability: str = "stable"
     near_boundary: bool = False
