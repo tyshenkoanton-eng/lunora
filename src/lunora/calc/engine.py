@@ -37,6 +37,7 @@ from lunora.calc.types import (
     TenGod,
     VedicChart,
     WesternChart,
+    Yoga,
 )
 from lunora.engines import bazi as bazi_engine
 from lunora.engines import numerology as num_engine
@@ -257,8 +258,22 @@ def _vedic(moment: ResolvedMoment, data: BirthData) -> VedicChart:
     ]
     dasha_stab = nakshatra.stability if nakshatra is not None else "stable"
 
+    # §4.6 йоги (детектор I): computed → в карту; no_birth_time → явный not_computed
+    yoga_list: list[Yoga] = []
+    for r in rows:
+        if r.rule.id != "v.yoga":
+            continue
+        if r.is_computed:
+            yoga_list.append(Yoga(
+                name=r.value, family=r.detail.get("family", ""),
+                givers=list(r.detail.get("givers", [])), rule=r.detail.get("condition", ""),
+            ))
+        else:
+            nc["yoga"] = r.not_computed
+
     return VedicChart(
-        planets=planets, ayanamsha=round(ch.ayanamsha, 4), moon_nakshatra=nakshatra,
+        planets=planets, yogas=yoga_list, ayanamsha=round(ch.ayanamsha, 4),
+        moon_nakshatra=nakshatra,
         dasha_periods=dasha_periods, dasha_stability=dasha_stab,
         active_maha=active_maha, active_antara=active_antara,
         lagna_sign=lagna_sign, lagna_stability=lagna_stab, lagna_values=lagna_vals,
