@@ -1,0 +1,927 @@
+{
+  "schema_version": "1",
+  "school": "numerology",
+  "cells": [
+    {
+      "key": "numerology.number.0",
+      "factor": "цифра 0 в общем смысле",
+      "slice": "number",
+      "text": "Ноль в нумерологии — знак пустого места и снятых границ. В дате рождения он говорит о свободе выбора и о потенциале, который пока не нашёл формы. Оборотная сторона — расплывчатость, одиночество и ощущение пустоты в близких отношениях. Когда нулей в вашем расчёте много, помогает чёткое направление и надёжная опора: без них свобода остаётся просто пространством.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Sepharial",
+          "source": "The Kabala of Numbers",
+          "bucket": "free"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.number.1",
+      "factor": "цифра 1 в общем смысле",
+      "slice": "number",
+      "text": "Единица — число начала: инициативы, самостоятельности и воли идти первым. Она подталкивает выдвигать собственные идеи и брать ответственность за решения. Если энергии слишком много, она может перейти в упрямство, нежелание слушать других и зависимость от похвалы. Когда единиц в вашем расчёте много, полезно направлять эту силу на создание, а не на давление.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Sepharial",
+          "source": "The Kabala of Numbers",
+          "bucket": "free"
+        },
+        {
+          "author": "Louis P. Sloane",
+          "source": "Numbers: Their Occult Power and Mystic Virtue",
+          "bucket": "free"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.number.2",
+      "factor": "цифра 2 в общем смысле",
+      "slice": "number",
+      "text": "Двойка — число пары и связи. Она про умение слышать другого, действовать сообща и поддерживать. Цена такой чуткости — сомнения, излишняя мягкость и привычка подстраиваться. Если двоек в вашем расчёте много, важно не забывать о собственном голосе и делить обязанности, а не брать чужое на себя.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Sepharial",
+          "source": "The Kabala of Numbers",
+          "bucket": "free"
+        },
+        {
+          "author": "Louis P. Sloane",
+          "source": "Numbers: Their Occult Power and Mystic Virtue",
+          "bucket": "free"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.number.3",
+      "factor": "цифра 3 в общем смысле",
+      "slice": "number",
+      "text": "Тройка связывает любопытство, творчество и живое общение. Это число, в котором идея находит слова и форму. Когда оно звучит слабо или избыточно, появляются разбросанность, суета и незавершённые дела. Если троек в вашем расчёте много, полезно давать творчеству выход и выбирать одно-два дела, а не хвататься за всё сразу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Sepharial",
+          "source": "The Kabala of Numbers",
+          "bucket": "free"
+        },
+        {
+          "author": "Louis P. Sloane",
+          "source": "Numbers: Their Occult Power and Mystic Virtue",
+          "bucket": "free"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.number.4",
+      "factor": "цифра 4 в общем смысле",
+      "slice": "number",
+      "text": "Четвёрка отвечает за земное, прочное и осязаемое: порядок, труд и устойчивую основу. Её сила — выносливость, бережливость и умение довести работу до конкретного результата. Обратная сторона — скованность, осторожность до страха нового и цепляние за привычное. Если четвёрок много, полезно оставлять в устоявшемся укладе место для перемен.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Sepharial",
+          "source": "The Kabala of Numbers",
+          "bucket": "free"
+        },
+        {
+          "author": "Louis P. Sloane",
+          "source": "Numbers: Their Occult Power and Mystic Virtue",
+          "bucket": "free"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.number.5",
+      "factor": "цифра 5 в общем смысле",
+      "slice": "number",
+      "text": "Пятёрка — число движения, перемен и живого интереса к миру. Она тянется к новым впечатлениям, не терпит однообразия и соединяет рассудок с чутьём. Её тень — непостоянство и привычка бросать дело на полпути. Если пятёрок в вашем расчёте много, помогают заранее оговорённые рамки и привычка доводить начатое до конца.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Sepharial",
+          "source": "The Kabala of Numbers",
+          "bucket": "free"
+        },
+        {
+          "author": "Louis P. Sloane",
+          "source": "Numbers: Their Occult Power and Mystic Virtue",
+          "bucket": "free"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.number.6",
+      "factor": "цифра 6 в общем смысле",
+      "slice": "number",
+      "text": "Шестёрка — число заботы, красоты и справедливости. Она тянет к гармонии, ответственности за близких и готовности помогать. В лучшем проявлении это отзывчивость и тепло; в худшем — самоотдача без границ и забота, которую никто не просил. Если шестёрок много, полезно помнить и о собственных потребностях.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Sepharial",
+          "source": "The Kabala of Numbers",
+          "bucket": "free"
+        },
+        {
+          "author": "Louis P. Sloane",
+          "source": "Numbers: Their Occult Power and Mystic Virtue",
+          "bucket": "free"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.number.7",
+      "factor": "цифра 7 в общем смысле",
+      "slice": "number",
+      "text": "Семёрка связана с глубиной, анализом и подведением итогов. Она даёт зрелый взгляд, интерес к скрытому смыслу и способность отстраниться, чтобы оценить пережитое. Считается, что и удача у неё есть, но приходит она после настоящих усилий. Если семёрок много, полезно сохранять время для уединения и не уходить в гордую замкнутость.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Sepharial",
+          "source": "The Kabala of Numbers",
+          "bucket": "free"
+        },
+        {
+          "author": "Louis P. Sloane",
+          "source": "Numbers: Their Occult Power and Mystic Virtue",
+          "bucket": "free"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.number.8",
+      "factor": "цифра 8 в общем смысле",
+      "slice": "number",
+      "text": "Восьмёрка — число ответственности, силы и устойчивости. Она про умение организовывать, держать слово и вести крупные замыслы до конца. Тень этого числа — жёсткость, властность и желание всё держать под контролем. Если восьмёрок много, стоит сочетать влияние с вниманием к людям, а не только с контролем.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Sepharial",
+          "source": "The Kabala of Numbers",
+          "bucket": "free"
+        },
+        {
+          "author": "Louis P. Sloane",
+          "source": "Numbers: Their Occult Power and Mystic Virtue",
+          "bucket": "free"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.number.9",
+      "factor": "цифра 9 в общем смысле",
+      "slice": "number",
+      "text": "Девятка — число завершения большого круга и передачи накопленного опыта. Она даёт широту взгляда, сочувствие и интерес к общему благу. Если же чувство справедливости становится личной обидой, появляются зависть и мстительность. Когда девяток много, полезно беречь внутренние силы и направлять заботу в общее дело, а не замыкаться в себе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Sepharial",
+          "source": "The Kabala of Numbers",
+          "bucket": "free"
+        },
+        {
+          "author": "Louis P. Sloane",
+          "source": "Numbers: Their Occult Power and Mystic Virtue",
+          "bucket": "free"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.1",
+      "factor": "число жизненного пути 1",
+      "slice": "life_path",
+      "text": "Число жизненного пути показывает главную задачу и качества, с которыми вы её решаете. Единица — путь самостоятельного лидера: вы строите своё и способны вести за собой. Важно принимать решения, не оглядываясь на каждое мнение, и при этом не давить на тех, кто рядом. Эти силы заложены с рождения, но раскрываются только через вашу собственную активность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.2",
+      "factor": "число жизненного пути 2",
+      "slice": "life_path",
+      "text": "Число жизненного пути описывает основную тему жизни и ваши опорные качества. Двойка — путь того, кто умеет договариваться, чувствует людей и видит спор с обеих сторон. Сила этого пути — такт и чуткость. Важно не раствориться в чужих нуждах и сохранить собственную линию, иначе помощь другим превращается в привычную жертвенность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.3",
+      "factor": "число жизненного пути 3",
+      "slice": "life_path",
+      "text": "Число жизненного пути подсказывает, чем наполнена ваша дорога. Тройка — путь творца и рассказчика: вам важно говорить своё, вдохновлять других и воплощать замыслы в живое дело. Идти по нему легче, когда вы не боитесь быть на виду и позволяете себе радость. Тень пути — рассеянность и привычка начинать новое, не завершив прежнее.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.4",
+      "factor": "число жизненного пути 4",
+      "slice": "life_path",
+      "text": "Число жизненного пути задаёт сюжет жизни и качества, которые в нём раскрываются. Четвёрка — путь надёжного созидателя: вы доводите дело до конца, держите порядок и опираетесь на проверенное. Такой путь не быстрый, но прочный, и он приносит уважение. Ваша задача — не увязнуть в привычном и искать, где внутри порядка найдётся место новому.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.5",
+      "factor": "число жизненного пути 5",
+      "slice": "life_path",
+      "text": "Число жизненного пути показывает задачу, которую вы решаете, и качества, которые в ней нужны. Пятёрка — путь перемен: вам важно двигаться, пробовать и не жить в тесных рамках. Он закаляет характер, но требует внутреннего порядка, иначе свобода оборачивается рассеянностью. Ваша задача — превращать тягу к новому в дело с результатом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.6",
+      "factor": "число жизненного пути 6",
+      "slice": "life_path",
+      "text": "Число жизненного пути определяет главную тему жизни и качества, которые в ней проявляются. Шестёрка — путь человека, который заботится: вы чувствуете ответственность за близких, тянетесь к справедливости и легко становитесь наставником. Здесь важен баланс, иначе забота без границ превращается в тяжёлую ношу. Ваша задача — поддерживать других и не забывать о себе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.7",
+      "factor": "число жизненного пути 7",
+      "slice": "life_path",
+      "text": "Число жизненного пути указывает, по какой дороге вы идёте и что на ней оттачиваете. Семёрка — путь исследователя: вам нужно проверять, докапываться до сути и не верить первому впечатлению. Он часто одинокий, но именно на нём вырастает настоящее понимание. Ваша задача — не прятаться от мира и со временем делиться найденным с теми, кто придёт следом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.8",
+      "factor": "число жизненного пути 8",
+      "slice": "life_path",
+      "text": "Число жизненного пути показывает, какой опыт и какая задача вас ждут. Восьмёрка — путь управления и масштаба: вам даётся умение довести крупное дело до результата. Дорога это непростая, она учит соотносить власть со справедливостью. Ваша задача — обращать влияние и признание на общее благо.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.9",
+      "factor": "число жизненного пути 9",
+      "slice": "life_path",
+      "text": "Девятка в числе жизненного пути задаёт смысл вашей дороги. Это путь человека, который заботится о мире шире собственного круга. Здесь вы учитесь сочувствовать, прощать и доводить дело до общей пользы. Ваша задача — не проходить мимо чужой беды: именно в этом раскрывается сила пути.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        },
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.11",
+      "factor": "число жизненного пути 11",
+      "slice": "life_path",
+      "text": "Число жизненного пути 11 относят к мастер-числам, и встречается оно нечасто. Такой путь связан с вдохновением, озарением и ролью проводника, который может зажечь других. Он требует смелости и ответственности: светить другим по силам лишь тому, кто готов выйти вперёд. Ваша задача — откликаться на зов пути, а не уходить в тишину.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.22",
+      "factor": "число жизненного пути 22",
+      "slice": "life_path",
+      "text": "Число жизненного пути 22 тоже относят к мастер-числам; его главная тема — масштаб. Этот путь про воплощение замыслов в дело, которое служит многим, и про управление большими задачами. Нужны и организаторский талант, и чувство справедливости, и верность данному слову. Вам стоит не распыляться и не списывать себя заранее: потенциал раскрывается через труд и ответственность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    },
+    {
+      "key": "numerology.life_path.33",
+      "factor": "число жизненного пути 33",
+      "slice": "life_path",
+      "text": "Число жизненного пути 33 попадается редко и входит в мастер-числа, которые не принято сворачивать до однозначной цифры. Считается, что оно усиливает качества шестёрки: заботу, любовь и служение. Получить такое число пути непросто, но как образ высшего служения оно читается ясно. Ваша задача — видеть в нём приглашение к состраданию и творчеству, а не ярлык.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "О. В. Сергачева",
+          "source": "Сергачева. Нумерология. Как рассчитать свою судьбу",
+          "bucket": "paid"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
+        }
+      ]
+    }
+  ]
+}
