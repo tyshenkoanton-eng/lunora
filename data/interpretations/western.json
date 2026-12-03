@@ -4229,6 +4229,2178 @@
           "note": "добавлены два голоса (grey, веб; только идея-референс, текст наш); текст переписан, пометка «нужен второй голос» снята; PD-источника по Плутону нет (открыт в 1930)"
         }
       ]
+    },
+    {
+      "key": "western.sign.jupiter.1",
+      "factor": "Юпитер в знаке «Овен»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Овне делает рост делом инициативы: удача приходит, когда вы берёте на себя лидерство, начинаете и вдохновляете других. Вы энергичны, убедительны и мыслите крупно, но склонны обещать больше, чем успеваете, и принимать несогласие слишком лично. Помогают терпение и привычка обдумать шаг до действия.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.2",
+      "factor": "Юпитер в знаке «Телец»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Тельце связывает рост с осязаемым результатом: вам важны практичность, надёжность и то, что можно увидеть и потрогать. Вы щедры, но разборчивы и не любите быстрых схем обогащения. Тень — склонность к излишествам и самобаловству.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.3",
+      "factor": "Юпитер в знаке «Близнецы»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Близнецах расширяется через любопытство, слово и общение: вам легко даются языки, поездки и обмен идеями, вы остроумны и открыты. Тень — разбросанность, многословие и обещания, которые трудно выполнить. Удача растёт, когда идеи доводятся до дела.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.4",
+      "factor": "Юпитер в знаке «Рак»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Раке даёт тёплую, сочувственную щедрость: удача приходит через заботу, интуицию и воображение, в том числе в делах дома и недвижимости, нередко с поддержкой семьи. Тень — мечтательность и привычка копить на случай беды.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.5",
+      "factor": "Юпитер в знаке «Лев»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер во Льве — великодушие, организаторские способности и готовность отвечать за других. Удача идёт через творчество, детей и умение вдохновлять. Тень — тщеславие, любовь к показному и преувеличенное самомнение.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.6",
+      "factor": "Юпитер в знаке «Дева»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Деве даёт аналитическое, осторожное расширение: вы умеете отделять главное от второстепенного, и успех приходит через мастерство, службу и внимание к деталям. Тень — придирчивость и недооценка собственных масштабов.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.7",
+      "factor": "Юпитер в знаке «Весы»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Весах расширяется через сотрудничество: вы дружелюбны, справедливы, умеете подбодрить других и любите красоту, искусство и право. Тень — излишества, погоня за одобрением и желание всех примирить.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.8",
+      "factor": "Юпитер в знаке «Скорпион»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Скорпионе — трудолюбие, ресурсность и способность вкладываться в дело целиком; у вас есть внутренняя сила, магнетизм и чутьё в финансах. Тень — скрытность и властность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.9",
+      "factor": "Юпитер в знаке «Стрелец»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Стрельце стоит в своём знаке: широта души, идеализм, вера, интерес к обучению, праву и путешествиям. Вы вызываете доверие и вдохновляете. Тень — категоричность и обещания шире возможностей.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.10",
+      "factor": "Юпитер в знаке «Козерог»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Козероге расширяется дисциплиной: честность, изобретательность и поэтапный подход; вы стремитесь к материальному успеху через организацию и ответственность. Тень — излишняя осторожность, недоверие к удаче и холодная серьёзность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.11",
+      "factor": "Юпитер в знаке «Водолей»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Водолее связывает рост с идеями на благо многих: гуманизм, реформы, групповые проекты и нестандартное мышление; в команде вы работаете хорошо. Тень — отстранённость и забвение личных нужд.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.jupiter.12",
+      "factor": "Юпитер в знаке «Рыбы»",
+      "slice": "planet_in_sign",
+      "text": "Юпитер в Рыбах — сострадательная, духовная щедрость: рост через помощь другим, воображение и интерес к метафизике. Тень — размытые границы, наивность и растворение в чужих проблемах.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Jupiter in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Jupiter in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.1",
+      "factor": "Сатурн в знаке «Овен»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Овне соединяет дисциплину с инициативой: вы способны быть собранным лидером и не боитесь работать долго. Страх проявить себя порой тормозит самоутверждение, а соперничество подстёгивает. Учитесь опираться на себя без жёсткости.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.2",
+      "factor": "Сатурн в знаке «Телец»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Тельце — упорство и стремление к материальной безопасности. Риск — скупость и тревога о завтрашнем дне, страх потери и зависимости. Устойчивость растёт, если запасы не становятся самоцелью.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.3",
+      "factor": "Сатурн в знаке «Близнецы»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Близнецах придаёт мысли серьёзность и организованность: вы умеете сосредоточиться на сложном. Тень — скептицизм, пессимизм и нервное напряжение; в лёгком общении порой неловко.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.4",
+      "factor": "Сатурн в знаке «Рак»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Раке — забота и тревога о близких: вы ответственны за дом и семью, но можете чувствовать себя одиноким в потребности в тепле и быть строгим родителем. Помогает признание собственных эмоциональных нужд.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.5",
+      "factor": "Сатурн в знаке «Лев»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн во Льве — сильная воля, организаторский талант и самостоятельность при трудности выражать тепло и желание внимания. Потребность в любви есть, но показывать её непросто.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.6",
+      "factor": "Сатурн в знаке «Дева»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Деве — трудолюбие, точность, организованность и перфекционизм; можно чувствовать себя перегруженным рутиной и деталями. Учитесь допускать несовершенство.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.7",
+      "factor": "Сатурн в знаке «Весы»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Весах — взвешенность и справедливость, которые внушают доверие; решения порой даются медленно из-за желания учесть все стороны. Помогает ясность личных приоритетов.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.8",
+      "factor": "Сатурн в знаке «Скорпион»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Скорпионе — самодисциплина, терпение и глубина: вы устойчивы в трудных обстоятельствах, но замкнуты и не всегда легко выражаете сильные чувства.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.9",
+      "factor": "Сатурн в знаке «Стрелец»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Стрельце — зрелость взглядов, любовь к простоте и ясности, философская серьёзность; успех приходит позже, но надолго. Тень — жёсткие убеждения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.10",
+      "factor": "Сатурн в знаке «Козерог»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Козероге стоит в своём знаке: сильный инстинкт самосохранения, ответственность, амбиции и умение работать на долгий результат; можно быть слишком суровым к себе. Награда приходит постепенно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.11",
+      "factor": "Сатурн в знаке «Водолей»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Водолее — рациональный, объективный подход и верность принципам; вы цените беспристрастность, но можете плохо понимать чужие цели. Полезно учиться терпимости и прощению.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.saturn.12",
+      "factor": "Сатурн в знаке «Рыбы»",
+      "slice": "planet_in_sign",
+      "text": "Сатурн в Рыбах — непростое сочетание: границы и дисциплина размываются, порядок удерживать трудно, зато велики чуткость и воображение. Учитесь ставить рамки себе и другим.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Saturn in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Saturn in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.1",
+      "factor": "Уран в знаке «Овен»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Овне — поколение, для которого важны самостоятельность, личная свобода и новые горизонты; вы склонны обновлять правила, связанные с независимостью и инициативой. Тень — нетерпеливость и резкость.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.2",
+      "factor": "Уран в знаке «Телец»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Тельце — поколение, обновляющее отношения с деньгами, природой, практичностью и безопасностью; упрямство соединяется с оригинальностью.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.3",
+      "factor": "Уран в знаке «Близнецы»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Близнецах — живой, быстрый ум, яркие идеи, интерес к общению, образованию и технологиям связи. Тень — беспокойство и рассеянность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.4",
+      "factor": "Уран в знаке «Рак»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Раке — поколение, переосмысливающее дом, семью, заботу и традиции; эмоции могут быть непредсказуемыми, и близкие не всегда знают, чего ждать.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.5",
+      "factor": "Уран в знаке «Лев»",
+      "slice": "planet_in_sign",
+      "text": "Уран во Льве — смелость, вера в себя, творческая жилка и тяга к самовыражению. Тень — упрямство и любовь к власти.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.6",
+      "factor": "Уран в знаке «Дева»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Деве — поколение, обновляющее работу, здоровье и повседневность; сильный аналитический ум и оригинальные подходы. Тень — напряжение и тревожность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.7",
+      "factor": "Уран в знаке «Весы»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Весах — новые взгляды на отношения, равенство, искусство и право; обаяние и независимость спорят: хочется союза, но без потери свободы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.8",
+      "factor": "Уран в знаке «Скорпион»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Скорпионе — поколение интенсивности и смелости: интерес к психологии, глубокой близости, ресурсам и трансформациям; чувства нередко скрываются.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.9",
+      "factor": "Уран в знаке «Стрелец»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Стрельце — открытый, оригинальный ум, интерес к вере, культурам, свободе мысли и образованию; живость и юмор.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.10",
+      "factor": "Уран в знаке «Козерог»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Козероге — поколение, переосмысливающее власть, карьеру, правила и институты; строгая рамка сжимает непредсказуемость и даёт сфокусированную силу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.11",
+      "factor": "Уран в знаке «Водолей»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Водолее стоит в своём знаке: независимость, гуманизм, интерес к технологиям, дружбе и свободе; эмоциональная отстранённость.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.uranus.12",
+      "factor": "Уран в знаке «Рыбы»",
+      "slice": "planet_in_sign",
+      "text": "Уран в Рыбах — поколение, обновляющее духовность, сострадание, искусство и отношение к душевному здоровью; идеализм и воображение. Тень — бегство от реальности.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Uranus in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Uranus in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.1",
+      "factor": "Нептун в знаке «Овен»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Овне — поколение с идеалом личной инициативы и первопроходчества: мечты облекаются в действие, но возможна импульсивность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.2",
+      "factor": "Нептун в знаке «Телец»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Тельце — идеализация материального мира, природы и ценностей; риск иллюзий насчёт денег и надёжности.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.3",
+      "factor": "Нептун в знаке «Близнецы»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Близнецах — воображение, переплетённое со словом и идеями: тонкая чуткость в общении, но склонность к расплывчатым сведениям.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.4",
+      "factor": "Нептун в знаке «Рак»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Раке — обострённая чувствительность, эмоциональность и интуиция, а также склонность тревожиться; сильная связь с домом и родом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.5",
+      "factor": "Нептун в знаке «Лев»",
+      "slice": "planet_in_sign",
+      "text": "Нептун во Льве — творческий, драматичный и яркий склад: тяга к красоте, сцене, фотографии. Риск — идеализировать любовь и признание.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.6",
+      "factor": "Нептун в знаке «Дева»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Деве — снижает уверенность в себе и рождает внутреннюю неудовлетворённость, но питает воображением практичный знак; тянет к служению и помощи.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.7",
+      "factor": "Нептун в знаке «Весы»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Весах — идеализация отношений и гармонии: сочувствие и вдохновение, но возможны путаница и избегание ясных решений.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.8",
+      "factor": "Нептун в знаке «Скорпион»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Скорпионе — повышенная эмоциональная интенсивность, интерес к скрытому, мистике и глубокой близости; сила, которая может питать талант и амбиции.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.9",
+      "factor": "Нептун в знаке «Стрелец»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Стрельце — гуманистические идеалы, вера, поиск смысла и широкого мировоззрения; поколение, склонное мечтать о мире и свободе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.10",
+      "factor": "Нептун в знаке «Козерог»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Козероге — мечты, укоренённые в реальности: осторожность, настойчивость и творческая работа с материалом; меньше склонности к бегству от трудностей.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.11",
+      "factor": "Нептун в знаке «Водолей»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Водолее — гуманизм с характером: сострадание, подкреплённое независимостью и коллективными идеалами; мечта о лучшем обществе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.neptune.12",
+      "factor": "Нептун в знаке «Рыбы»",
+      "slice": "planet_in_sign",
+      "text": "Нептун в Рыбах стоит в своём знаке: максимум чуткости, воображения, сострадания и духовного поиска. Риск — размытые границы и уход в иллюзии.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Neptune in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.1",
+      "factor": "Плутон в знаке «Овен»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Овне — поколение перемен через личную инициативу и смелость: сила воли и стремление начать с нуля.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.2",
+      "factor": "Плутон в знаке «Телец»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Тельце — глубокое преобразование отношения к деньгам, земле, ценностям и безопасности; упорство и желание контролировать ресурсы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.3",
+      "factor": "Плутон в знаке «Близнецы»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Близнецах — любопытство, скепсис и поиск скрытого смысла в информации и общении.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.4",
+      "factor": "Плутон в знаке «Рак»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Раке — усиленные интуиция и эмоции, глубокие семейные и родовые темы; при трудностях возможны внутренние блоки, при практичности — интуитивная деловая хватка.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.5",
+      "factor": "Плутон в знаке «Лев»",
+      "slice": "planet_in_sign",
+      "text": "Плутон во Льве — сильное чувство лидерства, стремление к самовыражению и влиянию, творческая сила.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.6",
+      "factor": "Плутон в знаке «Дева»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Деве — склонность к одержимости деталями и самокритике, мощные аналитические способности и потребность совершенствоваться.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.7",
+      "factor": "Плутон в знаке «Весы»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Весах — желание раскачать привычное в отношениях, острота чувств; возможны ревность и стремление к контролю.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.8",
+      "factor": "Плутон в знаке «Скорпион»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Скорпионе стоит в родном знаке: интенсивность, сосредоточенность и глубокая трансформация, самое мощное выражение планеты.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.9",
+      "factor": "Плутон в знаке «Стрелец»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Стрельце — преображение убеждений, мудрость исцеления, стремление изменить взгляды и расширить горизонты.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.10",
+      "factor": "Плутон в знаке «Козерог»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Козероге — перестройка власти, институтов и ответственности; суровая настойчивость и стремление к структурным переменам.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.11",
+      "factor": "Плутон в знаке «Водолей»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Водолее — преобразование через общество, технологии и коллективные идеи; жажда масштабных перемен.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.sign.pluto.12",
+      "factor": "Плутон в знаке «Рыбы»",
+      "slice": "planet_in_sign",
+      "text": "Плутон в Рыбах — растворение старых границ, глубокая коллективная чувствительность и духовные трансформации.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Pluto in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.1",
+      "factor": "Асцендент в знаке «Овен»",
+      "slice": "angle",
+      "text": "Овен на восходящем знаке (асценденте) создаёт первое впечатление энергичного, прямого и инициативного человека. Вы склонны действовать раньше, чем планировать, не любите ограничений и бываете нетерпеливы. Это внешний стиль, по которому вас считывают.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.2",
+      "factor": "Асцендент в знаке «Телец»",
+      "slice": "angle",
+      "text": "Асцендент в Тельце — спокойная, основательная манера: вы терпеливы, надёжны, не любите спешки и держитесь своих убеждений. Вас лучше убедить, чем подтолкнуть.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.3",
+      "factor": "Асцендент в знаке «Близнецы»",
+      "slice": "angle",
+      "text": "Асцендент в Близнецах — живость, общительность, любопытство и гибкость; вам нужны разнообразие и занятость ума. Окружающие могут видеть разные грани вашего образа.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.4",
+      "factor": "Асцендент в знаке «Рак»",
+      "slice": "angle",
+      "text": "Асцендент в Раке — мягкость, чуткость и осторожность: вы кажетесь заботливым, тонким, порой замкнутым и переменчивым в настроении.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.5",
+      "factor": "Асцендент в знаке «Лев»",
+      "slice": "angle",
+      "text": "Асцендент во Льве — яркий, тёплый, уверенный образ с чувством собственного достоинства; вы хотите быть заметным и успешным. Тень — тщеславие и тяга к показному.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.6",
+      "factor": "Асцендент в знаке «Дева»",
+      "slice": "angle",
+      "text": "Асцендент в Деве — собранность, аналитичность и скромность: вы выглядите аккуратным, внимательным к деталям, иногда критичным и стеснительным.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.7",
+      "factor": "Асцендент в знаке «Весы»",
+      "slice": "angle",
+      "text": "Асцендент в Весах — обаяние, вежливость, вкус и желание нравиться; вы ищете согласия и компании, но можете быть нерешительным.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.8",
+      "factor": "Асцендент в знаке «Скорпион»",
+      "slice": "angle",
+      "text": "Асцендент в Скорпионе — глубина, сдержанность и загадочность: вы производите впечатление сильного, скрытного человека, которого трудно понять.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.9",
+      "factor": "Асцендент в знаке «Стрелец»",
+      "slice": "angle",
+      "text": "Асцендент в Стрельце — открытость, энтузиазм, идеализм и интерес к дальним краям и идеям; вы выглядите бодрым и жизнерадостным, порой прямолинейным.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.10",
+      "factor": "Асцендент в знаке «Козерог»",
+      "slice": "angle",
+      "text": "Асцендент в Козероге — серьёзность, деловитость, сдержанность и ответственность; в юности возможна скованность, которую вы преодолеваете настойчивостью.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.11",
+      "factor": "Асцендент в знаке «Водолей»",
+      "slice": "angle",
+      "text": "Асцендент в Водолее — дружелюбие при внутренней дистанции, независимость, оригинальность и интеллект; вы выглядите необычным и свободолюбивым.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.asc.12",
+      "factor": "Асцендент в знаке «Рыбы»",
+      "slice": "angle",
+      "text": "Асцендент в Рыбах — мягкость, мечтательность и чуткость: вы кажетесь отзывчивым и непрактичным и легко подстраиваетесь под других.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Astrolibrary",
+          "source": "Astrolibrary: Ascendant in the Signs",
+          "bucket": "grey"
+        },
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Rising Signs / Ascendant",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.1",
+      "factor": "Середина неба (MC) в знаке «Овен»",
+      "slice": "angle",
+      "text": "Середина неба в Овне задаёт пионерскую манеру в делах и репутации: видение есть, но не всегда хватает последовательности; вы цените независимость и самостоятельность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.2",
+      "factor": "Середина неба (MC) в знаке «Телец»",
+      "slice": "angle",
+      "text": "Середина неба в Тельце — стремление к стабильности и предсказуемости в карьере: путь складывается медленно, но прочно, и на вас можно положиться.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.3",
+      "factor": "Середина неба (MC) в знаке «Близнецы»",
+      "slice": "angle",
+      "text": "Середина неба в Близнецах — карьера, требующая разнообразия и гибкости: преподавание, общение, объяснение; возможны две сферы одновременно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.4",
+      "factor": "Середина неба (MC) в знаке «Рак»",
+      "slice": "angle",
+      "text": "Середина неба в Раке — тепло и забота проявляются в деле; профессиональное созревание идёт дольше, при этом сильна чувствительность к репутации.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.5",
+      "factor": "Середина неба (MC) в знаке «Лев»",
+      "slice": "angle",
+      "text": "Середина неба во Льве — потребность вести и управлять собственной судьбой; в карьеру вложено много сердца, гордости и яркости.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.6",
+      "factor": "Середина неба (MC) в знаке «Дева»",
+      "slice": "angle",
+      "text": "Середина неба в Деве — порядок, эффективность, трудолюбие и скромный образ. Тень — перфекционизм, из-за которого можно медлить.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.7",
+      "factor": "Середина неба (MC) в знаке «Весы»",
+      "slice": "angle",
+      "text": "Середина неба в Весах — вдумчивые карьерные решения, учёт интересов других и репутация справедливого, обаятельного человека.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.8",
+      "factor": "Середина неба (MC) в знаке «Скорпион»",
+      "slice": "angle",
+      "text": "Середина неба в Скорпионе — решительность, страсть и проницательность: образ сильный, порой пугающий; вы верны выбранному делу, но путь может резко меняться.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.9",
+      "factor": "Середина неба (MC) в знаке «Стрелец»",
+      "slice": "angle",
+      "text": "Середина неба в Стрельце — идеализм и оптимизм в делах; вы любите риск и действуете по интуиции, привлекаете публику искренностью и юмором.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.10",
+      "factor": "Середина неба (MC) в знаке «Козерог»",
+      "slice": "angle",
+      "text": "Середина неба в Козероге — медленный и уверенный подъём, организованность и готовность к ответственности; на виду можно чувствовать себя неловко.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.11",
+      "factor": "Середина неба (MC) в знаке «Водолей»",
+      "slice": "angle",
+      "text": "Середина неба в Водолее — нестандартная карьера: периоды стабильности чередуются с резкими поворотами; вы ценный работник, идущий своим путём.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
+    },
+    {
+      "key": "western.mc.12",
+      "factor": "Середина неба (MC) в знаке «Рыбы»",
+      "slice": "angle",
+      "text": "Середина неба в Рыбах — тонкое чутьё на тенденции, духовные цели выше материальных; карьера многогранна, возможны сомнения в выборе пути.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: Midheaven in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана по современным веб-референсам (grey, только идея; текст наш), S4-3 расширение запада; один голос — нужен второй"
+        }
+      ]
     }
   ]
 }
