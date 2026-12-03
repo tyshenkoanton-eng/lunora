@@ -2604,6 +2604,1962 @@
           "note": "создана из базы MiniMax (синтез), S4-3 нумерология"
         }
       ]
+    },
+    {
+      "key": "numerology.birthday.1",
+      "factor": "число дня рождения 1",
+      "slice": "birthday",
+      "text": "Число дня рождения 1 связывают с самостоятельностью, желанием быть первым и умением вести за собой. Сильная сторона — инициатива и смелость; тень — упрямство и излишняя самоуверенность. Помогает прислушиваться к другим, не теряя собственной линии.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.2",
+      "factor": "число дня рождения 2",
+      "slice": "birthday",
+      "text": "Двойка в дне рождения говорит о стремлении к равновесию и согласию. Вы тонко чувствуете других и часто становитесь посредником. Тень — нерешительность и зависимость от чужого мнения; помогает опора на собственные границы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.3",
+      "factor": "число дня рождения 3",
+      "slice": "birthday",
+      "text": "Тройка связана с творчеством, общительностью и лёгким отношением к жизни: вам свойственно выражать себя словом, образом или делом. Тень — разбросанность и поверхностность; помогает доводить начатое до конца.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.4",
+      "factor": "число дня рождения 4",
+      "slice": "birthday",
+      "text": "Четвёрка указывает на потребность в форме, порядке и надёжной опоре. Вы цените практичность, честность и последовательный труд. Тень — излишняя жёсткость и привязанность к рутине; помогает оставлять место гибкости.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.5",
+      "factor": "число дня рождения 5",
+      "slice": "birthday",
+      "text": "Пятёрка говорит о тяге к переменам, новым впечатлениям и свободе. Вы быстро схватываете новое, легко знакомитесь и готовы рисковать. Тень — непостоянство и вечный поиск «где лучше»; помогает сознательно выбирать, что удерживать.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.6",
+      "factor": "число дня рождения 6",
+      "slice": "birthday",
+      "text": "Шестёрка связана с заботой, ответственностью и вниманием к дому и близким. Вы глубоко чувствуете и стремитесь создавать уют. Тень — опека и тревога за других; помогает помнить и о собственных потребностях.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.7",
+      "factor": "число дня рождения 7",
+      "slice": "birthday",
+      "text": "Семёрку описывают как склонность к анализу, глубине и уединению. Со стороны вы можете казаться отстранённым, хотя внутри мягки и чувствительны. Тень — замкнутость и скепсис; помогает делиться тем, что вы обдумываете.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.8",
+      "factor": "число дня рождения 8",
+      "slice": "birthday",
+      "text": "Восьмёрка указывает на силу характера, организаторские способности и стремление к результату в делах. Вы умеете удерживать крупные задачи и цените устойчивость. Тень — жёсткость и привязка к статусу; помогает помнить о людях за результатом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.9",
+      "factor": "число дня рождения 9",
+      "slice": "birthday",
+      "text": "Девятка связана с сочувствием, широтой взглядов и идеализмом. Вам важно, чтобы дело приносило пользу многим. Тень — мечтательность и склонность драматизировать; помогает опираться на конкретные шаги.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.10",
+      "factor": "число дня рождения 10",
+      "slice": "birthday",
+      "text": "День рождения 10 соединяет самостоятельность единицы с ощущением завершённого цикла. Вы любите начинать и возглавлять, но без охоты возитесь с мелочами. Один из источников отмечает, что ноль в дате может усиливать самокритику; помогает замечать собственные достижения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.11",
+      "factor": "число дня рождения 11",
+      "slice": "birthday",
+      "text": "День рождения 11 — мастер-число: чуткость, интуиция и вдохновляющие идеи. При большом запасе внутренней энергии возможно нервное напряжение; помогает регулярный отдых и опора на повседневные дела. Его читают и как двойку: потребность в согласии сохраняется.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.12",
+      "factor": "число дня рождения 12",
+      "slice": "birthday",
+      "text": "День рождения 12 сочетает самостоятельность единицы с общительностью и творческим даром тройки. Вы дружелюбны, эмоциональны и ищете собственный голос. Тень — разбросанность; помогает выбрать одно главное направление.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.13",
+      "factor": "число дня рождения 13",
+      "slice": "birthday",
+      "text": "День рождения 13 сводится к четвёрке: любовь к семье и традициям, организованность и внимание к точности. Вы практичны и дисциплинированны. Тень — перфекционизм; помогает допускать неидеальный результат.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.14",
+      "factor": "число дня рождения 14",
+      "slice": "birthday",
+      "text": "День рождения 14 сводится к пятёрке: готовность к расчётливому риску и потребность в движении. Тень — излишества в удовольствиях и уход от ответственности; помогают дисциплина и привычки, держащие равновесие.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.15",
+      "factor": "число дня рождения 15",
+      "slice": "birthday",
+      "text": "День рождения 15 сводится к шестёрке: ответственность здесь сочетается с независимостью. Вы сочувствуете и умеете помогать в периоды перемен. Тень — разрыв между долгом и свободой; помогает честно распределять силы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.16",
+      "factor": "число дня рождения 16",
+      "slice": "birthday",
+      "text": "День рождения 16 сводится к семёрке и часто описывается как путь через внезапные события, побуждающие честнее взглянуть на жизнь. Вам нужны время на отдых и размышление. Помогает не бежать от перемен, а искать в них смысл.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.17",
+      "factor": "число дня рождения 17",
+      "slice": "birthday",
+      "text": "День рождения 17 сводится к восьмёрке: деловая хватка, оригинальный подход и амбиции. Тень — сосредоточенность на себе; помогает держать в поле зрения интересы команды.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.18",
+      "factor": "число дня рождения 18",
+      "slice": "birthday",
+      "text": "День рождения 18 сводится к девятке: умение работать с людьми при сохранении независимости, терпимость и щедрость. Тень — трудность попросить помощи; помогает честно обозначать границы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.19",
+      "factor": "число дня рождения 19",
+      "slice": "birthday",
+      "text": "День рождения 19 сводится к единице и часто связывается с задачей научиться видеть себя в связи с другими. Тень — самоцентричность; помогает развивать сочувствие и вклад в общее дело.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.20",
+      "factor": "число дня рождения 20",
+      "slice": "birthday",
+      "text": "День рождения 20 сводится к двойке: приспособляемость, тактичность и внимание к людям. Ноль усиливает чуткость; помогает не растворяться в чужих ожиданиях.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.21",
+      "factor": "число дня рождения 21",
+      "slice": "birthday",
+      "text": "День рождения 21 сводится к тройке: общительность, много друзей и интересов, живой вкус к людям. Тень — распыление сил; помогает выделять главное.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.22",
+      "factor": "число дня рождения 22",
+      "slice": "birthday",
+      "text": "День рождения 22 — мастер-число: способность планировать, организовывать и вести крупные проекты, соединяя интуицию с практичностью. Тень — давление ожиданий; помогает двигаться этапами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.23",
+      "factor": "число дня рождения 23",
+      "slice": "birthday",
+      "text": "День рождения 23 сводится к пятёрке: эмоциональная чуткость, быстрое творческое мышление, тяга к приключениям и неусидчивость. Помогает выбирать направление, не теряя гибкости.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.24",
+      "factor": "число дня рождения 24",
+      "slice": "birthday",
+      "text": "День рождения 24 сводится к шестёрке: забота о близких и стремление к гармонии в доме. Тень — излишняя забота и тревога; помогает ценить и собственные потребности.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.25",
+      "factor": "число дня рождения 25",
+      "slice": "birthday",
+      "text": "День рождения 25 сводится к семёрке: нестандартный подход к решениям, интуиция, чувствительность и склонность к самоанализу. Тень — замкнутость; помогает делиться своим видением.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.26",
+      "factor": "число дня рождения 26",
+      "slice": "birthday",
+      "text": "День рождения 26 сводится к восьмёрке: практичность, ответственность и деловая жилка; важны дом и поддержка близких. Тень — стремление всё контролировать; помогает быть опорой, не забирая решения у других.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.27",
+      "factor": "число дня рождения 27",
+      "slice": "birthday",
+      "text": "День рождения 27 сводится к девятке: сочетание анализа и интуиции. Окружающим вы кажетесь оригинальным и творческим, иногда отстранённым или скрытным. Помогает открываться тем, кому вы доверяете.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.28",
+      "factor": "число дня рождения 28",
+      "slice": "birthday",
+      "text": "День рождения 28 сводится к единице: решительность и самостоятельность. Вы можете спорить с правилами, но упорство не даёт вам остановиться. Тень — внутреннее сопротивление; помогает договариваться с собой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.29",
+      "factor": "число дня рождения 29",
+      "slice": "birthday",
+      "text": "День рождения 29 сводится к двойке через одиннадцать: яркая личность с большим потенциалом, интуиция и мечтательность. Тень — резкие перепады настроения; помогает ровный ритм и поддержка близких.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.30",
+      "factor": "число дня рождения 30",
+      "slice": "birthday",
+      "text": "День рождения 30 сводится к тройке: обаяние, творческие способности и открытость. К вам тянутся люди разных кругов, вы тонко чувствуете красоту и гармонию. Ноль усиливает потенциал, но требует самодисциплины.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.birthday.31",
+      "factor": "число дня рождения 31",
+      "slice": "birthday",
+      "text": "День рождения 31 сводится к четвёрке: сильная воля, практичность и оригинальные идеи. В лучшем проявлении вы строитель, надёжный и заземлённый. Тень — упрямство; помогает прислушиваться к советам.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.1",
+      "factor": "число зрелости 1",
+      "slice": "maturity",
+      "text": "Число зрелости 1 говорит, что к зрелым годам вы приходите к лидерству и самостоятельности. Хорошая память и умение сосредоточиться помогают брать на себя главное. Помогает не забывать о доверии к команде.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.2",
+      "factor": "число зрелости 2",
+      "slice": "maturity",
+      "text": "Число зрелости 2: зрелость строится на умении сотрудничать и привлекать поддержку. Вы стремитесь к миру в отношениях и среде, хотя готовы отстаивать его. Помогает не жертвовать собой ради согласия.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.3",
+      "factor": "число зрелости 3",
+      "slice": "maturity",
+      "text": "Число зрелости 3: с возрастом раскрываются воображение, художественные способности и вкус к жизни, которые в молодости могли быть приглушены. Помогает дать им выход.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.4",
+      "factor": "число зрелости 4",
+      "slice": "maturity",
+      "text": "Число зрелости 4: с годами вы учитесь дисциплине и труду и становитесь организатором, который превращает идеи в форму и держит запасной план.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.5",
+      "factor": "число зрелости 5",
+      "slice": "maturity",
+      "text": "Число зрелости 5: жизнь становится подвижной, полной перемен, а ценность для вас — свобода и многосторонность. Помогает осознанно выбирать, какие перемены нужны.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.6",
+      "factor": "число зрелости 6",
+      "slice": "maturity",
+      "text": "Число зрелости 6: благополучие окружающих приобретает всё большее значение, вы раскрываетесь в заботе, справедливости и семейных ценностях. Помогает учиться и принимать, а не только отдавать.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.7",
+      "factor": "число зрелости 7",
+      "slice": "maturity",
+      "text": "Число зрелости 7: вы идёте собственным путём и лучше всего чувствуете себя, когда есть время для размышлений и самостоятельной работы. Помогает не уходить в изоляцию.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.8",
+      "factor": "число зрелости 8",
+      "slice": "maturity",
+      "text": "Число зрелости 8: результаты приходят через труд и достижения, потенциал мастерства раскрывается при сохранении баланса между материальным и духовным.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.9",
+      "factor": "число зрелости 9",
+      "slice": "maturity",
+      "text": "Число зрелости 9: этот этап идёт непросто, потому что вы учитесь отпускать привязанности ради более широкой любви к людям. Помогает опираться на сочувствие и творчество.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.11",
+      "factor": "число зрелости 11",
+      "slice": "maturity",
+      "text": "Число зрелости 11 — мастер-число: в зрелости вы глубже понимаете себя и видите суть эмоциональных переживаний. Тема — вдохновение и служение идеям; помогает беречь нервную систему.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.22",
+      "factor": "число зрелости 22",
+      "slice": "maturity",
+      "text": "Число зрелости 22 — мастер-число: вам встречаются роли, требующие многосторонних способностей, и со временем вы видите накопленные достижения. Помогает вести дела этапами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ariel Yvon Taylor",
+          "source": "Numerology Made Plain",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.maturity.33",
+      "factor": "число зрелости 33",
+      "slice": "maturity",
+      "text": "Число зрелости 33 — редкое сочетание, которое трактуют как зрелость, посвящённую заботе и наставничеству.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.personal_year.1",
+      "factor": "личный год 1",
+      "slice": "personal_year",
+      "text": "Личный год 1 — время начинаний: новые проекты, самостоятельные решения и инициатива. Помогает ставить цели и сразу делать первые шаги.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.personal_year.2",
+      "factor": "личный год 2",
+      "slice": "personal_year",
+      "text": "Личный год 2 — год сотрудничества, чуткости и отношений; темп замедляется. Помогает выстраивать доверие и не торопить результат.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.personal_year.3",
+      "factor": "личный год 3",
+      "slice": "personal_year",
+      "text": "Личный год 3 — год творческих идей, общения и самовыражения. Хорошо идут проекты со словом, образом и выступлениями. Тень — разбросанность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.personal_year.4",
+      "factor": "личный год 4",
+      "slice": "personal_year",
+      "text": "Личный год 4 — год порядка и основательной работы: дисциплина, здоровье, системы и устойчивость. Замыслы прошлых лет обретают форму.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.personal_year.5",
+      "factor": "личный год 5",
+      "slice": "personal_year",
+      "text": "Личный год 5 — год перемен, свободы и неопределённости; возможны поездки и новые знакомства. Помогают гибкость и разумный риск.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.personal_year.6",
+      "factor": "личный год 6",
+      "slice": "personal_year",
+      "text": "Личный год 6 — год семьи, обязательств и заботы: на первый план выходят близкие и домашние дела. Помогает баланс между долгом и собственными потребностями.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.personal_year.7",
+      "factor": "личный год 7",
+      "slice": "personal_year",
+      "text": "Личный год 7 — год внутренней работы, уединения, учёбы и размышлений. Помогает отдыхать и не торопить внешние решения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.personal_year.8",
+      "factor": "личный год 8",
+      "slice": "personal_year",
+      "text": "Личный год 8 — год деловой активности, статуса и управления ресурсами; результат зависит от труда предыдущих лет. Помогают честность и ясные договорённости.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.personal_year.9",
+      "factor": "личный год 9",
+      "slice": "personal_year",
+      "text": "Личный год 9 — год завершений: подведение итогов цикла, прощение и освобождение от лишнего. Помогает закрыть дела и отпустить старое.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Анаэль",
+          "source": "Анаэль. Классическая нумерология",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        }
+      ]
+    },
+    {
+      "key": "numerology.pinnacle.1",
+      "factor": "вершина 1",
+      "slice": "pinnacle",
+      "text": "Вершина 1 — период стремления к независимости, самостоятельности и собственной позиции; встречающиеся люди и обстоятельства подталкивают вас опираться на себя.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.pinnacle.2",
+      "factor": "вершина 2",
+      "slice": "pinnacle",
+      "text": "Вершина 2 — период, когда главное достижение — выстроить гармоничные отношения, не жертвуя собой: партнёрство, терпение, справедливость.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.pinnacle.3",
+      "factor": "вершина 3",
+      "slice": "pinnacle",
+      "text": "Вершина 3 — период самовыражения, чувств, воображения и творчества; он открывает больше возможностей для самовыражения, чем другие вершины.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.pinnacle.4",
+      "factor": "вершина 4",
+      "slice": "pinnacle",
+      "text": "Вершина 4 — период строительства прочного фундамента: выносливость, труд, терпение, планирование и порядок.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.pinnacle.5",
+      "factor": "вершина 5",
+      "slice": "pinnacle",
+      "text": "Вершина 5 — период перемен и неопределённости; суть в том, чтобы освободиться от ограничивающих прошлых моделей и обрести свободу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.pinnacle.6",
+      "factor": "вершина 6",
+      "slice": "pinnacle",
+      "text": "Вершина 6 — период любви, долга и ответственности перед семьёй, домом и детьми, а также заботы об окружающем пространстве.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.pinnacle.7",
+      "factor": "вершина 7",
+      "slice": "pinnacle",
+      "text": "Вершина 7 — период учёбы, исследований, самоанализа и внутреннего развития; тянет к уединению и вниманию к внутреннему миру.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.pinnacle.8",
+      "factor": "вершина 8",
+      "slice": "pinnacle",
+      "text": "Вершина 8 — период, когда вы учитесь иметь дело с деловым миром, властью и деньгами и находите собственную внутреннюю силу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.pinnacle.9",
+      "factor": "вершина 9",
+      "slice": "pinnacle",
+      "text": "Вершина 9 — период зрелости: от вас ждут терпимости, сострадания и умения вдохновлять других; прорабатываются чувства.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.challenge.0",
+      "factor": "вызов 0",
+      "slice": "challenge",
+      "text": "Вызов 0 — «всё или ничего»: он содержит все возможности и в то же время пустоту. Здесь важно самостоятельно выбирать, на чём сосредоточиться.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.challenge.1",
+      "factor": "вызов 1",
+      "slice": "challenge",
+      "text": "Вызов 1: учиться отстаивать себя, быть верным собственным убеждениям, опираться на себя и со временем решаться вести за собой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.challenge.2",
+      "factor": "вызов 2",
+      "slice": "challenge",
+      "text": "Вызов 2: один из самых частых; требует тонкости в отношениях. В тени — страх, робость и неуверенность в себе; помогает растить доверие к себе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.challenge.3",
+      "factor": "вызов 3",
+      "slice": "challenge",
+      "text": "Вызов 3: слова сильно влияют на вашу жизнь, особенно критика в свой адрес. Нужно преодолевать поверхностность, преувеличения, сплетни и рассеянность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.challenge.4",
+      "factor": "вызов 4",
+      "slice": "challenge",
+      "text": "Вызов 4: учиться дисциплине, организованности, бережливости и труду. Период может ощущаться как время ограничений и трудностей.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.challenge.5",
+      "factor": "вызов 5",
+      "slice": "challenge",
+      "text": "Вызов 5: перемены могут вызывать страх, торможение или растерянность; настоящая задача — вовремя менять привычное в лучшую сторону.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.challenge.6",
+      "factor": "вызов 6",
+      "slice": "challenge",
+      "text": "Вызов 6: уроки об ответственности за других и ощущении груза семейных обязательств; нужен баланс между обязательствами перед близкими и перед собой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.challenge.7",
+      "factor": "вызов 7",
+      "slice": "challenge",
+      "text": "Вызов 7: один из самых серьёзных периодов; чувство одиночества и изоляции нужно преодолеть, обратив энергию внутрь — в размышление и духовное развитие.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "numerology.challenge.8",
+      "factor": "вызов 8",
+      "slice": "challenge",
+      "text": "Вызов 8: вас призывают проявить себя в деле и достижениях, при этом смотреть шире денег — на подлинный смысл жизни.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Mathew Olive Goodwin",
+          "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
     }
   ]
 }
