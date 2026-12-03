@@ -7848,6 +7848,1365 @@
           "note": "переписана по оси узлов: добавлен современный голос (Cafe Astrology, grey, только идея; текст наш); классический БПХШ не читался (файл archive.org недоступен в среде); пометка «нужен второй голос» снята"
         }
       ]
+    },
+    {
+      "key": "vedic.lagna.1",
+      "factor": "Восходящий знак Овн (лагна 1)",
+      "slice": "lagna",
+      "text": "Восходящий знак Овен: горячий, прямой характер, смелость и склонность действовать первым. Классические описания отмечают вспыльчивость, независимость от родни, энергию и готовность к борьбе. Помогает направлять напор в конкретные цели.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "T. S. Narayanaswami Iyer",
+          "source": "A Guide to Hindu Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.2",
+      "factor": "Восходящий знак Телец (лагна 2)",
+      "slice": "lagna",
+      "text": "Восходящий знак Телец: степенность, честность, мягкая манера говорить, щедрость и тяга к достатку и красоте; описана и сильная привязанность к близким. Тень — упрямство и излишние траты. Помогает не откладывать перемены.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "T. S. Narayanaswami Iyer",
+          "source": "A Guide to Hindu Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.3",
+      "factor": "Восходящий знак Близнецы (лагна 3)",
+      "slice": "lagna",
+      "text": "Восходящий знак Близнецы: приятная речь, осмотрительность, застенчивость и умение расположить к себе; бывает показная набожность и разбросанность в делах. Помогает выбирать одно главное дело.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "T. S. Narayanaswami Iyer",
+          "source": "A Guide to Hindu Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.4",
+      "factor": "Восходящий знак Рак (лагна 4)",
+      "slice": "lagna",
+      "text": "Восходящий знак Рак: чуткость, благодарность и «крабья» цепкость, любовь к дорогам и работе вдали от дома. Описаны также робость и гордость среди своих. Помогает опираться на доверенных людей и беречь семейные связи.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "T. S. Narayanaswami Iyer",
+          "source": "A Guide to Hindu Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.5",
+      "factor": "Восходящий знак Лев (лагна 5)",
+      "slice": "lagna",
+      "text": "Восходящий знак Лев: энергия, широта натуры, известность и расположение людей, любовь к вкусной еде, преданность своему делу и готовность помогать общине. Тень — упрямая жёсткость и скрытность. Помогает не замыкаться.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "T. S. Narayanaswami Iyer",
+          "source": "A Guide to Hindu Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.6",
+      "factor": "Восходящий знак Дева (лагна 6)",
+      "slice": "lagna",
+      "text": "Восходящий знак Дева: приятная речь, мастерство в ремёслах и многих искусствах, трудолюбие и хорошая репутация среди родных. Описаны также хрупкость здоровья и ранние трудности. Помогает беречь силы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "T. S. Narayanaswami Iyer",
+          "source": "A Guide to Hindu Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.7",
+      "factor": "Восходящий знак Весы (лагна 7)",
+      "slice": "lagna",
+      "text": "Восходящий знак Весы: достаток, благодарность, уважение к семье, наставникам и традиции, мудрость и щедрость. Описана и переменчивость настроения. Помогает не откладывать решения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "T. S. Narayanaswami Iyer",
+          "source": "A Guide to Hindu Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.8",
+      "factor": "Восходящий знак Скорпион (лагна 8)",
+      "slice": "lagna",
+      "text": "Восходящий знак Скорпион: сильная воля, целеустремлённость, острая речь, привязанность к родным и умение вести за собой. Тень — резкость и расходы. Помогает беречь отношения с окружающими.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "T. S. Narayanaswami Iyer",
+          "source": "A Guide to Hindu Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.9",
+      "factor": "Восходящий знак Стрелец (лагна 9)",
+      "slice": "lagna",
+      "text": "Восходящий знак Стрелец: готовность работать без устали, смелость, образованность и уважение людей, поездки в другие края. Тень — потери средств из-за неосторожности и непростые отношения с братьями и сёстрами. Помогает осторожно относиться к рискам.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.10",
+      "factor": "Восходящий знак Козерог (лагна 10)",
+      "slice": "lagna",
+      "text": "Восходящий знак Козерог: осторожность, сдержанность, умение добиваться достатка трудом и смелостью. Описаны также робость, непостоянство и небольшой круг близких. Помогает опираться на умение, а не на опасения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.11",
+      "factor": "Восходящий знак Водолей (лагна 11)",
+      "slice": "lagna",
+      "text": "Восходящий знак Водолей: сильный характер, независимость и окружение помощников; классические описания добавляют замкнутость, жёсткость и расточительность как тень. Помогает не отдаляться от близких.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.lagna.12",
+      "factor": "Восходящий знак Рыбы (лагна 12)",
+      "slice": "lagna",
+      "text": "Восходящий знак Рыбы: мудрость, добродетель, привязанность к родным и надёжная опора в браке, большой оборот доходов и расходов. Тень — скупость и недоверие к людям. Помогает не растрачивать силы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "T. S. Narayanaswami Iyer",
+          "source": "A Guide to Hindu Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.1",
+      "factor": "Луна в накшатре Ашвини",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Ашвини по классическому описанию даёт ясный ум, решительность, правдивость и ловкость в деле. Вы быстро схватываете суть и стремитесь действовать. Помогает направлять быстроту на то, что вы действительно хотите довести до конца.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.3",
+      "factor": "Луна в накшатре Криттика",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Криттике описывается как пылкость, яркая известность и нетерпимость к несправедливости; отмечается и склонность к чрезмерности в удовольствиях. Эмоции здесь страстные и прямые. Помогает направлять энергию в дело и сохранять меру.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.4",
+      "factor": "Луна в накшатре Рохини",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Рохини: правдивость, чистоплотность, отсутствие зависти, мягкая и убедительная речь, устойчивый ум и приятная внешность. Эмоциональный фон спокойный и притягательный. Помогает беречь устойчивость, не уходя в привязанность к комфорту.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.5",
+      "factor": "Луна в накшатре Мригашира",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Мригашире: подвижность, быстрота, любопытство, ловкость и энергия, а рядом — робость и неустойчивость. Описана и любовь к вкусной еде и достатку. Помогает находить опору, когда мысли «убегают».",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.6",
+      "factor": "Луна в накшатре Ардра",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Ардре: классические тексты подчёркивают самолюбие, двойственность и резкость, то есть сильные чувства, которые требуют честности с собой. Помогает прямо называть свои эмоции и не переходить в обиду.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.7",
+      "factor": "Луна в накшатре Пунарвасу",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Пунарвасу: добродушие, скромность, умение довольствоваться малым и отказ от дурных поступков; возможна слабая выносливость. Помогает заботиться о здоровье и ценить простое.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.8",
+      "factor": "Луна в накшатре Пушья",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Пушье: внутреннее спокойствие благодаря самообладанию, привлекательность, начитанность, достаток и тяга к обрядам и традиции. Помогает сохранять размеренность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.9",
+      "factor": "Луна в накшатре Ашлеша",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Ашлеше: тема хитрости, неразборчивости и недоверчивости — умение читать подтекст, из которого легко вырастает подозрительность. Помогает прямо говорить о своих мотивах и осторожнее выбирать, чему доверять.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.10",
+      "factor": "Луна в накшатре Магха",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Магхе: большая увлечённость и почтение к богам и традициям, то есть преданность тому, что вы считаете высшим. Помогает находить дело, которому можно посвятить себя.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.11",
+      "factor": "Луна в накшатре Пурва-Пхалгуни",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Пурва-Пхалгуни: дружелюбие, щедрость, красота и известность, любовь к путешествиям и служение сильным мира сего. Помогает не растрачивать щедрость там, где её не ценят.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.12",
+      "factor": "Луна в накшатре Уттара-Пхалгуни",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Уттара-Пхалгуни: красота, доход от интеллектуального труда, умение наслаждаться жизнью и счастье. Помогает ценить и труд, и отдых.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.13",
+      "factor": "Луна в накшатре Хаста",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Хасте: быстро и сильно возбуждается, смела и дерзка; тенью описаны склонность к излишествам и недобросовестность. Помогает направлять энергию рук в мастерство и держать слово.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.14",
+      "factor": "Луна в накшатре Читра",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Читре: любовь к ярким нарядам и украшениям, стройность и изящество, чувство формы. Помогает использовать вкус в деле.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.15",
+      "factor": "Луна в накшатре Свати",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Свати: самообладание, торговая хватка, щедрость, приятная речь и религиозность. Помогает сохранять независимость, не теряя доброжелательности.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.16",
+      "factor": "Луна в накшатре Вишакха",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Вишакхе: ревность, жадность, умение убеждать ради цели и склонность вызывать споры. Помогает осознавать собственную настойчивость и не втягивать других в конфликты.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.17",
+      "factor": "Луна в накшатре Анурадха",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Анурадхе: достаток, жизнь вдали от родных мест и привычка к дорогам; плохо переносится голод. Помогает находить опору там, где вы оказались.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.19",
+      "factor": "Луна в накшатре Мула",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Муле: гордость, заслуженное уважение, достаток, довольство жизнью, направленность на одну цель и любовь к роскоши. Помогает не терять гибкость.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.20",
+      "factor": "Луна в накшатре Пурвашада",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Пурвашадхе: приятный спутник жизни, гордость, честь и верность друзьям. Помогает не путать гордость с упрямством.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.21",
+      "factor": "Луна в накшатре Уттарашада",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Уттарашадхе: воспитанность, послушание, религиозность, много друзей, благодарность и всеобщая симпатия. Помогает беречь собственное мнение.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.22",
+      "factor": "Луна в накшатре Шравана",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Шравану: благополучие, знание Вед, достойный спутник жизни, богатство и слава. Помогает не зависеть от одобрения других.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.23",
+      "factor": "Луна в накшатре Дханишта",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Дханиште: щедрость, достаток, смелость, любовь к музыке и стремление к богатству. Помогает соотносить амбиции и щедрость.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.24",
+      "factor": "Луна в накшатре Шатабхиша",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Шатабхише: правдивость, резкость речи, смелость, победа над соперниками, независимость и трудное подчинение. Помогает смягчать слова.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.25",
+      "factor": "Луна в накшатре Пурва-Бхадрапада",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Пурва-Бхадрападе: тревожность и грусть при достатке и сообразительности; возможна скупость. Помогает делиться и делегировать заботы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.dasha.sun",
+      "factor": "Махадаша Солнце",
+      "slice": "dasha",
+      "text": "Махадаша Солнца: в классическом описании период активности, упорства и самостоятельности; доход приходит через дела, связанные с дорогами, властью и смелыми предприятиями. Тень — жёсткость и риск конфликтов. Помогает действовать открыто и уважать чужие границы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "G. Subramania Iyer",
+          "source": "Dasha Phal Darpan",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.dasha.moon",
+      "factor": "Махадаша Луна",
+      "slice": "dasha",
+      "text": "Махадаша Луны: в благоприятном проявлении — поддержка наставников и близких, рост мудрости, достатка и известности; в неблагоприятном — лень, сонливость и ссоры с родственниками. Помогает беречь ритм и круг поддержки.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "G. Subramania Iyer",
+          "source": "Dasha Phal Darpan",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.dasha.mars",
+      "factor": "Махадаша Марс",
+      "slice": "dasha",
+      "text": "Махадаша Марса: благополучие через преодоление соперников, землю, братьев и сестёр; в неблагоприятном проявлении — охлаждение с близкими и напряжение в теле. Помогает направлять энергию в дело, а не в споры.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "G. Subramania Iyer",
+          "source": "Dasha Phal Darpan",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.dasha.mercury",
+      "factor": "Махадаша Меркурий",
+      "slice": "dasha",
+      "text": "Махадаша Меркурия: период торговли, посредничества и общения; доход через друзей, наставников и образованных людей, признание учёных. Помогает не распыляться.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "G. Subramania Iyer",
+          "source": "Dasha Phal Darpan",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.dasha.jupiter",
+      "factor": "Махадаша Юпитер",
+      "slice": "dasha",
+      "text": "Махадаша Юпитера: период учения, обрядов, смелости и ясного ума; классика связывает его с ростом знаний и добрых качеств. Помогает опираться на наставников и умеренность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "G. Subramania Iyer",
+          "source": "Dasha Phal Darpan",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.dasha.venus",
+      "factor": "Махадаша Венера",
+      "slice": "dasha",
+      "text": "Махадаша Венеры: период удовольствий, музыки, красоты и достатка; тяга к изящным вещам, одежде, украшениям и романтике. Тень — излишняя страсть. Помогает беречь меру.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "G. Subramania Iyer",
+          "source": "Dasha Phal Darpan",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.dasha.saturn",
+      "factor": "Махадаша Сатурн",
+      "slice": "dasha",
+      "text": "Махадаша Сатурна: в классическом описании связана с приобретением скота и зерна, ответственностью и властью над группой людей; период требует терпения. Помогает дисциплина и неторопливость.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "G. Subramania Iyer",
+          "source": "Dasha Phal Darpan",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.dasha.rahu",
+      "factor": "Махадаша Раху",
+      "slice": "dasha",
+      "text": "Махадаша Раху: в классическом описании период колебаний — достаток и покой могут меняться, возможны разлуки с близкими, перегрузки здоровья, жизнь вдали от дома и спорное настроение. Помогает опираться на режим и честные разговоры.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "G. Subramania Iyer",
+          "source": "Dasha Phal Darpan",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.dasha.ketu",
+      "factor": "Махадаша Кету",
+      "slice": "dasha",
+      "text": "Махадаша Кету: в классическом описании период потери ориентиров — возможны упадок сил, растерянность, много мелких недугов и скромное довольство. Помогает простота и внимание к здоровью.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "G. Subramania Iyer",
+          "source": "Dasha Phal Darpan",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "vedic.yoga.gajakesari",
+      "factor": "Гажакешари-йога",
+      "slice": "yoga",
+      "text": "Гажакешари-йога: Луна и Юпитер стоят в опорных домах (кендрах) относительно друг друга. В классике такое сочетание связывают с яркостью, достатком и признанием. Читайте его вместе с силой планет.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "S. Ramdas",
+          "source": "Yoga Chintamani",
+          "bucket": "free"
+        },
+        {
+          "author": "—",
+          "source": "Jyotisha Yoga Narayana Datta",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.yoga.kemadruma",
+      "factor": "Кемадрума-йога",
+      "slice": "yoga",
+      "text": "Кемадрума-йога: во втором и двенадцатом знаках от Луны нет планет. Классические авторы связывают такое положение с одиночеством, скромным достатком и трудностями; в текстах упоминается и отмена йоги при смягчающих факторах. Читайте только вместе с остальной картой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "—",
+          "source": "Jyotisha Yoga Narayana Datta",
+          "bucket": "free"
+        },
+        {
+          "author": "Pandit Shyamlal Daivagyna",
+          "source": "Jyotish Shyam Sangraha (Jatakbhag)",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.yoga.sunapha",
+      "factor": "Сунаффа-йога",
+      "slice": "yoga",
+      "text": "Сунапха-йога: планеты, кроме Солнца, стоят во втором знаке от Луны. Классики относят её к благоприятным сочетаниям, связанным с самостоятельным ростом средств и известности. Читайте вместе с силой планет.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "—",
+          "source": "Jyotisha Yoga Narayana Datta",
+          "bucket": "free"
+        },
+        {
+          "author": "Pandit Shyamlal Daivagyna",
+          "source": "Jyotish Shyam Sangraha (Jatakbhag)",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.yoga.anapha",
+      "factor": "Анаффа-йога",
+      "slice": "yoga",
+      "text": "Анапха-йога: планеты, кроме Солнца, стоят в двенадцатом знаке от Луны. Результат зависит от планеты: например, при Меркурии — склонность к речи, пению и искусству и быстрый рост на службе. Читайте вместе с силой планет.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajijatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "—",
+          "source": "Jyotisha Yoga Narayana Datta",
+          "bucket": "free"
+        },
+        {
+          "author": "Pandit Shyamlal Daivagyna",
+          "source": "Jyotish Shyam Sangraha (Jatakbhag)",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
+    },
+    {
+      "key": "vedic.yoga.pancha_mahapurusha",
+      "factor": "Панча-махапуруша-йога",
+      "slice": "yoga",
+      "text": "Панча-махапуруша-йога: пять сочетаний (Ручака, Бхадра, Хамса, Малавья, Шаша), при которых планета сильна в опорном доме. По классическому описанию такой человек известен и ценим. Читайте вместе с силой планеты.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "—",
+          "source": "Jyotisha Yoga Narayana Datta",
+          "bucket": "free"
+        },
+        {
+          "author": "Pandit Shyamlal Daivagyna",
+          "source": "Jyotish Shyam Sangraha (Jatakbhag)",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 vedic; текст — наш синтез; в ссылках оставлены только источники, чьи цитаты относятся к предмету ячейки"
+        }
+      ]
     }
   ]
 }
