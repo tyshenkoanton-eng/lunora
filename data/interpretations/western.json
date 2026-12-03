@@ -1,0 +1,4066 @@
+{
+  "schema_version": "1",
+  "school": "western",
+  "cells": [
+    {
+      "key": "western.sun.1",
+      "factor": "Солнце в первом доме",
+      "slice": "sun",
+      "text": "Солнце в первом доме выводит вашу личность на передний план: вам важно проявлять себя, быть заметным и действовать от своего имени. Сильная сторона — яркость и уверенность, слабая — зависимость от внешнего одобрения. Опора здесь — собственное творчество, а не только чужое восхищение.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.2",
+      "factor": "Солнце во втором доме",
+      "slice": "sun",
+      "text": "Солнце во втором доме связывает ощущение собственной ценности с достатком и умением зарабатывать. Вы стремитесь к устойчивой и комфортной жизни и подходите к деньгам творчески. Тень — зависимость от роскоши и страх остаться без средств, поэтому полезно отделять желание комфорта от тревоги.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.3",
+      "factor": "Солнце в третьем доме",
+      "slice": "sun",
+      "text": "Солнце в третьем доме обращает силу к учёбе, общению и обмену идеями. Вам близки переписка, короткие поездки, преподавание и слово в целом. Тень — желание блеснуть эрудицией и многословие; учитесь ради интереса, а не ради демонстрации знаний.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.4",
+      "factor": "Солнце в четвертом доме",
+      "slice": "sun",
+      "text": "Солнце в четвёртом доме питается домом, семьёй и корнями. Вам важны традиции, личное пространство и тёплые отношения с родными. Если перегнуть, появляются консерватизм и самоутверждение за счёт близких. Вкладывайтесь в семью, оставляя место и для собственной территории.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.5",
+      "factor": "Солнце в пятом доме",
+      "slice": "sun",
+      "text": "Солнце в пятом доме находит выход в творчестве, любви, детях и радости. Вам нужна сцена — реальная или внутренняя — и свобода рисковать ради удовольствия. Тень — расточительность и азарт, а также жертвы ради признания.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.6",
+      "factor": "Солнце в шестом доме",
+      "slice": "sun",
+      "text": "Солнце в шестом доме проявляется через ежедневный труд, пользу и заботу. Вы цените мастерство, умеете быть полезным коллегам и близким, включая животных. Если нагрузка слишком велика, страдают здоровье и силы. Укреплять устойчивость помогают посильная работа и режим.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.7",
+      "factor": "Солнце в седьмом доме",
+      "slice": "sun",
+      "text": "Солнце в седьмом доме раскрывается через партнёрство: вы ярко проявляетесь рядом с другим человеком и интересуетесь людьми. Партнёр нередко заметный и сильный. Тень — растворение в союзе или соперничество, поэтому важно сохранять собственную линию.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.8",
+      "factor": "Солнце в восьмом доме",
+      "slice": "sun",
+      "text": "Солнце в восьмом доме обращено к глубоким темам: кризисам, чужим ресурсам и совместным деньгам. Вы способны проявить себя в трудных обстоятельствах и управлять тем, что вам доверено. Тень — затяжные кризисы и долги. Риск лучше брать осознанно, опираясь на ресурсы, а не на удачу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.9",
+      "factor": "Солнце в девятом доме",
+      "slice": "sun",
+      "text": "Солнце в девятом доме тянется к смыслу, обучению и дальним горизонтам. Вам близки наука, философия, путешествия и роль наставника. Тень — высокомерие и догматичность. Помогает привычка проверять убеждения фактами и учиться у других культур.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.10",
+      "factor": "Солнце в десятом доме",
+      "slice": "sun",
+      "text": "Солнце в десятом доме ставит в центр дело, цель и общественную роль. Вам важно признание и ощущение, что вы идёте своим призванием. Тень — работа ради статуса и жертвы близкими. Стройте карьеру так, чтобы внутреннее пространство оставалось свободным.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.11",
+      "factor": "Солнце в одиннадцатом доме",
+      "slice": "sun",
+      "text": "Солнце в одиннадцатом доме ведёт к друзьям, общим проектам и идеям будущего. Вы можете играть заметную роль в кругу единомышленников. Тень — авторитарность и конфликты с друзьями. Выбирайте окружение по общности целей, а не по числу знакомств.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.sun.12",
+      "factor": "Солнце в двенадцатом доме",
+      "slice": "sun",
+      "text": "Солнце в двенадцатом доме светит изнутри: сила проявляется в уединении, внутренней работе и скрытом влиянии. Вам по душе тишина, творчество наедине с собой, интерес к тайному. Тень — изоляция и психологическая усталость. Относитесь к уединению как к источнику сил, а не как к изгнанию.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.1",
+      "factor": "Луна в первом доме",
+      "slice": "moon",
+      "text": "Луна в первом доме делает вашу эмоциональность видимой: настроение отражается во внешности и манере держаться. Вы чутки, интуитивны, быстро схватываете состояние других. Тень — переменчивость и зависимость от семьи. Полезно создавать и собственную опору.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.2",
+      "factor": "Луна во втором доме",
+      "slice": "moon",
+      "text": "Луна во втором доме связывает чувство безопасности с деньгами и вещами. У вас хорошее чутьё на выгоду, и поддержка близких нередко помогает достатку. Тень — переменчивый доход и тревога о деньгах. Разделяйте накопление и беспокойство.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.3",
+      "factor": "Луна в третьем доме",
+      "slice": "moon",
+      "text": "Луна в третьем доме придаёт уму любознательность и хорошую память. Вам важны книги, заметки, общение с роднёй и ближним кругом. Тень — распыление интересов и поверхностный обмен новостями. Лучше выбрать пару занятий и углубляться в них, чем постоянно переключаться.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.4",
+      "factor": "Луна в четвертом доме",
+      "slice": "moon",
+      "text": "Луна в четвёртом доме тесно связана с домом, родителями и родом. Вам важно чувствовать почву под ногами и держаться за семейные традиции. Тень — трудность отрыва от родителей и страх перемен. Опору лучше выстраивать постепенно, а не только на готовом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.5",
+      "factor": "Луна в пятом доме",
+      "slice": "moon",
+      "text": "Луна в пятом доме наполняет жизнь романтикой, играми и теплом к детям. Вы обаятельны, любите развлечения и хобби. Тень — эмоциональные качели и зависимость от внимания. Вкладывайтесь в отношения и сохраняйте собственные увлечения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.6",
+      "factor": "Луна в шестом доме",
+      "slice": "moon",
+      "text": "Луна в шестом доме делает самочувствие чувствительным к настроению и режиму. Вы заботливы к людям и питомцам, работоспособны, когда на душе спокойно. Тень — тревога о здоровье и срывы настроя на работе. Отличайте плохое настроение от реальной болезни.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.7",
+      "factor": "Луна в седьмом доме",
+      "slice": "moon",
+      "text": "Луна в седьмом доме ищет близости в партнёрстве. Вы тонко чувствуете других, привязчивы и верны. Тень — капризы, резкие перепады и требовательность к партнёру. Говорите о потребностях раньше, чем они превратятся в обиды.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.8",
+      "factor": "Луна в восьмом доме",
+      "slice": "moon",
+      "text": "Луна в восьмом доме обостряет чувствительность к глубинным и кризисным темам. Вам по силам смелость в трудный час и интерес к психологии и скрытому. Тень — тревоги, фобии и разрушительные привычки. Направляйте тревогу в осознанную работу, лучше вместе со специалистом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.9",
+      "factor": "Луна в девятом доме",
+      "slice": "moon",
+      "text": "Луна в девятом доме тянет к дальним странам, чужим культурам и широким идеям. Вас вдохновляют путешествия и образование. Тень — бегство от дома и зависимость от признания. Рассматривайте поездки как самостоятельную ценность, а не как способ уйти.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.10",
+      "factor": "Луна в десятом доме",
+      "slice": "moon",
+      "text": "Луна в десятом доме связывает эмоции с карьерой и публичностью. Вы можете получить известность и душевное удовлетворение от дела. Тень — взлёты и спады, смена курса по настроению. Планируйте карьеру этапами, а не по эмоциям.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.11",
+      "factor": "Луна в одиннадцатом доме",
+      "slice": "moon",
+      "text": "Луна в одиннадцатом доме придаёт теплоту дружбе и чутьё на перспективные проекты. Вам важен круг, где вас принимают. Тень — частая смена друзей и эмоциональные качели в коллективе. Вкладывайтесь в долгие союзы, а не только в широкое общение.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.moon.12",
+      "factor": "Луна в двенадцатом доме",
+      "slice": "moon",
+      "text": "Луна в двенадцатом доме уходит вглубь: здесь много тишины, воображения и внутренних переживаний. Вам близки уединение, тайные практики и тонкое влияние на людей. Тень — пессимизм и отрыв от реальности. Поддерживайте регулярный контакт с людьми, даже если образ жизни уединённый.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.1",
+      "factor": "Меркурий в первом доме",
+      "slice": "mercury",
+      "text": "Меркурий в первом доме делает ум подвижным и заметным: вы быстро реагируете, любопытны и легко вступаете в разговор. Тень — суетливость и привычка пересказывать чужие новости. Лучше направлять любопытство в собственные проекты.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.2",
+      "factor": "Меркурий во втором доме",
+      "slice": "mercury",
+      "text": "Меркурий во втором доме соединяет ум и деньги: вы практичны, умеете считать и видите, где можно заработать. Тень — излишний расчёт, скупость и спекуляции. Полезно проверять каждую выгоду на реальность оплаты.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.3",
+      "factor": "Меркурий в третьем доме",
+      "slice": "mercury",
+      "text": "Меркурий в третьем доме усиливает всё меркурианское: любознательность, учёбу, переписку и общение с ближним кругом. Ум активный и разносторонний. Тень — поверхностность и метания между темами. Одну выбранную линию знаний стоит довести до конца.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.4",
+      "factor": "Меркурий в четвертом доме",
+      "slice": "mercury",
+      "text": "Меркурий в четвёртом доме обращает ум к корням: семье, истории, психологии, внутреннему миру. Вы склонны докапываться до основ и хранить накопленное. Тень — замкнутость и узкий круг. Делитесь знаниями, а не держите их про запас.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.5",
+      "factor": "Меркурий в пятом доме",
+      "slice": "mercury",
+      "text": "Меркурий в пятом доме даёт творческую изобретательность, красноречие и интерес к детям и обучению. Вам хорошо среди ярких людей. Тень — распыление идей и зависимость от сильных собеседников. Заранее решайте, кому передать идею, чтобы она не пропала.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.6",
+      "factor": "Меркурий в шестом доме",
+      "slice": "mercury",
+      "text": "Меркурий в шестом доме ведёт ум в практику: вы организованны, внимательны к деталям и полезны в прикладной работе. Подходят профессии помощи и анализа. Тень — формализм и увязание в мелочах. Оставляйте время на восстановление.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.7",
+      "factor": "Меркурий в седьмом доме",
+      "slice": "mercury",
+      "text": "Меркурий в седьмом доме делает вас хорошим переговорщиком: вы умеете подбирать слова и приходить к соглашению. Партнёрства строятся на разговоре. Тень — споры и суета. В переговорах отделяйте суть от лишних слов.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.8",
+      "factor": "Меркурий в восьмом доме",
+      "slice": "mercury",
+      "text": "Меркурий в восьмом доме обращает ум к скрытому и кризисному: психологии, тайнам, ситуациям риска. В трудные минуты вы быстро считаете и сохраняете собранность. Тень — нервозность и спешка на дороге. В зоне риска действуйте по заранее составленному плану.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.9",
+      "factor": "Меркурий в девятом доме",
+      "slice": "mercury",
+      "text": "Меркурий в девятом доме тянет ум к большим идеям: высшему образованию, чужим странам, философии и преподаванию. Кругозор широк. Тень — высокомерие и привычка всех оценивать. Опыт зарубежных впечатлений стоит проверять собственным.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.10",
+      "factor": "Меркурий в десятом доме",
+      "slice": "mercury",
+      "text": "Меркурий в десятом доме связывает карьеру с умом и словом. Вы умеете находить общий язык с влиятельными людьми и использовать информацию в деле. Тень — интриги и расчёт на чужие промахи. Опирайтесь на собственные знания.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.11",
+      "factor": "Меркурий в одиннадцатом доме",
+      "slice": "mercury",
+      "text": "Меркурий в одиннадцатом доме расширяет круг общения: много знакомств, интерес к новым областям, аналитическое и перспективное мышление. Вам хорошо с единомышленниками. Тень — разбросанность и случайные связи. Круг лучше отбирать по надёжности, а не по размеру.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mercury.12",
+      "factor": "Меркурий в двенадцатом доме",
+      "slice": "mercury",
+      "text": "Меркурий в двенадцатом доме превращает ум в тонкий инструмент восприятия: вы чувствуете скрытый смысл и мыслите образами. Тень — неясность суждений и уход в абстракции. Помогает привычка переводить ощущения в форму, понятную другим.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.1",
+      "factor": "Венера в первом доме",
+      "slice": "venus",
+      "text": "Венера в первом доме придаёт обходительность, обаяние и тягу к уюту. Вам важно, чтобы общение было мягким, а внешний облик — гармоничным. Тень — уступчивость ради покоя и излишняя любовь к себе. Выбирайте комфорт, не отказываясь от своей позиции.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.2",
+      "factor": "Венера во втором доме",
+      "slice": "venus",
+      "text": "Венера во втором доме питает чувство достатка: вы цените красивое и комфортное, деньги приходят спокойнее, когда вы заняты любимым. Тень — зацикленность на деньгах и привычка к удобству. Отличайте разумные траты от попыток заполнить пустоту.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.3",
+      "factor": "Венера в третьем доме",
+      "slice": "venus",
+      "text": "Венера в третьем доме смягчает общение: вокруг вас приятный круг, лёгкие знакомства и тёплые отношения с роднёй и соседями. Хорошо идут творческие жанры слова. Тень — ленивое отношение к учёбе. Вкладывайтесь в близких, а не только в знакомых.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.4",
+      "factor": "Венера в четвертом доме",
+      "slice": "venus",
+      "text": "Венера в четвёртом доме делает дом самым дорогим местом: уют, обстановка, семья, сад и природа. Здесь вы отдыхаете душой. Тень — лень и застревание в привычном укладе. Забота о доме — это внимание к людям в нём, а не только к интерьеру.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.5",
+      "factor": "Венера в пятом доме",
+      "slice": "venus",
+      "text": "Венера в пятом доме наполняет жизнь романтикой, чувственностью и удовольствием: вы любите подарки, праздники и тёплое родительство. Тень — частая смена увлечений и зависимость от удовольствий. Вкладывайтесь в глубину отношений, а не только в их разнообразие.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.6",
+      "factor": "Венера в шестом доме",
+      "slice": "venus",
+      "text": "Венера в шестом доме делает труд приятным, если обстановка спокойная: вы любите своё дело и заботитесь о рабочем месте. Тень — нежелание трудиться и расходы на здоровье. Организуйте среду так, чтобы работа шла без лишнего напряжения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.7",
+      "factor": "Венера в седьмом доме",
+      "slice": "venus",
+      "text": "Венера в седьмом доме ищет союза: вы дипломатичны, мягки, цените гармоничный брак и взаимную поддержку. Тень — конфликты на пустом месте и лень в работе над отношениями. Вкладывайтесь в суть отношений, а не только в их внешний вид.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.8",
+      "factor": "Венера в восьмом доме",
+      "slice": "venus",
+      "text": "Венера в восьмом доме связывает чувства с глубокими переживаниями и общими ресурсами. Вам может помогать поддержка других, а отношения несут яркие чувства. Тень — зависимость от острых эмоций и потери в чужих деньгах. Совместные финансы лучше обсуждать заранее.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.9",
+      "factor": "Венера в девятом доме",
+      "slice": "venus",
+      "text": "Венера в девятом доме тянет к вере, смыслам, зарубежью и образованию. Вам по душе иностранные связи, преподавание и признание за труды. Тень — идеализация чужого и непостоянство взглядов. Проверяйте чужие учения собственным опытом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.10",
+      "factor": "Венера в десятом доме",
+      "slice": "venus",
+      "text": "Венера в десятом доме смягчает путь к успеху: вы нравитесь людям, у вас есть нужные связи и признание. Продвижение идёт без лишних конфликтов. Тень — зависимость от покровителей и размытые цели. Стройте собственную опору, чтобы рост не зависел от чужой протекции.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.11",
+      "factor": "Венера в одиннадцатом доме",
+      "slice": "venus",
+      "text": "Венера в одиннадцатом доме приносит тёплый круг друзей и лёгкий вход в новые течения. Вам хорошо в команде и на общих праздниках. Тень — следование моде и лень. Вместе с друзьями проверяйте, куда ведёт новое увлечение.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.venus.12",
+      "factor": "Венера в двенадцатом доме",
+      "slice": "venus",
+      "text": "Венера в двенадцатом доме скрывает чувства внутрь: вы склонны к тайной любви, романтике одиночества и любви к природе. Тень — неясность в чувствах и иллюзии. Внутренний мир можно держать закрытым, но не пустым.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.1",
+      "factor": "Марс в первом доме",
+      "slice": "mars",
+      "text": "Марс в первом доме даёт напор, смелость и желание действовать первым. Вам важны соревнование, физическая сила и право защищать своё. Тень — вспыльчивость и склонность к риску. Направляйте энергию в дело, где борьба заканчивается результатом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.2",
+      "factor": "Марс во втором доме",
+      "slice": "mars",
+      "text": "Марс во втором доме превращает заработок в борьбу: вы предприимчивы, упорны и способны много работать ради денег. Тень — гонка без итога и транжирство. Считайте прибыль по итогам года, а не по отдельным удачам.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.3",
+      "factor": "Марс в третьем доме",
+      "slice": "mars",
+      "text": "Марс в третьем доме ускоряет реакцию и речь: вы быстры на дороге и в споре, готовы защитить младших в семье. Тень — ссоры с роднёй и соседями. Прямоту в деловых контактах стоит смягчать.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.4",
+      "factor": "Марс в четвертом доме",
+      "slice": "mars",
+      "text": "Марс в четвёртом доме приносит в дом много энергии и порой напряжения: возможны споры с родителями и жёсткие семейные методы. Хорошо идут работа с землёй и поиск корней. Тень — повторение старых конфликтов. Силу детям лучше давать через поддержку, а не через требования.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.5",
+      "factor": "Марс в пятом доме",
+      "slice": "mars",
+      "text": "Марс в пятом доме горяч в любви и творчестве: вас влекут романтика, спорт, игры и приключения. Тень — ревность, импульсивные увлечения и риск ради риска. Давайте энергии выход через спорт и дело, а не только через эмоции.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.6",
+      "factor": "Марс в шестом доме",
+      "slice": "mars",
+      "text": "Марс в шестом доме вкладывает рвение в работу: вы бодры, точны и любите действовать руками. Тень — конфликты в коллективе и травмы. Заранее соблюдайте технику безопасности.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.7",
+      "factor": "Марс в седьмом доме",
+      "slice": "mars",
+      "text": "Марс в седьмом доме тянет к сильному, решительному партнёру и делает отношения зоной столкновения. Союз может быть мощным и верным. Тень — подавление и ссоры. Границы партнёру лучше называть словами, а не нажимом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.8",
+      "factor": "Марс в восьмом доме",
+      "slice": "mars",
+      "text": "Марс в восьмом доме даёт стойкость в экстремальных условиях: вы способны быть спасателем, хирургом, человеком кризиса. Тень — склонность самому искать опасность. Направляйте силу на помощь людям, а не на рискованные эксперименты.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.9",
+      "factor": "Марс в девятом доме",
+      "slice": "mars",
+      "text": "Марс в девятом доме зовёт в дорогу: путешествия, первопроходство, борьба за идеи и широкий кругозор. Тень — постоянная смена мест и спор с чужими взглядами. Выберите одну дальнюю цель, прежде чем отправляться в новый путь.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.10",
+      "factor": "Марс в десятом доме",
+      "slice": "mars",
+      "text": "Марс в десятом доме делает карьеру полем борьбы: вы целеустремлённы, профессиональны и умеете занимать место в иерархии. Тень — интриги и готовность жертвовать делом ради цели. Держите слово перед союзниками, даже когда путь жёсткий.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.11",
+      "factor": "Марс в одиннадцатом доме",
+      "slice": "mars",
+      "text": "Марс в одиннадцатом доме делает вас лидером среди друзей: вы полны идей и готовы вести команду к переменам. Тень — самовольство и конфликты с близким кругом. Давайте друзьям голос в общих решениях.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.mars.12",
+      "factor": "Марс в двенадцатом доме",
+      "slice": "mars",
+      "text": "Марс в двенадцатом доме действует исподволь: вы добиваетесь цели обходными путями, через внутреннюю работу, психологию или творчество. Тень — скрытность и избегание прямого шага. Там, где хочется спрятаться, выбирайте открытый путь.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.1",
+      "factor": "Юпитер в первом доме",
+      "slice": "jupiter",
+      "text": "Юпитер в первом доме даёт оптимизм, обаяние и ощущение, что цели достижимы. Вас замечают, к вам прислушиваются. Тень — самомнение и желание доминировать. Опирайтесь на уверенность как на энергию для дела, а не как на повод стоять над другими.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.2",
+      "factor": "Юпитер во втором доме",
+      "slice": "jupiter",
+      "text": "Юпитер во втором доме расширяет достаток: вам свойственны удачные начинания, щедрость и умение привлекать ресурсы. Тень — расточительность, хвастовство и амбиции ради амбиций. Даже при изобилии оставляйте запас на будущее.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.3",
+      "factor": "Юпитер в третьем доме",
+      "slice": "jupiter",
+      "text": "Юпитер в третьем доме расширяет круг знаний и знакомств: учёба, поездки и общение идут легко, вас уважают в ближнем кругу. Тень — лишние связи, поверхностность и домыслы. Выбирайте несколько направлений и углубляйтесь в них.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.4",
+      "factor": "Юпитер в четвертом доме",
+      "slice": "jupiter",
+      "text": "Юпитер в четвёртом доме укрепляет дом и семью: здесь много поддержки, тепла и ощущения опоры, включая материальную. Тень — застревание в домашнем комфорте и избегание перемен. Пусть дом будет базой для движения, а не ограничением.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.5",
+      "factor": "Юпитер в пятом доме",
+      "slice": "jupiter",
+      "text": "Юпитер в пятом доме расцветает в творчестве, любви и отношениях с детьми. Здесь много таланта, щедрости и жажды признания. Тень — завышенные амбиции и распыление чувств. Выберите одну крупную творческую цель и ведите её годами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.6",
+      "factor": "Юпитер в шестом доме",
+      "slice": "jupiter",
+      "text": "Юпитер в шестом доме приносит удачу в ежедневном труде: коллеги и начальство относятся к вам с уважением, дело растёт. Тень — разрастание проблем со здоровьем при перегрузке и слишком высокие требования к себе. Следите за самочувствием, когда нагрузка велика.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.7",
+      "factor": "Юпитер в седьмом доме",
+      "slice": "jupiter",
+      "text": "Юпитер в седьмом доме благоволит союзам и партнёрам: вы привлекаете надёжных людей и положение в обществе. Хороши юридические и общественные дела. Тень — доверчивость и склонность поучать. Выбирайте партнёра по надёжности, а не только по впечатлению.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.8",
+      "factor": "Юпитер в восьмом доме",
+      "slice": "jupiter",
+      "text": "Юпитер в восьмом доме несёт запас прочности в кризисах: вы способны выходить из тяжёлых обстоятельств и работать с чужими ресурсами. Тень — излишний риск, особенно в дороге. Заранее продумывайте запасные опоры.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.9",
+      "factor": "Юпитер в девятом доме",
+      "slice": "jupiter",
+      "text": "Юпитер в девятом доме на своём месте: высшее образование, преподавание, наука, философия и дальние поездки идут легко. Позиция у вас ясная и понятная другим. Тень — догматизм и споры о вере. Проверяйте убеждения практикой, а не красотой формулировок.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.10",
+      "factor": "Юпитер в десятом доме",
+      "slice": "jupiter",
+      "text": "Юпитер в десятом доме облегчает рост в профессии: у вас есть масштаб, вам доверяют ответственность, вы получаете уважение. Тень — амбиции, которые опережают возможности, и конфликты с начальством. Соотносите цели с ресурсами и проверяйте их шаг за шагом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.11",
+      "factor": "Юпитер в одиннадцатом доме",
+      "slice": "jupiter",
+      "text": "Юпитер в одиннадцатом доме собирает вокруг вас единомышленников: вы вдохновляете на общие проекты и социальные идеи. Тень — авантюризм, блеф и громкие обещания. Проверяйте размах идеи на небольшой конкретной задаче.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.jupiter.12",
+      "factor": "Юпитер в двенадцатом доме",
+      "slice": "jupiter",
+      "text": "Юпитер в двенадцатом доме обращён к вере, внутреннему миру и скрытым знаниям. Вам близки духовные поиски и помощь тем, кто в изоляции. Тень — фанатизм и уход от реальности. Проверяйте мистические идеи практикой и опытом других людей.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.1",
+      "factor": "Сатурн в первом доме",
+      "slice": "saturn",
+      "text": "Сатурн в первом доме делает вас сдержанным, дисциплинированным и ответственным. Вы надёжны и работоспособны, но можете казаться замкнутым. Тень — скованность и излишнее самоограничение. Давайте самовыражению регулярный выход, чтобы напряжение не копилось внутри.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.2",
+      "factor": "Сатурн во втором доме",
+      "slice": "saturn",
+      "text": "Сатурн во втором доме учит зарабатывать терпением: достаток приходит медленно, зато надёжно. Вы бережливы и умеете копить. Тень — скупость и застревание в материальных заботах. Смотрите на финансовую дисциплину как на страховку, а не как на цель.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.3",
+      "factor": "Сатурн в третьем доме",
+      "slice": "saturn",
+      "text": "Сатурн в третьем доме приучает мыслить чётко и последовательно: вы отделяете важное от лишнего и усваиваете знания глубоко. Старт может быть медленным, общение — сдержанным. Не принимайте этот темп за провал: это подготовка к зрелым результатам.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.4",
+      "factor": "Сатурн в четвертом доме",
+      "slice": "saturn",
+      "text": "Сатурн в четвёртом доме связан с серьёзным отношением к дому и корням. Детство или семья могли быть непростыми и требовательными. Хорошо идут история, строительство, земля и недвижимость. Семейные переживания помогает переработать труд, в том числе на земле.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.5",
+      "factor": "Сатурн в пятом доме",
+      "slice": "saturn",
+      "text": "Сатурн в пятом доме серьёзно относится к любви, творчеству и детям. Родительство и романтика могут приходить позже, зато осознанно. Тень — холодность и трудность в радости. Планируйте семью заранее и разрешайте себе удовольствия.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.6",
+      "factor": "Сатурн в шестом доме",
+      "slice": "saturn",
+      "text": "Сатурн в шестом доме даёт выдержку и верность делу: вы работаете упорно и с пользой для других. Тень — затяжное напряжение, влияющее на здоровье, и ощущение бесполезности труда. Помните, что за ежедневной нагрузкой стоит долгая цель.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.7",
+      "factor": "Сатурн в седьмом доме",
+      "slice": "saturn",
+      "text": "Сатурн в седьмом доме относится к союзам серьёзно: вы выбираете надолго и требовательны к партнёру. Прочный союз нередко складывается в зрелом возрасте. Тень — завышенные ожидания. Проверяйте совместимость временем, а не первым впечатлением.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.8",
+      "factor": "Сатурн в восьмом доме",
+      "slice": "saturn",
+      "text": "Сатурн в восьмом доме учит выдержке перед потерями и кризисами: вы способны спокойно принимать утраты и работать в суровых условиях. Тень — заботы об имуществе и общих средствах. Заранее позаботьтесь о защите того, что вам дорого, и не берите лишних рисков.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.9",
+      "factor": "Сатурн в девятом доме",
+      "slice": "saturn",
+      "text": "Сатурн в девятом доме делает дорогу к высшему образованию и широким взглядам неторопливой и требовательной. Вы цените авторитет знаний и строги к себе и ученикам. Тень — жёсткость. Ставьте цели и двигайтесь к ним небольшими устойчивыми шагами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.10",
+      "factor": "Сатурн в десятом доме",
+      "slice": "saturn",
+      "text": "Сатурн в десятом доме выстраивает карьеру терпеливо: долгий путь к признанию и прочный авторитет мастера. Вы идёте линейно и основательно. Тень — разочарование после неудач на высоте. Закладывайте в карьеру запас прочности.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.11",
+      "factor": "Сатурн в одиннадцатом доме",
+      "slice": "saturn",
+      "text": "Сатурн в одиннадцатом доме превращает дружбу в серьёзное дело: круг небольшой, зато верный. Вы тщательно отбираете планы и людей. Тень — узкий круг и поздний результат. Непроторенный путь выбирайте осознанно, после честной оценки сил.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.saturn.12",
+      "factor": "Сатурн в двенадцатом доме",
+      "slice": "saturn",
+      "text": "Сатурн в двенадцатом доме уводит в одиночество и внутреннюю работу. Вам доступны духовные ценности, самостоятельность и тихое неформальное влияние. Тень — замкнутость и тяжёлое самочувствие в изоляции. Принимайте уединение как свой выбор, а не как приговор.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.1",
+      "factor": "Уран в первом доме",
+      "slice": "uranus",
+      "text": "Уран в первом доме делает вас неординарным, независимым и непредсказуемым. Вы выделяетесь оригинальностью и готовностью к необычному. Тень — резкие выходки и внезапная смена образа. Давайте переменам форму, чтобы близкие не оказывались перед фактом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.2",
+      "factor": "Уран во втором доме",
+      "slice": "uranus",
+      "text": "Уран во втором доме приводит к неровному финансовому ритму: необычные заработки, неожиданные расходы и выгодные совпадения. Тень — нестабильность и внезапные потери. Держите устойчивую подушку рядом с переменчивыми доходами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.3",
+      "factor": "Уран в третьем доме",
+      "slice": "uranus",
+      "text": "Уран в третьем доме придаёт уму оригинальность: вас интересует необычная информация, вы нестандартно мыслите. Тень — неожиданные ссоры с окружением и путаница в сведениях. Проверяйте неожиданные новости, прежде чем делать выводы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.4",
+      "factor": "Уран в четвертом доме",
+      "slice": "uranus",
+      "text": "Уран в четвёртом доме ведёт к независимости от семьи: вы рано обретаете самостоятельность, смело меняете жильё и уклад. Тень — неустроенность быта и частая смена обстановки. Организуйте жильё так, чтобы перемены не превращались в катастрофу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.5",
+      "factor": "Уран в пятом доме",
+      "slice": "uranus",
+      "text": "Уран в пятом доме вспыхивает озарениями: творческая одарённость, азарт, неожиданное везение. Любовь может быть непредсказуемой. Тень — резкие перемены в чувствах и рискованные решения. Доводите вспышки вдохновения до законченных работ.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.6",
+      "factor": "Уран в шестом доме",
+      "slice": "uranus",
+      "text": "Уран в шестом доме просит свободы в труде: вы меняете виды деятельности, тянетесь к новому и передовому. Тень — нервное перенапряжение и производственные риски. Меняйте не только место работы, но и предмет труда, когда нужно обновление.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.7",
+      "factor": "Уран в седьмом доме",
+      "slice": "uranus",
+      "text": "Уран в седьмом доме привлекает необычных, свободолюбивых людей, а союзы начинаются стремительно. Тень — неустойчивость отношений и конфликты. Заранее договаривайтесь с партнёром о том, сколько свободы нужно каждому.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.8",
+      "factor": "Уран в восьмом доме",
+      "slice": "uranus",
+      "text": "Уран в восьмом доме обостряет чутьё на внезапные перемены: вы быстро перестраиваетесь в кризисе и умеете начинать заново. Тень — нервные срывы и риск там, где ошибка дорого стоит. Держитесь подальше от затей с высокой ценой ошибки.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.9",
+      "factor": "Уран в девятом доме",
+      "slice": "uranus",
+      "text": "Уран в девятом доме зовёт к новым горизонтам: неожиданные поездки, перемена места жительства, передовые взгляды и друзья из разных стран. Тень — беспокойство и потеря привычной опоры. Воспринимайте смену места как подготовку к новой главе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.10",
+      "factor": "Уран в десятом доме",
+      "slice": "uranus",
+      "text": "Уран в десятом доме приносит в карьеру неожиданные повороты: возможен резкий взлёт, поддержка единомышленников и участие в реформах. Тень — внезапная потеря позиции и скандалы. Надёжнее опираться на своё дело, чем на чужие должности.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.11",
+      "factor": "Уран в одиннадцатом доме",
+      "slice": "uranus",
+      "text": "Уран в одиннадцатом доме открывает путь к необычным проектам и команде единомышленников: идеи могут вдруг найти признание. Тень — рискованные замыслы и разочарование в идеях. Делите ответственность с командой, а не только идею.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.uranus.12",
+      "factor": "Уран в двенадцатом доме",
+      "slice": "uranus",
+      "text": "Уран в двенадцатом доме обостряет интуицию и озарения: вы живёте в собственном ритме и способны распутывать сложное. Тень — внезапные препятствия и скрытые трудности. Храните личные планы при себе, но не забывайте о собственном самочувствии.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.1",
+      "factor": "Нептун в первом доме",
+      "slice": "neptune",
+      "text": "Нептун в первом доме придаёт мечтательность, мягкость и артистизм: вы тонко чувствуете красоту и умеете создавать образ. Тень — рассеянность, самообман и потеря ощущения реальности. Прежде чем браться за идею, проверьте её практикой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.2",
+      "factor": "Нептун во втором доме",
+      "slice": "neptune",
+      "text": "Нептун во втором доме даёт сильное чутьё на деньги и в то же время склонность к иллюзиям о достатке. Возможны интуитивные выходы из трудного положения. Тень — хаос, долги и обманутые ожидания. Сверяйте выгоду с документами и фактами, а не только с ощущением.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.3",
+      "factor": "Нептун в третьем доме",
+      "slice": "neptune",
+      "text": "Нептун в третьем доме делает вас тонким наблюдателем: вы улавливаете скрытое в людях и словах. Тень — запутанные отношения с роднёй, слухи и подозрительность. Проверяйте чужие пересказы, прежде чем принимать их на веру.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.4",
+      "factor": "Нептун в четвертом доме",
+      "slice": "neptune",
+      "text": "Нептун в четвёртом доме связывает с домом и родом чувственной, почти мистической нитью. В семье много тепла, но и недосказанности. Тень — путаница в семейных историях и размытые границы. Разбираться с семейными тайнами лучше постепенно и не в одиночку.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.5",
+      "factor": "Нептун в пятом доме",
+      "slice": "neptune",
+      "text": "Нептун в пятом доме питает творчество: вдохновение красотой, актёрский и музыкальный дар, романтическая натура. Тень — иллюзии в любви и запутанные романы. Старайтесь, чтобы личная жизнь не расходилась с тем, что вы показываете миру.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.6",
+      "factor": "Нептун в шестом доме",
+      "slice": "neptune",
+      "text": "Нептун в шестом доме обостряет интуицию на работе и в здоровье: вы чутко диагностируете и чувствуете людей. Тень — мнительность и скрытая напряжённость в коллективе. Проверяйте тревоги о здоровье обследованиями, а не только размышлениями.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.7",
+      "factor": "Нептун в седьмом доме",
+      "slice": "neptune",
+      "text": "Нептун в седьмом доме ищет в партнёре идеал: глубокая верность, духовная близость, творческие союзы. Тень — созависимость и преувеличенные ожидания. Проверяйте обещания партнёра делами, а не только словами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.8",
+      "factor": "Нептун в восьмом доме",
+      "slice": "neptune",
+      "text": "Нептун в восьмом доме делает чутким к тайному и непознанному: у вас сильная интуиция и интерес к мистике, возможно чутьё на крупные ресурсы. Тень — риск быть обманутым и потерять средства. Прислушивайтесь к предчувствиям, но подкрепляйте их проверкой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.9",
+      "factor": "Нептун в девятом доме",
+      "slice": "neptune",
+      "text": "Нептун в девятом доме вдохновляет на поиск смысла: вам близки духовные и гуманитарные идеи, наставничество и добрые отношения с людьми из других стран. Тень — опасности в дальних поездках и размытые убеждения. Несите идеи через понятную практику, а не через лозунги.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.10",
+      "factor": "Нептун в десятом доме",
+      "slice": "neptune",
+      "text": "Нептун в десятом доме придаёт карьере неочевидность: призвание нащупывается долго, зато в нём много вдохновения и служения. Возможна скрытая поддержка. Тень — размытые цели и зависимость от покровителя. Выбирайте дело, к которому тянет изнутри, даже если советуют иное.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.11",
+      "factor": "Нептун в одиннадцатом доме",
+      "slice": "neptune",
+      "text": "Нептун в одиннадцатом доме наделяет чувством общих ритмов и идеалов: вы верны друзьям и тянетесь к идеям, меняющим общество. Тень — розовые очки в дружбе и растворение в мечтах. Проверяйте идеи практикой, прежде чем звать за ними других.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.neptune.12",
+      "factor": "Нептун в двенадцатом доме",
+      "slice": "neptune",
+      "text": "Нептун в двенадцатом доме — одно из самых глубоких его положений: духовная жизнь, музыка, творчество и сила уединения. Тень — потеря связи с реальностью и одиночество. Делайте уединение сознательным выбором и держите связь с людьми.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "The Key To Your Own Nativity",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.1",
+      "factor": "Плутон в первом доме",
+      "slice": "pluto",
+      "text": "Плутон в первом доме даёт магнетизм, внутреннюю силу и способность восстанавливаться после трудных периодов. Вы влияете на окружающих, порой сильнее, чем думаете. Тень — жёсткость и склонность к крайностям. Проверяйте, как ваше влияние действует на людей, прежде чем применять напор.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.2",
+      "factor": "Плутон во втором доме",
+      "slice": "pluto",
+      "text": "Плутон во втором доме наделяет сильной волей в вопросах денег: вы хорошо чувствуете финансовые потоки и умеете ими управлять. Тень — разорительные крайности и контакты с сомнительными кругами. Выбирайте вложения по долгосрочной устойчивости, а не по скорости роста.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.3",
+      "factor": "Плутон в третьем доме",
+      "slice": "pluto",
+      "text": "Плутон в третьем доме придаёт слову силу: вы чувствуете настроение толпы и умеете убеждать. Тень — резкие конфликты в ближнем круге и нестабильность окружения. Берите заботу о младших на себя только тогда, когда хватает собственных сил.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.4",
+      "factor": "Плутон в четвертом доме",
+      "slice": "pluto",
+      "text": "Плутон в четвёртом доме связывает с глубокими семейными темами: сила рода, наследство и непростые истории предков. Тень — тяжёлое детство и властность в семье. Разбираться с родовыми историями лучше бережно и с поддержкой специалиста.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.5",
+      "factor": "Плутон в пятом доме",
+      "slice": "pluto",
+      "text": "Плутон в пятом доме придаёт творчеству и чувствам накал: яркая родительская и творческая энергия, стойкость в любви. Тень — крайности в чувствах и напряжение в паре. Выбирайте отдых и развлечения с учётом реальных рисков.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.6",
+      "factor": "Плутон в шестом доме",
+      "slice": "pluto",
+      "text": "Плутон в шестом доме требует серьёзного отношения к нагрузке: вы способны помогать людям в трудных условиях и восстанавливаться. Тень — износ при перегрузке и риск для здоровья. Подбирайте профессию по вашей реальной выносливости.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.7",
+      "factor": "Плутон в седьмом доме",
+      "slice": "pluto",
+      "text": "Плутон в седьмом доме приводит в союз сильных, властных людей: партнёрство глубоко меняет вас. Вы можете влиять на других и подниматься по ступеням власти. Тень — подавление и зависимость. Оставляйте за собой право на собственное решение, а не только на согласие.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.8",
+      "factor": "Плутон в восьмом доме",
+      "slice": "pluto",
+      "text": "Плутон в восьмом доме обращён к самым глубоким темам: психологии, скрытым мотивам, кризисам и чужим ресурсам. В борьбе вы сильны и способны менять себя. Тень — крайности и склонность к опасным играм. К мастерам этой сферы обращайтесь с уважением к их силе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.9",
+      "factor": "Плутон в девятом доме",
+      "slice": "pluto",
+      "text": "Плутон в девятом доме описывает перерождение через смену страны или взглядов: возможны влияние на широкую аудиторию и идейное лидерство. Тень — столкновения с противниками идей и риски вдали от дома. Оценивайте новую страну по делам, а не по первому впечатлению.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.10",
+      "factor": "Плутон в десятом доме",
+      "slice": "pluto",
+      "text": "Плутон в десятом доме даёт тягу к власти и влиянию: вы можете стать заметной общественной фигурой и получить масштабную поддержку. Тень — жёсткость и борьба за влияние вопреки здравому смыслу. Различайте волю к лидерству и готовность вредить.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.11",
+      "factor": "Плутон в одиннадцатом доме",
+      "slice": "pluto",
+      "text": "Плутон в одиннадцатом доме влияет на круг друзей и общие проекты: вы заряжаете идеями и чувствуете общественные настроения. Тень — хаос событий и небезопасные связи. Прежде чем идти на общий рискованный шаг, проверьте друзей на надёжность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.pluto.12",
+      "factor": "Плутон в двенадцатом доме",
+      "slice": "pluto",
+      "text": "Плутон в двенадцатом доме действует из глубины: скрытые источники силы, целительство, внутренние страхи и незаметное влияние. Тень — тревоги, фобии и ощущение преследования. Держитесь сдержанно и не вступайте в борьбу с невидимым противником.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Книга II. Канва судьбы",
+          "bucket": "paid"
+        },
+        {
+          "author": "Лилия Любимова",
+          "source": "Любимова. Астрология. Большая книга",
+          "bucket": "paid"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 western; мало источников — нужен второй голос"
+        }
+      ]
+    }
+  ]
+}
