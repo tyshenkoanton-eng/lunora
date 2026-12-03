@@ -959,6 +959,4753 @@
           "note": "добавлен второй голос: 三命通會 (PD, прочитан на zh.wikisource.org); текст уточнён, пометка «нужен второй голос» снята"
         }
       ]
+    },
+    {
+      "key": "bazi.pillar_god.friend.year",
+      "factor": "Плечо к плечу в годовом столпе",
+      "slice": "pillar_god.friend",
+      "text": "Плечо к плечу в годовом столпе: самостоятельность, воля и поддержка равных связаны с темой «корни семьи, предки и ранние годы». Влияние идёт из семьи и обстановки детства. Тень — соперничество и упрямство. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.friend.month",
+      "factor": "Плечо к плечу в месячном столпе",
+      "slice": "pillar_god.friend",
+      "text": "Плечо к плечу в месячном столпе: самостоятельность, воля и поддержка равных связаны с темой «родители, учёба и профессиональное становление». Влияние заметнее всего в среде взросления и работе. Тень — соперничество и упрямство. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.friend.day",
+      "factor": "Плечо к плечу в дневном столпе",
+      "slice": "pillar_god.friend",
+      "text": "Плечо к плечу в дневном столпе: самостоятельность, воля и поддержка равных связаны с темой «вы сами и партнёр по браку». Звезда лежит в ветви дня, то есть в «дворце партнёра», и касается близких отношений. Тень — соперничество и упрямство. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.friend.hour",
+      "factor": "Плечо к плечу в часовом столпе",
+      "slice": "pillar_god.friend",
+      "text": "Плечо к плечу в часовом столпе: самостоятельность, воля и поддержка равных связаны с темой «дети, подчинённые и поздний период жизни». Влияние раскрывается ближе к зрелым годам. Тень — соперничество и упрямство. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.rob_wealth.year",
+      "factor": "Отнимающий богатство в годовом столпе",
+      "slice": "pillar_god.rob_wealth",
+      "text": "Отнимающий богатство в годовом столпе: решительность в деле, умение делиться и рисковать ради цели связаны с темой «корни семьи, предки и ранние годы». Влияние идёт из семьи и обстановки детства. Тень — расточительность и конкуренция за ресурсы. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.rob_wealth.month",
+      "factor": "Отнимающий богатство в месячном столпе",
+      "slice": "pillar_god.rob_wealth",
+      "text": "Отнимающий богатство в месячном столпе: решительность в деле, умение делиться и рисковать ради цели связаны с темой «родители, учёба и профессиональное становление». Влияние заметнее всего в среде взросления и работе. Тень — расточительность и конкуренция за ресурсы. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.rob_wealth.day",
+      "factor": "Отнимающий богатство в дневном столпе",
+      "slice": "pillar_god.rob_wealth",
+      "text": "Отнимающий богатство в дневном столпе: решительность в деле, умение делиться и рисковать ради цели связаны с темой «вы сами и партнёр по браку». Звезда лежит в ветви дня, то есть в «дворце партнёра», и касается близких отношений. Тень — расточительность и конкуренция за ресурсы. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.rob_wealth.hour",
+      "factor": "Отнимающий богатство в часовом столпе",
+      "slice": "pillar_god.rob_wealth",
+      "text": "Отнимающий богатство в часовом столпе: решительность в деле, умение делиться и рисковать ради цели связаны с темой «дети, подчинённые и поздний период жизни». Влияние раскрывается ближе к зрелым годам. Тень — расточительность и конкуренция за ресурсы. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.eating_god.year",
+      "factor": "Бог пищи в годовом столпе",
+      "slice": "pillar_god.eating_god",
+      "text": "Бог пищи в годовом столпе: творческая отдача, мягкое самовыражение и удовольствие от дела связаны с темой «корни семьи, предки и ранние годы». Влияние идёт из семьи и обстановки детства. Тень — благодушие и привычка откладывать. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.eating_god.month",
+      "factor": "Бог пищи в месячном столпе",
+      "slice": "pillar_god.eating_god",
+      "text": "Бог пищи в месячном столпе: творческая отдача, мягкое самовыражение и удовольствие от дела связаны с темой «родители, учёба и профессиональное становление». Влияние заметнее всего в среде взросления и работе. Тень — благодушие и привычка откладывать. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.eating_god.day",
+      "factor": "Бог пищи в дневном столпе",
+      "slice": "pillar_god.eating_god",
+      "text": "Бог пищи в дневном столпе: творческая отдача, мягкое самовыражение и удовольствие от дела связаны с темой «вы сами и партнёр по браку». Звезда лежит в ветви дня, то есть в «дворце партнёра», и касается близких отношений. Тень — благодушие и привычка откладывать. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.eating_god.hour",
+      "factor": "Бог пищи в часовом столпе",
+      "slice": "pillar_god.eating_god",
+      "text": "Бог пищи в часовом столпе: творческая отдача, мягкое самовыражение и удовольствие от дела связаны с темой «дети, подчинённые и поздний период жизни». Влияние раскрывается ближе к зрелым годам. Тень — благодушие и привычка откладывать. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.hurting_officer.year",
+      "factor": "Обидный чиновник в годовом столпе",
+      "slice": "pillar_god.hurting_officer",
+      "text": "Ранящий чиновник в годовом столпе: острый ум, независимость и дар слова связаны с темой «корни семьи, предки и ранние годы». Влияние идёт из семьи и обстановки детства. Тень — резкость и конфликты с авторитетами. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.hurting_officer.month",
+      "factor": "Обидный чиновник в месячном столпе",
+      "slice": "pillar_god.hurting_officer",
+      "text": "Ранящий чиновник в месячном столпе: острый ум, независимость и дар слова связаны с темой «родители, учёба и профессиональное становление». Влияние заметнее всего в среде взросления и работе. Тень — резкость и конфликты с авторитетами. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.hurting_officer.day",
+      "factor": "Обидный чиновник в дневном столпе",
+      "slice": "pillar_god.hurting_officer",
+      "text": "Ранящий чиновник в дневном столпе: острый ум, независимость и дар слова связаны с темой «вы сами и партнёр по браку». Звезда лежит в ветви дня, то есть в «дворце партнёра», и касается близких отношений. Тень — резкость и конфликты с авторитетами. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.hurting_officer.hour",
+      "factor": "Обидный чиновник в часовом столпе",
+      "slice": "pillar_god.hurting_officer",
+      "text": "Ранящий чиновник в часовом столпе: острый ум, независимость и дар слова связаны с темой «дети, подчинённые и поздний период жизни». Влияние раскрывается ближе к зрелым годам. Тень — резкость и конфликты с авторитетами. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_wealth.year",
+      "factor": "Прямое богатство в годовом столпе",
+      "slice": "pillar_god.direct_wealth",
+      "text": "Прямое богатство в годовом столпе: стабильный доход, бережливость и верность обязательствам связаны с темой «корни семьи, предки и ранние годы». Влияние идёт из семьи и обстановки детства. Тень — излишняя осторожность и привязанность к привычному. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_wealth.month",
+      "factor": "Прямое богатство в месячном столпе",
+      "slice": "pillar_god.direct_wealth",
+      "text": "Прямое богатство в месячном столпе: стабильный доход, бережливость и верность обязательствам связаны с темой «родители, учёба и профессиональное становление». Влияние заметнее всего в среде взросления и работе. Тень — излишняя осторожность и привязанность к привычному. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_wealth.day",
+      "factor": "Прямое богатство в дневном столпе",
+      "slice": "pillar_god.direct_wealth",
+      "text": "Прямое богатство в дневном столпе: стабильный доход, бережливость и верность обязательствам связаны с темой «вы сами и партнёр по браку». Звезда лежит в ветви дня, то есть в «дворце партнёра», и касается близких отношений. Тень — излишняя осторожность и привязанность к привычному. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_wealth.hour",
+      "factor": "Прямое богатство в часовом столпе",
+      "slice": "pillar_god.direct_wealth",
+      "text": "Прямое богатство в часовом столпе: стабильный доход, бережливость и верность обязательствам связаны с темой «дети, подчинённые и поздний период жизни». Влияние раскрывается ближе к зрелым годам. Тень — излишняя осторожность и привязанность к привычному. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.indirect_wealth.year",
+      "factor": "Косвенное богатство в годовом столпе",
+      "slice": "pillar_god.indirect_wealth",
+      "text": "Косвенное богатство в годовом столпе: деловая гибкость, щедрость и умение находить возможности связаны с темой «корни семьи, предки и ранние годы». Влияние идёт из семьи и обстановки детства. Тень — разбросанность и непостоянство в обязательствах. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.indirect_wealth.month",
+      "factor": "Косвенное богатство в месячном столпе",
+      "slice": "pillar_god.indirect_wealth",
+      "text": "Косвенное богатство в месячном столпе: деловая гибкость, щедрость и умение находить возможности связаны с темой «родители, учёба и профессиональное становление». Влияние заметнее всего в среде взросления и работе. Тень — разбросанность и непостоянство в обязательствах. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.indirect_wealth.day",
+      "factor": "Косвенное богатство в дневном столпе",
+      "slice": "pillar_god.indirect_wealth",
+      "text": "Косвенное богатство в дневном столпе: деловая гибкость, щедрость и умение находить возможности связаны с темой «вы сами и партнёр по браку». Звезда лежит в ветви дня, то есть в «дворце партнёра», и касается близких отношений. Тень — разбросанность и непостоянство в обязательствах. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.indirect_wealth.hour",
+      "factor": "Косвенное богатство в часовом столпе",
+      "slice": "pillar_god.indirect_wealth",
+      "text": "Косвенное богатство в часовом столпе: деловая гибкость, щедрость и умение находить возможности связаны с темой «дети, подчинённые и поздний период жизни». Влияние раскрывается ближе к зрелым годам. Тень — разбросанность и непостоянство в обязательствах. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_officer.year",
+      "factor": "Прямой чиновник в годовом столпе",
+      "slice": "pillar_god.direct_officer",
+      "text": "Прямой чиновник в годовом столпе: порядок, репутация и уважение к правилам связаны с темой «корни семьи, предки и ранние годы». Влияние идёт из семьи и обстановки детства. Тень — скованность и страх осуждения. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_officer.month",
+      "factor": "Прямой чиновник в месячном столпе",
+      "slice": "pillar_god.direct_officer",
+      "text": "Прямой чиновник в месячном столпе: порядок, репутация и уважение к правилам связаны с темой «родители, учёба и профессиональное становление». Влияние заметнее всего в среде взросления и работе. Тень — скованность и страх осуждения. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_officer.day",
+      "factor": "Прямой чиновник в дневном столпе",
+      "slice": "pillar_god.direct_officer",
+      "text": "Прямой чиновник в дневном столпе: порядок, репутация и уважение к правилам связаны с темой «вы сами и партнёр по браку». Звезда лежит в ветви дня, то есть в «дворце партнёра», и касается близких отношений. Тень — скованность и страх осуждения. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_officer.hour",
+      "factor": "Прямой чиновник в часовом столпе",
+      "slice": "pillar_god.direct_officer",
+      "text": "Прямой чиновник в часовом столпе: порядок, репутация и уважение к правилам связаны с темой «дети, подчинённые и поздний период жизни». Влияние раскрывается ближе к зрелым годам. Тень — скованность и страх осуждения. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.seven_killings.year",
+      "factor": "Семь убийств в годовом столпе",
+      "slice": "pillar_god.seven_killings",
+      "text": "Семь убийств в годовом столпе: смелость, закалка и умение действовать под давлением связаны с темой «корни семьи, предки и ранние годы». Влияние идёт из семьи и обстановки детства. Тень — жёсткость и конфликты. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.seven_killings.month",
+      "factor": "Семь убийств в месячном столпе",
+      "slice": "pillar_god.seven_killings",
+      "text": "Семь убийств в месячном столпе: смелость, закалка и умение действовать под давлением связаны с темой «родители, учёба и профессиональное становление». Влияние заметнее всего в среде взросления и работе. Тень — жёсткость и конфликты. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.seven_killings.day",
+      "factor": "Семь убийств в дневном столпе",
+      "slice": "pillar_god.seven_killings",
+      "text": "Семь убийств в дневном столпе: смелость, закалка и умение действовать под давлением связаны с темой «вы сами и партнёр по браку». Звезда лежит в ветви дня, то есть в «дворце партнёра», и касается близких отношений. Тень — жёсткость и конфликты. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.seven_killings.hour",
+      "factor": "Семь убийств в часовом столпе",
+      "slice": "pillar_god.seven_killings",
+      "text": "Семь убийств в часовом столпе: смелость, закалка и умение действовать под давлением связаны с темой «дети, подчинённые и поздний период жизни». Влияние раскрывается ближе к зрелым годам. Тень — жёсткость и конфликты. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_resource.year",
+      "factor": "Прямой ресурс в годовом столпе",
+      "slice": "pillar_god.direct_resource",
+      "text": "Прямой ресурс в годовом столпе: поддержка, учёба и забота старших связаны с темой «корни семьи, предки и ранние годы». Влияние идёт из семьи и обстановки детства. Тень — зависимость и пассивность. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_resource.month",
+      "factor": "Прямой ресурс в месячном столпе",
+      "slice": "pillar_god.direct_resource",
+      "text": "Прямой ресурс в месячном столпе: поддержка, учёба и забота старших связаны с темой «родители, учёба и профессиональное становление». Влияние заметнее всего в среде взросления и работе. Тень — зависимость и пассивность. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_resource.day",
+      "factor": "Прямой ресурс в дневном столпе",
+      "slice": "pillar_god.direct_resource",
+      "text": "Прямой ресурс в дневном столпе: поддержка, учёба и забота старших связаны с темой «вы сами и партнёр по браку». Звезда лежит в ветви дня, то есть в «дворце партнёра», и касается близких отношений. Тень — зависимость и пассивность. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.direct_resource.hour",
+      "factor": "Прямой ресурс в часовом столпе",
+      "slice": "pillar_god.direct_resource",
+      "text": "Прямой ресурс в часовом столпе: поддержка, учёба и забота старших связаны с темой «дети, подчинённые и поздний период жизни». Влияние раскрывается ближе к зрелым годам. Тень — зависимость и пассивность. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.indirect_resource.year",
+      "factor": "Косвенный ресурс в годовом столпе",
+      "slice": "pillar_god.indirect_resource",
+      "text": "Косвенный ресурс в годовом столпе: нестандартное мышление, интуиция и самообразование связаны с темой «корни семьи, предки и ранние годы». Влияние идёт из семьи и обстановки детства. Тень — замкнутость и недоверие. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.indirect_resource.month",
+      "factor": "Косвенный ресурс в месячном столпе",
+      "slice": "pillar_god.indirect_resource",
+      "text": "Косвенный ресурс в месячном столпе: нестандартное мышление, интуиция и самообразование связаны с темой «родители, учёба и профессиональное становление». Влияние заметнее всего в среде взросления и работе. Тень — замкнутость и недоверие. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.indirect_resource.day",
+      "factor": "Косвенный ресурс в дневном столпе",
+      "slice": "pillar_god.indirect_resource",
+      "text": "Косвенный ресурс в дневном столпе: нестандартное мышление, интуиция и самообразование связаны с темой «вы сами и партнёр по браку». Звезда лежит в ветви дня, то есть в «дворце партнёра», и касается близких отношений. Тень — замкнутость и недоверие. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.pillar_god.indirect_resource.hour",
+      "factor": "Косвенный ресурс в часовом столпе",
+      "slice": "pillar_god.indirect_resource",
+      "text": "Косвенный ресурс в часовом столпе: нестандартное мышление, интуиция и самообразование связаны с темой «дети, подчинённые и поздний период жизни». Влияние раскрывается ближе к зрелым годам. Тень — замкнутость и недоверие. Читайте звезду вместе с силой господина дня и остальными столпами, а не отдельно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.element_balance.wood.strong",
+      "factor": "Баланс стихии: дерево — сильное",
+      "slice": "element_balance.wood",
+      "text": "Дерева много: рост, человечность, стремление развиваться. В избытке — раздражительность и упрямая прямолинейность. Важен общий баланс карты, а не отдельный перекос.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.element_balance.wood.weak",
+      "factor": "Баланс стихии: дерево — слабое",
+      "slice": "element_balance.wood",
+      "text": "Дерева мало: не хватает мягкости, сочувствия и ощущения роста. Помогают забота о людях и обучение. Важен общий баланс карты, а не отдельный перекос.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.element_balance.fire.strong",
+      "factor": "Баланс стихии: огонь — сильное",
+      "slice": "element_balance.fire",
+      "text": "Огня много: тепло, общительность, воодушевление. В избытке — вспыльчивость и спешка. Важен общий баланс карты, а не отдельный перекос.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.element_balance.fire.weak",
+      "factor": "Баланс стихии: огонь — слабое",
+      "slice": "element_balance.fire",
+      "text": "Огня мало: холодность, подавленность, трудно «зажечься». Помогают общение, движение и интересные задачи. Важен общий баланс карты, а не отдельный перекос.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.element_balance.earth.strong",
+      "factor": "Баланс стихии: земля — сильное",
+      "slice": "element_balance.earth",
+      "text": "Земли много: надёжность, терпение, умение вызывать доверие. В избытке — тяжеловесность, застой и упрямство. Важен общий баланс карты, а не отдельный перекос.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.element_balance.earth.weak",
+      "factor": "Баланс стихии: земля — слабое",
+      "slice": "element_balance.earth",
+      "text": "Земли мало: не хватает устойчивости и доверия, возможна непостоянность. Помогают режим и опора на проверенное. Важен общий баланс карты, а не отдельный перекос.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.element_balance.metal.strong",
+      "factor": "Баланс стихии: металл — сильное",
+      "slice": "element_balance.metal",
+      "text": "Металла много: чёткость, справедливость, решительность. В избытке — жёсткость и излишняя критика. Важен общий баланс карты, а не отдельный перекос.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.element_balance.metal.weak",
+      "factor": "Баланс стихии: металл — слабое",
+      "slice": "element_balance.metal",
+      "text": "Металла мало: расплывчатость, трудно отстаивать границы. Помогают ясные правила и умение говорить «нет». Важен общий баланс карты, а не отдельный перекос.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.element_balance.water.strong",
+      "factor": "Баланс стихии: вода — сильное",
+      "slice": "element_balance.water",
+      "text": "Воды много: гибкость, глубина, умение приспосабливаться. В избытке — тревожность и растворённость в обстоятельствах. Важен общий баланс карты, а не отдельный перекос.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.element_balance.water.weak",
+      "factor": "Баланс стихии: вода — слабое",
+      "slice": "element_balance.water",
+      "text": "Воды мало: сухость, трудность приспосабливаться и слышать интуицию. Помогают отдых, учёба и умение останавливаться. Важен общий баланс карты, а не отдельный перекос.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.1",
+      "factor": "Столб дня 1: Цзя-Цзы",
+      "slice": "day_pillar",
+      "text": "Столб дня 1: Цзя-Цзы. Ствол — большое дерево (дерево, янская сторона), ветвь — Крыса (стихия: вода). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.2",
+      "factor": "Столб дня 2: И-Чоу",
+      "slice": "day_pillar",
+      "text": "Столб дня 2: И-Чоу. Ствол — трава, цветы и лианы (дерево, иньская сторона), ветвь — Бык (стихия: земля). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.3",
+      "factor": "Столб дня 3: Бин-Инь",
+      "slice": "day_pillar",
+      "text": "Столб дня 3: Бин-Инь. Ствол — солнце (огонь, янская сторона), ветвь — Тигр (стихия: дерево). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.4",
+      "factor": "Столб дня 4: Дин-Мао",
+      "slice": "day_pillar",
+      "text": "Столб дня 4: Дин-Мао. Ствол — пламя свечи и лампы (огонь, иньская сторона), ветвь — Кролик (стихия: дерево). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.5",
+      "factor": "Столб дня 5: У-Чэнь",
+      "slice": "day_pillar",
+      "text": "Столб дня 5: У-Чэнь. Ствол — гора (земля, янская сторона), ветвь — Дракон (стихия: земля). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.6",
+      "factor": "Столб дня 6: Цзи-Сы",
+      "slice": "day_pillar",
+      "text": "Столб дня 6: Цзи-Сы. Ствол — возделанная земля (земля, иньская сторона), ветвь — Змея (стихия: огонь). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.7",
+      "factor": "Столб дня 7: Гэн-У",
+      "slice": "day_pillar",
+      "text": "Столб дня 7: Гэн-У. Ствол — топор и сталь (металл, янская сторона), ветвь — Лошадь (стихия: огонь). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.8",
+      "factor": "Столб дня 8: Синь-Вэй",
+      "slice": "day_pillar",
+      "text": "Столб дня 8: Синь-Вэй. Ствол — драгоценный металл (металл, иньская сторона), ветвь — Коза (стихия: земля). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.9",
+      "factor": "Столб дня 9: Жэнь-Шэнь",
+      "slice": "day_pillar",
+      "text": "Столб дня 9: Жэнь-Шэнь. Ствол — океан и большая река (вода, янская сторона), ветвь — Обезьяна (стихия: металл). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.10",
+      "factor": "Столб дня 10: Гуй-Ю",
+      "slice": "day_pillar",
+      "text": "Столб дня 10: Гуй-Ю. Ствол — дождь, роса и туман (вода, иньская сторона), ветвь — Петух (стихия: металл). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.11",
+      "factor": "Столб дня 11: Цзя-Сюй",
+      "slice": "day_pillar",
+      "text": "Столб дня 11: Цзя-Сюй. Ствол — большое дерево (дерево, янская сторона), ветвь — Собака (стихия: земля). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.12",
+      "factor": "Столб дня 12: И-Хай",
+      "slice": "day_pillar",
+      "text": "Столб дня 12: И-Хай. Ствол — трава, цветы и лианы (дерево, иньская сторона), ветвь — Свинья (стихия: вода). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.13",
+      "factor": "Столб дня 13: Бин-Цзы",
+      "slice": "day_pillar",
+      "text": "Столб дня 13: Бин-Цзы. Ствол — солнце (огонь, янская сторона), ветвь — Крыса (стихия: вода). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.14",
+      "factor": "Столб дня 14: Дин-Чоу",
+      "slice": "day_pillar",
+      "text": "Столб дня 14: Дин-Чоу. Ствол — пламя свечи и лампы (огонь, иньская сторона), ветвь — Бык (стихия: земля). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.15",
+      "factor": "Столб дня 15: У-Инь",
+      "slice": "day_pillar",
+      "text": "Столб дня 15: У-Инь. Ствол — гора (земля, янская сторона), ветвь — Тигр (стихия: дерево). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.16",
+      "factor": "Столб дня 16: Цзи-Мао",
+      "slice": "day_pillar",
+      "text": "Столб дня 16: Цзи-Мао. Ствол — возделанная земля (земля, иньская сторона), ветвь — Кролик (стихия: дерево). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.17",
+      "factor": "Столб дня 17: Гэн-Чэнь",
+      "slice": "day_pillar",
+      "text": "Столб дня 17: Гэн-Чэнь. Ствол — топор и сталь (металл, янская сторона), ветвь — Дракон (стихия: земля). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.18",
+      "factor": "Столб дня 18: Синь-Сы",
+      "slice": "day_pillar",
+      "text": "Столб дня 18: Синь-Сы. Ствол — драгоценный металл (металл, иньская сторона), ветвь — Змея (стихия: огонь). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.19",
+      "factor": "Столб дня 19: Жэнь-У",
+      "slice": "day_pillar",
+      "text": "Столб дня 19: Жэнь-У. Ствол — океан и большая река (вода, янская сторона), ветвь — Лошадь (стихия: огонь). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.20",
+      "factor": "Столб дня 20: Гуй-Вэй",
+      "slice": "day_pillar",
+      "text": "Столб дня 20: Гуй-Вэй. Ствол — дождь, роса и туман (вода, иньская сторона), ветвь — Коза (стихия: земля). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.21",
+      "factor": "Столб дня 21: Цзя-Шэнь",
+      "slice": "day_pillar",
+      "text": "Столб дня 21: Цзя-Шэнь. Ствол — большое дерево (дерево, янская сторона), ветвь — Обезьяна (стихия: металл). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.22",
+      "factor": "Столб дня 22: И-Ю",
+      "slice": "day_pillar",
+      "text": "Столб дня 22: И-Ю. Ствол — трава, цветы и лианы (дерево, иньская сторона), ветвь — Петух (стихия: металл). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.23",
+      "factor": "Столб дня 23: Бин-Сюй",
+      "slice": "day_pillar",
+      "text": "Столб дня 23: Бин-Сюй. Ствол — солнце (огонь, янская сторона), ветвь — Собака (стихия: земля). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.24",
+      "factor": "Столб дня 24: Дин-Хай",
+      "slice": "day_pillar",
+      "text": "Столб дня 24: Дин-Хай. Ствол — пламя свечи и лампы (огонь, иньская сторона), ветвь — Свинья (стихия: вода). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.25",
+      "factor": "Столб дня 25: У-Цзы",
+      "slice": "day_pillar",
+      "text": "Столб дня 25: У-Цзы. Ствол — гора (земля, янская сторона), ветвь — Крыса (стихия: вода). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.26",
+      "factor": "Столб дня 26: Цзи-Чоу",
+      "slice": "day_pillar",
+      "text": "Столб дня 26: Цзи-Чоу. Ствол — возделанная земля (земля, иньская сторона), ветвь — Бык (стихия: земля). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.27",
+      "factor": "Столб дня 27: Гэн-Инь",
+      "slice": "day_pillar",
+      "text": "Столб дня 27: Гэн-Инь. Ствол — топор и сталь (металл, янская сторона), ветвь — Тигр (стихия: дерево). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.28",
+      "factor": "Столб дня 28: Синь-Мао",
+      "slice": "day_pillar",
+      "text": "Столб дня 28: Синь-Мао. Ствол — драгоценный металл (металл, иньская сторона), ветвь — Кролик (стихия: дерево). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.29",
+      "factor": "Столб дня 29: Жэнь-Чэнь",
+      "slice": "day_pillar",
+      "text": "Столб дня 29: Жэнь-Чэнь. Ствол — океан и большая река (вода, янская сторона), ветвь — Дракон (стихия: земля). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.30",
+      "factor": "Столб дня 30: Гуй-Сы",
+      "slice": "day_pillar",
+      "text": "Столб дня 30: Гуй-Сы. Ствол — дождь, роса и туман (вода, иньская сторона), ветвь — Змея (стихия: огонь). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.31",
+      "factor": "Столб дня 31: Цзя-У",
+      "slice": "day_pillar",
+      "text": "Столб дня 31: Цзя-У. Ствол — большое дерево (дерево, янская сторона), ветвь — Лошадь (стихия: огонь). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.32",
+      "factor": "Столб дня 32: И-Вэй",
+      "slice": "day_pillar",
+      "text": "Столб дня 32: И-Вэй. Ствол — трава, цветы и лианы (дерево, иньская сторона), ветвь — Коза (стихия: земля). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.33",
+      "factor": "Столб дня 33: Бин-Шэнь",
+      "slice": "day_pillar",
+      "text": "Столб дня 33: Бин-Шэнь. Ствол — солнце (огонь, янская сторона), ветвь — Обезьяна (стихия: металл). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.34",
+      "factor": "Столб дня 34: Дин-Ю",
+      "slice": "day_pillar",
+      "text": "Столб дня 34: Дин-Ю. Ствол — пламя свечи и лампы (огонь, иньская сторона), ветвь — Петух (стихия: металл). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.35",
+      "factor": "Столб дня 35: У-Сюй",
+      "slice": "day_pillar",
+      "text": "Столб дня 35: У-Сюй. Ствол — гора (земля, янская сторона), ветвь — Собака (стихия: земля). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.36",
+      "factor": "Столб дня 36: Цзи-Хай",
+      "slice": "day_pillar",
+      "text": "Столб дня 36: Цзи-Хай. Ствол — возделанная земля (земля, иньская сторона), ветвь — Свинья (стихия: вода). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.37",
+      "factor": "Столб дня 37: Гэн-Цзы",
+      "slice": "day_pillar",
+      "text": "Столб дня 37: Гэн-Цзы. Ствол — топор и сталь (металл, янская сторона), ветвь — Крыса (стихия: вода). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.38",
+      "factor": "Столб дня 38: Синь-Чоу",
+      "slice": "day_pillar",
+      "text": "Столб дня 38: Синь-Чоу. Ствол — драгоценный металл (металл, иньская сторона), ветвь — Бык (стихия: земля). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.39",
+      "factor": "Столб дня 39: Жэнь-Инь",
+      "slice": "day_pillar",
+      "text": "Столб дня 39: Жэнь-Инь. Ствол — океан и большая река (вода, янская сторона), ветвь — Тигр (стихия: дерево). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.40",
+      "factor": "Столб дня 40: Гуй-Мао",
+      "slice": "day_pillar",
+      "text": "Столб дня 40: Гуй-Мао. Ствол — дождь, роса и туман (вода, иньская сторона), ветвь — Кролик (стихия: дерево). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.41",
+      "factor": "Столб дня 41: Цзя-Чэнь",
+      "slice": "day_pillar",
+      "text": "Столб дня 41: Цзя-Чэнь. Ствол — большое дерево (дерево, янская сторона), ветвь — Дракон (стихия: земля). Ствол управляет ветвью: есть привычка контролировать обстоятельства и ресурсы. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.42",
+      "factor": "Столб дня 42: И-Сы",
+      "slice": "day_pillar",
+      "text": "Столб дня 42: И-Сы. Ствол — трава, цветы и лианы (дерево, иньская сторона), ветвь — Змея (стихия: огонь). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.43",
+      "factor": "Столб дня 43: Бин-У",
+      "slice": "day_pillar",
+      "text": "Столб дня 43: Бин-У. Ствол — солнце (огонь, янская сторона), ветвь — Лошадь (стихия: огонь). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.44",
+      "factor": "Столб дня 44: Дин-Вэй",
+      "slice": "day_pillar",
+      "text": "Столб дня 44: Дин-Вэй. Ствол — пламя свечи и лампы (огонь, иньская сторона), ветвь — Коза (стихия: земля). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.45",
+      "factor": "Столб дня 45: У-Шэнь",
+      "slice": "day_pillar",
+      "text": "Столб дня 45: У-Шэнь. Ствол — гора (земля, янская сторона), ветвь — Обезьяна (стихия: металл). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.46",
+      "factor": "Столб дня 46: Цзи-Ю",
+      "slice": "day_pillar",
+      "text": "Столб дня 46: Цзи-Ю. Ствол — возделанная земля (земля, иньская сторона), ветвь — Петух (стихия: металл). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.47",
+      "factor": "Столб дня 47: Гэн-Сюй",
+      "slice": "day_pillar",
+      "text": "Столб дня 47: Гэн-Сюй. Ствол — топор и сталь (металл, янская сторона), ветвь — Собака (стихия: земля). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.48",
+      "factor": "Столб дня 48: Синь-Хай",
+      "slice": "day_pillar",
+      "text": "Столб дня 48: Синь-Хай. Ствол — драгоценный металл (металл, иньская сторона), ветвь — Свинья (стихия: вода). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.49",
+      "factor": "Столб дня 49: Жэнь-Цзы",
+      "slice": "day_pillar",
+      "text": "Столб дня 49: Жэнь-Цзы. Ствол — океан и большая река (вода, янская сторона), ветвь — Крыса (стихия: вода). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.50",
+      "factor": "Столб дня 50: Гуй-Чоу",
+      "slice": "day_pillar",
+      "text": "Столб дня 50: Гуй-Чоу. Ствол — дождь, роса и туман (вода, иньская сторона), ветвь — Бык (стихия: земля). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.51",
+      "factor": "Столб дня 51: Цзя-Инь",
+      "slice": "day_pillar",
+      "text": "Столб дня 51: Цзя-Инь. Ствол — большое дерево (дерево, янская сторона), ветвь — Тигр (стихия: дерево). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.52",
+      "factor": "Столб дня 52: И-Мао",
+      "slice": "day_pillar",
+      "text": "Столб дня 52: И-Мао. Ствол — трава, цветы и лианы (дерево, иньская сторона), ветвь — Кролик (стихия: дерево). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.53",
+      "factor": "Столб дня 53: Бин-Чэнь",
+      "slice": "day_pillar",
+      "text": "Столб дня 53: Бин-Чэнь. Ствол — солнце (огонь, янская сторона), ветвь — Дракон (стихия: земля). Ствол отдаёт силу ветви: энергия уходит в дело, партнёрство и заботу о других. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.54",
+      "factor": "Столб дня 54: Дин-Сы",
+      "slice": "day_pillar",
+      "text": "Столб дня 54: Дин-Сы. Ствол — пламя свечи и лампы (огонь, иньская сторона), ветвь — Змея (стихия: огонь). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.55",
+      "factor": "Столб дня 55: У-У",
+      "slice": "day_pillar",
+      "text": "Столб дня 55: У-У. Ствол — гора (земля, янская сторона), ветвь — Лошадь (стихия: огонь). Ветвь питает ствол: у господина дня есть скрытая опора и поддержка. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.56",
+      "factor": "Столб дня 56: Цзи-Вэй",
+      "slice": "day_pillar",
+      "text": "Столб дня 56: Цзи-Вэй. Ствол — возделанная земля (земля, иньская сторона), ветвь — Коза (стихия: земля). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.57",
+      "factor": "Столб дня 57: Гэн-Шэнь",
+      "slice": "day_pillar",
+      "text": "Столб дня 57: Гэн-Шэнь. Ствол — топор и сталь (металл, янская сторона), ветвь — Обезьяна (стихия: металл). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.58",
+      "factor": "Столб дня 58: Синь-Ю",
+      "slice": "day_pillar",
+      "text": "Столб дня 58: Синь-Ю. Ствол — драгоценный металл (металл, иньская сторона), ветвь — Петух (стихия: металл). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.59",
+      "factor": "Столб дня 59: Жэнь-Сюй",
+      "slice": "day_pillar",
+      "text": "Столб дня 59: Жэнь-Сюй. Ствол — океан и большая река (вода, янская сторона), ветвь — Собака (стихия: земля). Ветвь давит на ствол: внутри есть напряжение и требования, которые приходится выдерживать. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.day_pillar.60",
+      "factor": "Столб дня 60: Гуй-Хай",
+      "slice": "day_pillar",
+      "text": "Столб дня 60: Гуй-Хай. Ствол — дождь, роса и туман (вода, иньская сторона), ветвь — Свинья (стихия: вода). Ствол и ветвь одной стихии: качество усилено и внутренне едино. Это один из шестидесяти дней цикла; читайте его вместе с остальными столпами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.jia.spring",
+      "factor": "Господин дня Цзя, рождение весной",
+      "slice": "dm_season.jia",
+      "text": "Господин дня Цзя (большое дерево), родившийся весной: сезон питает эту стихию, она в расцвете. Господину дня проще опереться на себя; важно не перегрузить карту одной стихией. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.jia.summer",
+      "factor": "Господин дня Цзя, рождение летом",
+      "slice": "dm_season.jia",
+      "text": "Господин дня Цзя (большое дерево), родившийся летом: стихия отдаёт силы, сезон ей не помогает. Сила ограничена: важно искать поддержку в других столпах — в той же стихии и в порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.jia.autumn",
+      "factor": "Господин дня Цзя, рождение осенью",
+      "slice": "dm_season.jia",
+      "text": "Господин дня Цзя (большое дерево), родившийся осенью: стихия подавлена сезоном. Сезон давит: опора нужна из той же стихии и из порождающей её, иначе господин дня слабеет. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.jia.winter",
+      "factor": "Господин дня Цзя, рождение зимой",
+      "slice": "dm_season.jia",
+      "text": "Господин дня Цзя (большое дерево), родившийся зимой: сезон поддерживает эту стихию. Господину дня проще опереться на себя; важно сохранять баланс с остальными стихиями. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.yi.spring",
+      "factor": "Господин дня И, рождение весной",
+      "slice": "dm_season.yi",
+      "text": "Господин дня И (трава, цветы и лианы), родившийся весной: сезон питает эту стихию, она в расцвете. Господину дня проще опереться на себя; важно не перегрузить карту одной стихией. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.yi.summer",
+      "factor": "Господин дня И, рождение летом",
+      "slice": "dm_season.yi",
+      "text": "Господин дня И (трава, цветы и лианы), родившийся летом: стихия отдаёт силы, сезон ей не помогает. Сила ограничена: важно искать поддержку в других столпах — в той же стихии и в порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.yi.autumn",
+      "factor": "Господин дня И, рождение осенью",
+      "slice": "dm_season.yi",
+      "text": "Господин дня И (трава, цветы и лианы), родившийся осенью: стихия подавлена сезоном. Сезон давит: опора нужна из той же стихии и из порождающей её, иначе господин дня слабеет. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.yi.winter",
+      "factor": "Господин дня И, рождение зимой",
+      "slice": "dm_season.yi",
+      "text": "Господин дня И (трава, цветы и лианы), родившийся зимой: сезон поддерживает эту стихию. Господину дня проще опереться на себя; важно сохранять баланс с остальными стихиями. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.bing.spring",
+      "factor": "Господин дня Бин, рождение весной",
+      "slice": "dm_season.bing",
+      "text": "Господин дня Бин (солнце), родившийся весной: сезон поддерживает эту стихию. Господину дня проще опереться на себя; важно сохранять баланс с остальными стихиями. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.bing.summer",
+      "factor": "Господин дня Бин, рождение летом",
+      "slice": "dm_season.bing",
+      "text": "Господин дня Бин (солнце), родившийся летом: сезон питает эту стихию, она в расцвете. Господину дня проще опереться на себя; важно не перегрузить карту одной стихией. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.bing.autumn",
+      "factor": "Господин дня Бин, рождение осенью",
+      "slice": "dm_season.bing",
+      "text": "Господин дня Бин (солнце), родившийся осенью: стихия ограничена сезоном. Сезон давит: смотрите, есть ли в карте опора из той же стихии и из порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.bing.winter",
+      "factor": "Господин дня Бин, рождение зимой",
+      "slice": "dm_season.bing",
+      "text": "Господин дня Бин (солнце), родившийся зимой: стихия подавлена сезоном. Сезон давит: опора нужна из той же стихии и из порождающей её, иначе господин дня слабеет. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ding.spring",
+      "factor": "Господин дня Дин, рождение весной",
+      "slice": "dm_season.ding",
+      "text": "Господин дня Дин (пламя свечи и лампы), родившийся весной: сезон поддерживает эту стихию. Господину дня проще опереться на себя; важно сохранять баланс с остальными стихиями. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ding.summer",
+      "factor": "Господин дня Дин, рождение летом",
+      "slice": "dm_season.ding",
+      "text": "Господин дня Дин (пламя свечи и лампы), родившийся летом: сезон питает эту стихию, она в расцвете. Господину дня проще опереться на себя; важно не перегрузить карту одной стихией. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ding.autumn",
+      "factor": "Господин дня Дин, рождение осенью",
+      "slice": "dm_season.ding",
+      "text": "Господин дня Дин (пламя свечи и лампы), родившийся осенью: стихия ограничена сезоном. Сезон давит: смотрите, есть ли в карте опора из той же стихии и из порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ding.winter",
+      "factor": "Господин дня Дин, рождение зимой",
+      "slice": "dm_season.ding",
+      "text": "Господин дня Дин (пламя свечи и лампы), родившийся зимой: стихия подавлена сезоном. Сезон давит: опора нужна из той же стихии и из порождающей её, иначе господин дня слабеет. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.wu.spring",
+      "factor": "Господин дня У, рождение весной",
+      "slice": "dm_season.wu",
+      "text": "Господин дня У (гора), родившийся весной: стихия подавлена сезоном. Сезон давит: опора нужна из той же стихии и из порождающей её, иначе господин дня слабеет. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.wu.summer",
+      "factor": "Господин дня У, рождение летом",
+      "slice": "dm_season.wu",
+      "text": "Господин дня У (гора), родившийся летом: сезон поддерживает эту стихию. Господину дня проще опереться на себя; важно сохранять баланс с остальными стихиями. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.wu.autumn",
+      "factor": "Господин дня У, рождение осенью",
+      "slice": "dm_season.wu",
+      "text": "Господин дня У (гора), родившийся осенью: стихия отдаёт силы, сезон ей не помогает. Сила ограничена: важно искать поддержку в других столпах — в той же стихии и в порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.wu.winter",
+      "factor": "Господин дня У, рождение зимой",
+      "slice": "dm_season.wu",
+      "text": "Господин дня У (гора), родившийся зимой: стихия ограничена сезоном. Сезон давит: смотрите, есть ли в карте опора из той же стихии и из порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ji.spring",
+      "factor": "Господин дня Цзи, рождение весной",
+      "slice": "dm_season.ji",
+      "text": "Господин дня Цзи (возделанная земля), родившийся весной: стихия подавлена сезоном. Сезон давит: опора нужна из той же стихии и из порождающей её, иначе господин дня слабеет. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ji.summer",
+      "factor": "Господин дня Цзи, рождение летом",
+      "slice": "dm_season.ji",
+      "text": "Господин дня Цзи (возделанная земля), родившийся летом: сезон поддерживает эту стихию. Господину дня проще опереться на себя; важно сохранять баланс с остальными стихиями. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ji.autumn",
+      "factor": "Господин дня Цзи, рождение осенью",
+      "slice": "dm_season.ji",
+      "text": "Господин дня Цзи (возделанная земля), родившийся осенью: стихия отдаёт силы, сезон ей не помогает. Сила ограничена: важно искать поддержку в других столпах — в той же стихии и в порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ji.winter",
+      "factor": "Господин дня Цзи, рождение зимой",
+      "slice": "dm_season.ji",
+      "text": "Господин дня Цзи (возделанная земля), родившийся зимой: стихия ограничена сезоном. Сезон давит: смотрите, есть ли в карте опора из той же стихии и из порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.geng.spring",
+      "factor": "Господин дня Гэн, рождение весной",
+      "slice": "dm_season.geng",
+      "text": "Господин дня Гэн (топор и сталь), родившийся весной: стихия ограничена сезоном. Сезон давит: смотрите, есть ли в карте опора из той же стихии и из порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.geng.summer",
+      "factor": "Господин дня Гэн, рождение летом",
+      "slice": "dm_season.geng",
+      "text": "Господин дня Гэн (топор и сталь), родившийся летом: стихия подавлена сезоном. Сезон давит: опора нужна из той же стихии и из порождающей её, иначе господин дня слабеет. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.geng.autumn",
+      "factor": "Господин дня Гэн, рождение осенью",
+      "slice": "dm_season.geng",
+      "text": "Господин дня Гэн (топор и сталь), родившийся осенью: сезон питает эту стихию, она в расцвете. Господину дня проще опереться на себя; важно не перегрузить карту одной стихией. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.geng.winter",
+      "factor": "Господин дня Гэн, рождение зимой",
+      "slice": "dm_season.geng",
+      "text": "Господин дня Гэн (топор и сталь), родившийся зимой: стихия отдаёт силы, сезон ей не помогает. Сила ограничена: важно искать поддержку в других столпах — в той же стихии и в порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.xin.spring",
+      "factor": "Господин дня Синь, рождение весной",
+      "slice": "dm_season.xin",
+      "text": "Господин дня Синь (драгоценный металл), родившийся весной: стихия ограничена сезоном. Сезон давит: смотрите, есть ли в карте опора из той же стихии и из порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.xin.summer",
+      "factor": "Господин дня Синь, рождение летом",
+      "slice": "dm_season.xin",
+      "text": "Господин дня Синь (драгоценный металл), родившийся летом: стихия подавлена сезоном. Сезон давит: опора нужна из той же стихии и из порождающей её, иначе господин дня слабеет. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.xin.autumn",
+      "factor": "Господин дня Синь, рождение осенью",
+      "slice": "dm_season.xin",
+      "text": "Господин дня Синь (драгоценный металл), родившийся осенью: сезон питает эту стихию, она в расцвете. Господину дня проще опереться на себя; важно не перегрузить карту одной стихией. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.xin.winter",
+      "factor": "Господин дня Синь, рождение зимой",
+      "slice": "dm_season.xin",
+      "text": "Господин дня Синь (драгоценный металл), родившийся зимой: стихия отдаёт силы, сезон ей не помогает. Сила ограничена: важно искать поддержку в других столпах — в той же стихии и в порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ren.spring",
+      "factor": "Господин дня Жэнь, рождение весной",
+      "slice": "dm_season.ren",
+      "text": "Господин дня Жэнь (океан и большая река), родившийся весной: стихия отдаёт силы, сезон ей не помогает. Сила ограничена: важно искать поддержку в других столпах — в той же стихии и в порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ren.summer",
+      "factor": "Господин дня Жэнь, рождение летом",
+      "slice": "dm_season.ren",
+      "text": "Господин дня Жэнь (океан и большая река), родившийся летом: стихия ограничена сезоном. Сезон давит: смотрите, есть ли в карте опора из той же стихии и из порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ren.autumn",
+      "factor": "Господин дня Жэнь, рождение осенью",
+      "slice": "dm_season.ren",
+      "text": "Господин дня Жэнь (океан и большая река), родившийся осенью: сезон поддерживает эту стихию. Господину дня проще опереться на себя; важно сохранять баланс с остальными стихиями. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.ren.winter",
+      "factor": "Господин дня Жэнь, рождение зимой",
+      "slice": "dm_season.ren",
+      "text": "Господин дня Жэнь (океан и большая река), родившийся зимой: сезон питает эту стихию, она в расцвете. Господину дня проще опереться на себя; важно не перегрузить карту одной стихией. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.gui.spring",
+      "factor": "Господин дня Гуй, рождение весной",
+      "slice": "dm_season.gui",
+      "text": "Господин дня Гуй (дождь, роса и туман), родившийся весной: стихия отдаёт силы, сезон ей не помогает. Сила ограничена: важно искать поддержку в других столпах — в той же стихии и в порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.gui.summer",
+      "factor": "Господин дня Гуй, рождение летом",
+      "slice": "dm_season.gui",
+      "text": "Господин дня Гуй (дождь, роса и туман), родившийся летом: стихия ограничена сезоном. Сезон давит: смотрите, есть ли в карте опора из той же стихии и из порождающей её. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.gui.autumn",
+      "factor": "Господин дня Гуй, рождение осенью",
+      "slice": "dm_season.gui",
+      "text": "Господин дня Гуй (дождь, роса и туман), родившийся осенью: сезон поддерживает эту стихию. Господину дня проще опереться на себя; важно сохранять баланс с остальными стихиями. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.dm_season.gui.winter",
+      "factor": "Господин дня Гуй, рождение зимой",
+      "slice": "dm_season.gui",
+      "text": "Господин дня Гуй (дождь, роса и туман), родившийся зимой: сезон питает эту стихию, она в расцвете. Господину дня проще опереться на себя; важно не перегрузить карту одной стихией. Сезон задаётся ветвью месяца рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        }
+      ]
+    },
+    {
+      "key": "bazi.growth_phase.1",
+      "factor": "Фаза роста 1",
+      "slice": "growth_phase",
+      "text": "Чан Шэн («рождение») — первая из двенадцати фаз роста энергии ветви. Это стадия набирающей силы, свежего начала; четыре ветви (Инь, Шэнь, Сы, Хай) стоят именно в этой стадии и потому называются ветвями роста. Читайте фазу как один из слоёв разбора, а не как отдельный вывод.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из ответа MiniMax (расширение), S4-3 bazi; составная ячейка (наш синтез из значений элементов выше), вторым голосом идёт общая энциклопедия"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
     }
   ]
 }
