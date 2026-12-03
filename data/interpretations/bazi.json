@@ -12,12 +12,33 @@
       "status": "draft",
       "coverage": "ok",
       "references": [
-        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
-        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Four Pillars of Destiny", "bucket": "free"}
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
       ],
-      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR1"
+        }
+      ]
     },
     {
       "key": "bazi.day_master.yi",
@@ -29,12 +50,33 @@
       "status": "draft",
       "coverage": "ok",
       "references": [
-        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
-        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Four Pillars of Destiny", "bucket": "free"}
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
       ],
-      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR1"
+        }
+      ]
     },
     {
       "key": "bazi.day_master.bing",
@@ -46,12 +88,33 @@
       "status": "draft",
       "coverage": "ok",
       "references": [
-        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
-        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Four Pillars of Destiny", "bucket": "free"}
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
       ],
-      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR1"
+        }
+      ]
     },
     {
       "key": "bazi.day_master.ding",
@@ -63,12 +126,33 @@
       "status": "draft",
       "coverage": "ok",
       "references": [
-        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
-        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Four Pillars of Destiny", "bucket": "free"}
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
       ],
-      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR1"
+        }
+      ]
     },
     {
       "key": "bazi.day_master.wu",
@@ -80,12 +164,33 @@
       "status": "draft",
       "coverage": "ok",
       "references": [
-        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
-        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Heavenly stem", "bucket": "free"}
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Heavenly stem",
+          "bucket": "free"
+        }
       ],
-      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR1"
+        }
+      ]
     },
     {
       "key": "bazi.day_master.ji",
@@ -97,12 +202,33 @@
       "status": "draft",
       "coverage": "ok",
       "references": [
-        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
-        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Earthly branch", "bucket": "free"}
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Earthly branch",
+          "bucket": "free"
+        }
       ],
-      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR1"
+        }
+      ]
     },
     {
       "key": "bazi.day_master.geng",
@@ -114,12 +240,33 @@
       "status": "draft",
       "coverage": "ok",
       "references": [
-        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
-        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Sexagenary cycle", "bucket": "free"}
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Sexagenary cycle",
+          "bucket": "free"
+        }
       ],
-      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR1"
+        }
+      ]
     },
     {
       "key": "bazi.day_master.xin",
@@ -131,12 +278,33 @@
       "status": "draft",
       "coverage": "ok",
       "references": [
-        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
-        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Chinese astrology", "bucket": "free"}
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
       ],
-      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR1"
+        }
+      ]
     },
     {
       "key": "bazi.day_master.ren",
@@ -148,12 +316,33 @@
       "status": "draft",
       "coverage": "ok",
       "references": [
-        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
-        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Four Pillars of Destiny", "bucket": "free"}
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
       ],
-      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR1"
+        }
+      ]
     },
     {
       "key": "bazi.day_master.gui",
@@ -165,12 +354,566 @@
       "status": "draft",
       "coverage": "ok",
       "references": [
-        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
-        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
-        {"author": "Wikipedia", "source": "Wikipedia: Chinese astrology", "bucket": "free"}
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Chinese astrology",
+          "bucket": "free"
+        }
       ],
-      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR1"
+        }
+      ]
+    },
+    {
+      "key": "bazi.ten_god.rob_wealth",
+      "factor": "Десятый бог: Грабитель богатства",
+      "slice": "ten_god",
+      "text": "Грабитель богатства — знак соперничества за ваш доход и признание. В благоприятном виде он приносит сторонников и общую славу, в жёстком — тех, кто пытается нажиться на вашем успехе, и чужую зависть. Читайте его как напоминание, что рядом есть и союзники по интересам, и конкуренты. Что именно перевесит, показывает вся карта, а не один этот знак.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.ten_god.friend",
+      "factor": "Десятый бог: Плечо к плечу",
+      "slice": "ten_god",
+      "text": "Плечо к плечу — знак той же стихии, что и ваш господин дня: ровесники, партнёры и соперники одновременно. Он даёт волю, уверенность в себе и вкус к здоровому состязанию. Оборотная сторона приходит с избытком: тогда усиливается одиночество и борьба за своё. Важна не частота этого знака сама по себе, а то, как он уравновешен в карте.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.ten_god.direct_resource",
+      "factor": "Десятый бог: Прямой ресурс",
+      "slice": "ten_god",
+      "text": "Прямой ресурс — то, что вас питает и укрепляет: знание, учёба, поддержка, чувство защищённости; в традиции его связывают и с родителями. В хорошем состоянии его читают как успех в учёбе и тягу к развитию. Это опора, на которую господин дня может надёжно опереться. Сила этой опоры видна только вместе с остальной картой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.ten_god.indirect_resource",
+      "factor": "Десятый бог: Косвенный ресурс",
+      "slice": "ten_god",
+      "text": "Косвенный ресурс тоже питает вас, но разворачивает мышление в непривычную сторону: свежий взгляд, нестандартные идеи, решения вразрез с общепринятым. В традиции его связывают с нестандартным ходом мысли и с темой заботы о других. Это прозорливость, которая редко идёт проторённой дорогой. Насколько она проявится, зависит от всей конфигурации знаков.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.ten_god.direct_officer",
+      "factor": "Десятый бог: Прямой чиновник",
+      "slice": "ten_god",
+      "text": "Прямой чиновник — знак власти, порядка, ответственности и признания. Его появление в десятилетнем или годовом периоде нередко совпадает с приходом руководства и переменой в делах. В традиции у женщин этот знак связывают с образом супруга. Читайте его как тему авторитета и обязательств, уточняя её по всей карте.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.ten_god.seven_killings",
+      "factor": "Десятый бог: Семь убийств",
+      "slice": "ten_god",
+      "text": "Семь убийств — жёсткая, напористая форма влияния, противоположная прямому чиновнику. В хорошем проявлении это смелость и решимость, в трудном — давление, интриги, крайнее напряжение и разбирательства. Это знак силы, которую важно удержать в русле. Что возьмёт верх, решает равновесие остальных знаков, а не он один.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.ten_god.direct_wealth",
+      "factor": "Десятый бог: Прямое богатство",
+      "slice": "ten_god",
+      "text": "Прямое богатство — доход, положенный вам по складу карты: плод трудолюбия и работы, дающей предсказуемый результат. Это надёжный, ровный поток, а не внезапная удача. В традиции у мужчин этот знак связывают с образом супруги. Его вес в жизни читается вместе с силой господина дня и остальными знаками.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.ten_god.indirect_wealth",
+      "factor": "Десятый бог: Косвенное богатство",
+      "slice": "ten_god",
+      "text": "Косвенное богатство — доход вне ровного потока: удачная сделка, аванс, спекулятивный или внезапный заработок. По нему оценивают склонность к риску и способность к рыночным выигрышам. Это противоположность предсказуемому «прямому» богатству. Насколько эта тема раскроется, показывает вся карта, а не отдельный знак.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.ten_god.hurting_officer",
+      "factor": "Десятый бог: Обидный чиновник",
+      "slice": "ten_god",
+      "text": "Обидный чиновник — творческий талант, желание быть на виду и вызов привычному порядку. Он силён на сцене, в слове и в ремесле, но плохо уживается с жёсткой субординацией и готов спорить с укладом. В традиции у женщин этот знак связывают с детьми. Это энергия перемен, которую стоит направлять, а не глушить.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.ten_god.eating_god",
+      "factor": "Десятый бог: Бог пищи",
+      "slice": "ten_god",
+      "text": "Бог пищи — всё, что вы создаёте: замыслы, идеи, плоды труда и сама способность творить. Его называют и «авторской звездой»: работа ради дела, а не ради славы, нередко за сценой. В традиции у женщин этот знак связывают с детьми. Читайте его как увлечённость своим делом и умение доводить замысел до результата.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.combination.eating_god_seven_killings",
+      "factor": "Комбинация: базовая связка десяти богов",
+      "slice": "combination",
+      "text": "Десять богов читаются не по одному, а в сочетании друг с другом. Самая известная связка — когда бог пищи обуздывает «семь убийств»: жёсткую, опасную для вас силу удаётся поставить себе на службу, и это читают как приход силы и авторитета в соответствующем периоде. Это пример того, как знаки меняют смысл в паре. Полную картину даёт вся карта, а не одна связка.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        },
+        {
+          "author": "Википедия",
+          "source": "Википедия. Ба-Цзы",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Day master",
+          "bucket": "free"
+        },
+        {
+          "author": "Wikipedia",
+          "source": "Wikipedia: Four Pillars of Destiny",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2"
+        }
+      ]
+    },
+    {
+      "key": "bazi.combination.combination",
+      "factor": "Комбинация: сочетание",
+      "slice": "combination",
+      "text": "Сочетание в Ба-Цзы — это союз двух стволов или ветвей, который читают как договор, партнёрство или общее дело. Традиция различает несколько видов: тройку ветвей, сезонную тройку и парный союз, а у стволов — пять именных пар. Важно, что сочетание само по себе не считают ни хорошим, ни плохим: его смысл зависит от того, какие элементы и дворцы карты оно затрагивает. Иногда союз рождает новый элемент, но лишь при подходящем сезоне. Отдельно смотрят, сидит ли сочетание в самой карте или приходит с годом либо периодом. Точную роль связи видно только вместе со всей картой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2; единственный источник (paid) — нужен второй голос, уточним по китайской классике"
+        }
+      ]
+    },
+    {
+      "key": "bazi.combination.clash",
+      "factor": "Комбинация: столкновение",
+      "slice": "combination",
+      "text": "Столкновение — это отталкивание двух ветвей; в традиции его читают как препятствия, помехи и резкие перемены, иногда — как уход или утрату чего-то важного. При этом сам по себе этот код не приговор: учитывается он только тогда, когда ветви стоят рядом, а разнесённые дают лишь слабый отзвук. Различают столкновение, которое уже сидит в карте, и то, что приходит с годом или десятилетним периодом. Сила удара зависит от того, какой элемент и какой дворец затронуты; тяжелее всего переживается столкновение с благоприятным для вас элементом. Полнее это читается вместе со всей картой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2; единственный источник (paid) — нужен второй голос, уточним по китайской классике"
+        }
+      ]
+    },
+    {
+      "key": "bazi.combination.punishment",
+      "factor": "Комбинация: наказание",
+      "slice": "combination",
+      "text": "Наказание в традиции описывают как возврат старого долга: сделанное прежде словно приходит обратно и давит на чувства. Этот код считают скорее внутренним, психологическим, чем внешним. Выделяют несколько его видов со своими названиями — неблагодарность, притеснение, жёсткость и наказание, обращённое на себя. Полный код складывается из трёх ветвей, частичный — из двух, а насколько сильно он действует, зависит от того, по благоприятным или по неблагоприятным элементам карты он пришёлся. Что именно это значит для вас, видно только вместе со всей картой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2; единственный источник (paid) — нужен второй голос, уточним по китайской классике"
+        }
+      ]
+    },
+    {
+      "key": "bazi.combination.harm",
+      "factor": "Комбинация: вред",
+      "slice": "combination",
+      "text": "Вред читают как ущерб или предательство, которое приходит от третьей стороны. Его выводят из того, какому союзу или столкновению он мешает, поэтому в карте он выглядит как помеха чужой связи. По сравнению со столкновением след от этого кода тянется дольше и ощущается мучительнее. Засчитывается он только при соседстве ветвей; разнесённые пары работают вполсилы. Названо несколько пар вреда, каждая со своими двумя ветвями, а точный смысл виден только вместе со всей картой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2; единственный источник (paid) — нужен второй голос, уточним по китайской классике"
+        }
+      ]
+    },
+    {
+      "key": "bazi.combination.destruction",
+      "factor": "Комбинация: разрушение",
+      "slice": "combination",
+      "text": "Разрушение — код, который подталкивает менять поведение или обстоятельства порой помимо вашей воли. В традиции с ним связывают и дурные привычки, и разбитые ожидания, и затяжное недовольство. Различают разрушение, которое сидит в карте, и то, что приходит с годом или периодом; учитываются только соседние ветви. При этом его не считают однозначно вредным: толчок к переменам может оказаться плодотворным. Каждая пара ветвей несёт своё значение, и точнее этот код читается вместе со всей картой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "Joey Yap",
+          "source": "BaZi: The Destiny Code + The Destiny Code Revealed",
+          "bucket": "paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "создана из базы MiniMax (синтез), S4-3 PR2; единственный источник (paid) — нужен второй голос, уточним по китайской классике"
+        }
+      ]
     }
   ]
 }
