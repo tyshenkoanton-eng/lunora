@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "school": "bazi",
+  "cells": [
+    {
+      "key": "bazi.day_master.jia",
+      "factor": "Господин дня: Цзя (янское Дерево)",
+      "slice": "day_master",
+      "text": "Ваш господин дня — Цзя, янское Дерево. В традиции Ба-Цзы его читают через образ большого дерева: опора, рост вверх, прямой ствол. Таким людям обычно свойственны прямота, твёрдость и верность принципам; оборотная сторона — упрямство, из-за которого перемены даётся принять не сразу. При этом вы умеете восстанавливаться после сильных ударов. Это общий портрет ствола; точнее он читается вместе с сезоном рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
+        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Four Pillars of Destiny", "bucket": "free"}
+      ],
+      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+    },
+    {
+      "key": "bazi.day_master.yi",
+      "factor": "Господин дня: И (иньское Дерево)",
+      "slice": "day_master",
+      "text": "Ваш господин дня — И, иньское Дерево. Его образ — трава, цветок, гибкий побег: не ствол, а то, что тянется и обвивает. Таким людям обычно свойственны гибкость и умение приспособиться, найти обходной путь там, где прямой натиск бесполезен. Оборотная сторона — переменчивость решений и трудность довести начатое до конца. Это общий портрет ствола; точнее он читается вместе с сезоном рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
+        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Four Pillars of Destiny", "bucket": "free"}
+      ],
+      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+    },
+    {
+      "key": "bazi.day_master.bing",
+      "factor": "Господин дня: Бин (янский Огонь)",
+      "slice": "day_master",
+      "text": "Ваш господин дня — Бин, янский Огонь. Его образ — солнце: свет и тепло, которые достаются всем вокруг без разбора. Таким людям обычно свойственны открытость, щедрость и искренность, а внимание окружающих ощущается как естественная среда. Оборотная сторона — привычка видеть себя в центре и тяготиться однообразным распорядком. Это общий портрет ствола; точнее он читается вместе с сезоном рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
+        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Four Pillars of Destiny", "bucket": "free"}
+      ],
+      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+    },
+    {
+      "key": "bazi.day_master.ding",
+      "factor": "Господин дня: Дин (иньский Огонь)",
+      "slice": "day_master",
+      "text": "Ваш господин дня — Дин, иньский Огонь. Его образ — свеча или тёплые угли: негромкий свет, который точечно освещает и согревает. Таким людям обычно свойственны внимание к деталям и умение вести за собой мягко, без нажима. Оборотная сторона — потребность в постоянной подпитке: без собственного интереса запал быстро гаснет. Это общий портрет ствола; точнее он читается вместе с сезоном рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
+        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Four Pillars of Destiny", "bucket": "free"}
+      ],
+      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+    },
+    {
+      "key": "bazi.day_master.wu",
+      "factor": "Господин дня: У (янская Земля)",
+      "slice": "day_master",
+      "text": "Ваш господин дня — У, янская Земля. Его образ — гора, крупный камень: то, что стоит неподвижно и держит. Таким людям обычно свойственны надёжность, верность и готовность быть опорой для других. Оборотная сторона — негибкость и инерция, когда устойчивость переходит в нежелание сдвинуться с места. Это общий портрет ствола; точнее он читается вместе с сезоном рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
+        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Heavenly stem", "bucket": "free"}
+      ],
+      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+    },
+    {
+      "key": "bazi.day_master.ji",
+      "factor": "Господин дня: Цзи (иньская Земля)",
+      "slice": "day_master",
+      "text": "Ваш господин дня — Цзи, иньская Земля. Его образ — мягкая плодородная почва, на которой растёт урожай. Таким людям обычно свойственны заботливость, практичность и терпимость к чужим слабостям: вы скорее поддержите, чем станете искать в человеке худшее. Оборотная сторона — медлительность, когда решение откладывается дольше нужного. Это общий портрет ствола; точнее он читается вместе с сезоном рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
+        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Earthly branch", "bucket": "free"}
+      ],
+      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+    },
+    {
+      "key": "bazi.day_master.geng",
+      "factor": "Господин дня: Гэн (янский Металл)",
+      "slice": "day_master",
+      "text": "Ваш господин дня — Гэн, янский Металл. Его образ — руда и клинок: металл в его грубой, рабочей силе. Таким людям обычно свойственны выносливость, прямота и чувство справедливости, готовность встать на сторону слабого и добиваться своего трудом. Оборотная сторона — негибкость мышления, когда позиция держится жёстче, чем требует дело. Это общий портрет ствола; точнее он читается вместе с сезоном рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
+        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Sexagenary cycle", "bucket": "free"}
+      ],
+      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+    },
+    {
+      "key": "bazi.day_master.xin",
+      "factor": "Господин дня: Синь (иньский Металл)",
+      "slice": "day_master",
+      "text": "Ваш господин дня — Синь, иньский Металл. Его образ — украшение, драгоценность: металл, доведённый до блеска тонкой работой. Таким людям обычно свойственны обаяние, вкус и умение притягивать внимание. Оборотная сторона — чувствительность к тому, как вас воспринимают; к вам лучше подходить мягко, прямое давление здесь не работает. Это общий портрет ствола; точнее он читается вместе с сезоном рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
+        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Chinese astrology", "bucket": "free"}
+      ],
+      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+    },
+    {
+      "key": "bazi.day_master.ren",
+      "factor": "Господин дня: Жэнь (янская Вода)",
+      "slice": "day_master",
+      "text": "Ваш господин дня — Жэнь, янская Вода. Его образ — море или полноводная река: большая вода в постоянном движении. Таким людям обычно свойственны энергия, открытость и тяга к новому, трудно долго оставаться на одном месте. Оборотная сторона — рассеянность и внутреннее сопротивление жёстким рамкам. Это общий портрет ствола; точнее он читается вместе с сезоном рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
+        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Four Pillars of Destiny", "bucket": "free"}
+      ],
+      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+    },
+    {
+      "key": "bazi.day_master.gui",
+      "factor": "Господин дня: Гуй (иньская Вода)",
+      "slice": "day_master",
+      "text": "Ваш господин дня — Гуй, иньская Вода. Его образ — туман, облако, роса: вода в её тихой, рассеянной форме. Таким людям обычно свойственны мягкость, воображение и склонность к размышлению; из вас выходит хороший наставник. Оборотная сторона — нехватка выносливости в долгих делах, когда на дистанции не хватает запала. Это общий портрет ствола; точнее он читается вместе с сезоном рождения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {"author": "Joey Yap", "source": "BaZi: The Destiny Code + The Destiny Code Revealed", "bucket": "paid"},
+        {"author": "Википедия", "source": "Википедия. Ба-Цзы", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Day master", "bucket": "free"},
+        {"author": "Wikipedia", "source": "Wikipedia: Chinese astrology", "bucket": "free"}
+      ],
+      "history": [{"date": "2026-12-03", "note": "создана из базы MiniMax (синтез), S4-3 PR1"}]
+    }
+  ]
+}
