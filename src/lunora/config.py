@@ -17,6 +17,11 @@ class Settings(BaseSettings):
     llm_api_key: str = ""
     llm_base_url: str = "https://openrouter.ai/api/v1"
     llm_model: str = "openai/gpt-4o-mini"
+    # Маршрутизация моделей по вердикту S3b (docs/gates/G17-S3b-close.md): документ — Opus,
+    # чат-над-картой — Sonnet, прогноз — Haiku. Переопределяются из окружения LUNORA_*.
+    llm_model_document: str = "anthropic/claude-opus-5.5"
+    llm_model_chat: str = "anthropic/claude-sonnet-5.5"
+    llm_model_forecast: str = "anthropic/claude-haiku-5.5"
     # У моделей Claude 5.5 «мышление» не выключается и тарифицируется как выход; при малом
     # лимите оно съедает весь бюджет вывода → finish_reason=length, content=None (пустой
     # ответ). Поэтому: запас по max_tokens + минимальный ризонинг (effort=low). Доказано
