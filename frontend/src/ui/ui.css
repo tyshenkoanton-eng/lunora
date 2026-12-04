@@ -1,0 +1,55 @@
+/* Базовые интеракции дизайн-системы Луноры.
+   Только псевдоклассы и значения из токенов (var()), без захардкоженных
+   цветов/размеров — сторож tests/frontend/test_token_discipline.py это держит. */
+
+.lu-btn {
+  font-family: var(--type-family);
+  font-size: var(--type-base);
+  line-height: 1.2;
+  border: 1px solid transparent;
+  border-radius: var(--btn-primary-radius);
+  padding: var(--space-3) var(--space-5);
+  cursor: pointer;
+  /* отдача на нажатие (pointer-down), не на отпускании */
+  transition: transform var(--motion-duration-instant) var(--motion-ease-standard),
+    background-color var(--motion-duration-fast) var(--motion-ease-standard);
+  touch-action: manipulation;
+}
+.lu-btn:active {
+  transform: scale(0.97);
+}
+.lu-btn--primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
+}
+.lu-btn--ghost {
+  background: var(--btn-ghost-bg);
+  color: var(--btn-ghost-fg);
+  border-color: var(--btn-ghost-border);
+}
+.lu-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.lu-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Скелетон загрузки */
+.lu-skeleton {
+  background: var(--color-accent-bg);
+  border-radius: var(--radius-sm);
+  animation: lu-skeleton-pulse var(--motion-duration-slow) var(--motion-ease-standard) infinite alternate;
+}
+@keyframes lu-skeleton-pulse {
+  from { opacity: 0.55; }
+  to { opacity: 1; }
+}
+
+/* Доступность: уважать системные режимы */
+@media (prefers-reduced-motion: reduce) {
+  .lu-btn { transition: none; }
+  .lu-btn:active { transform: none; }
+  .lu-skeleton { animation: none; }
+}

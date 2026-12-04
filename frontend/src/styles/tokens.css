@@ -1,49 +1,91 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap');
+/* СГЕНЕРИРОВАНО scripts/frontend/gen_tokens.py из docs/grillmax/tokens.json — руками не править (make tokens). */
 
 :root {
-  --bg: #0a0a12;
-  --bg2: #0f0f1a;
-  --surface: #141422;
-  --surface2: #1c1c30;
-  --surface3: #24243a;
-
-  --gold: #c9a84c;
-  --gold-light: #e8d48b;
-  --gold-dim: #8a7235;
-  --gold-glow: rgba(201, 168, 76, 0.15);
-  --gold-border: rgba(201, 168, 76, 0.25);
-
-  --text: #e8e4dc;
-  --text2: #9e9a90;
-  --text3: #6b675f;
-
-  --radius: 16px;
+  /* отступы */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-grid: 8px;
+  /* радиусы */
   --radius-sm: 10px;
-  --radius-xs: 6px;
-
-  --font-display: 'Cormorant Garamond', 'Georgia', serif;
-  --font-body: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
-
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --radius-md: 14px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  /* типографика */
+  --type-base: 16px;
+  --type-scale: 1.25;
+  --type-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* цвета школ (одинаковы в темах; всегда с подписью — color_not_alone) */
+  --school-west: #4C5BA6;
+  --school-ved: #BE7E2A;
+  --school-bazi: #2C8A9E;
+  --school-num: #8A5A9B;
+  /* моушен */
+  --motion-duration-instant: 0.1s;
+  --motion-duration-fast: 0.2s;
+  --motion-duration-base: 0.3s;
+  --motion-duration-slow: 0.4s;
+  --motion-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  /* компоненты */
+  --btn-primary-bg: var(--color-accent);
+  --btn-primary-fg: var(--color-on-accent);
+  --btn-primary-radius: var(--radius-lg);
+  --btn-ghost-bg: transparent;
+  --btn-ghost-fg: var(--color-text);
+  --btn-ghost-border: var(--color-rule);
+  --input-bg: var(--color-surface);
+  --input-border: var(--color-rule);
+  --input-error-border: var(--color-error);
+  --toast-success-bg: #E3EFE7;
+  --toast-error-bg: #F4E4E3;
+  --toast-caution-bg: #F3E9CF;
+  /* светлая тема (по умолчанию) */
+  --color-bg: #F6F2EA;
+  --color-surface: #FFFCF7;
+  --color-text: #202924;
+  --color-text-soft: #56625A;
+  --color-accent: #28554D;
+  --color-on-accent: #FFFCF7;
+  --color-accent-bg: #E4EDE7;
+  --color-rule: #D3DBD2;
+  --color-decor: #965735;
+  --color-success: #2E7D5B;
+  --color-error: #A13F45;
+  --color-caution: #A8841E;
 }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
-
-html {
-  font-size: 16px;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+:root[data-theme="dark"] {
+  --color-bg: #161D1B;
+  --color-surface: #1E2925;
+  --color-text: #EFEFE5;
+  --color-text-soft: #B6C3B9;
+  --color-accent: #A8CDBD;
+  --color-on-accent: #161D1B;
+  --color-accent-bg: #2B3C34;
+  --color-rule: #45564C;
+  --color-decor: #DCAE8A;
+  --color-success: #8FD3B0;
+  --color-error: #EEA7AB;
+  --color-caution: #E6C27A;
 }
 
-body {
-  font-family: var(--font-body);
-  background: var(--bg);
-  color: var(--text);
-  min-height: 100vh;
-  overflow-x: hidden;
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #161D1B;
+    --color-surface: #1E2925;
+    --color-text: #EFEFE5;
+    --color-text-soft: #B6C3B9;
+    --color-accent: #A8CDBD;
+    --color-on-accent: #161D1B;
+    --color-accent-bg: #2B3C34;
+    --color-rule: #45564C;
+    --color-decor: #DCAE8A;
+    --color-success: #8FD3B0;
+    --color-error: #EEA7AB;
+    --color-caution: #E6C27A;
+  }
 }
 
-input, select, textarea, button {
-  font-family: var(--font-body);
-}
