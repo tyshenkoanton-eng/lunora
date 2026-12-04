@@ -10814,6 +10814,39 @@
           "note": "поиск источников: йоги Будхадитья, Шаката, Дхана, Чандра-Мангала, Раджа; Indastro, GaneshaSpeaks, OnlineJyotish, Ishvaram, Jagannatha Hora (grey); свой синтез"
         }
       ]
+    },
+    {
+      "key": "vedic.yoga.shoola",
+      "factor": "Шула-йога",
+      "slice": "yoga",
+      "text": "Шула-йога («копьё»): все планеты от Солнца до Сатурна занимают всего три знака. Жизнь тогда собрана в немногих темах, и это создаёт напряжение. Тексты связывают её с бойцовским характером, стремлением к деньгам при их нехватке, ранами и потерями. Читайте это как зону, где нужны осторожность и мера, а не как приговор.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Sphujidhvaja (пер. Pingree)",
+          "source": "The Yavanajataka of Sphujidhvaja, Vol. II",
+          "bucket": "grey"
+        },
+        {
+          "author": "Varahamihira",
+          "source": "The Brihajjatakam of Varahamihira",
+          "bucket": "grey"
+        },
+        {
+          "author": "Шямлал Девджна",
+          "source": "Jyotish Shyam Sangraha (Jatakbhag)",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "второй источник: Шула-йога (набхаса, три знака); Яванаджатака, Брихаджатакам, Джйотиш Шьям Сангрях; выдержки от MiniMax; свой синтез, смягчён"
+        }
+      ]
     }
   ]
 }
