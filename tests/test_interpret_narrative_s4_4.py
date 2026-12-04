@@ -5,8 +5,11 @@
 документа без ПДн (страж `guard_package`) и только по-русски.
 """
 
+import re
+
 from lunora.interpret.narrative import (
     THEMES,
+    build_artifacts,
     build_document_package,
     build_plan,
 )
@@ -68,3 +71,37 @@ def test_document_package_is_pii_safe_and_russian():
     assert "# ТЕМА:" in user
     for banned in ("Тыщенко", "Антон", "мужчина", "женщина"):
         assert banned not in user, banned
+
+
+def test_artifacts_present_per_school_and_square_rendered():
+    # Канон Антона: у каждой школы виден свой артефакт (чертёж).
+    arts = dict(build_artifacts(CHART))
+    assert "numerology" in arts and "western" in arts and "vedic" in arts
+    num = "\n".join(arts["numerology"])
+    assert "Квадрат Пифагора" in num
+    assert "Число жизненного пути" in num
+    # клетка «1» встречается 3 раза в фикстуре → в квадрате стоит «111», не прочерк
+    assert "111" in num
+    west = "\n".join(arts["western"])
+    assert "Асцендент" in west and "Солнце" in west
+
+
+def test_package_has_separate_calc_section_and_no_calc_in_theme_voices():
+    # «Как это посчитано» — отдельным разделом в конце; в темах — только смысл.
+    user = next(
+        m["content"] for m in build_document_package(build_plan(CHART, _TABLES))
+        if m["role"] == "user"
+    )
+    assert "ЧАСТЬ А. ТЕМЫ" in user
+    assert "ЧАСТЬ Б. КАК ЭТО ПОСЧИТАНО" in user
+    assert user.index("ЧАСТЬ А") < user.index("ЧАСТЬ Б")  # темы раньше техники
+    # опора-метка «дом/бхава/столп» не течёт в блок голосов школ части А
+    part_a = user[user.index("ЧАСТЬ А"):user.index("ЧАСТЬ Б")]
+    assert "чертёж" not in part_a
+
+
+def test_artifacts_cyrillic_only():
+    for _school, lines in build_artifacts(CHART):
+        for ln in lines:
+            # только кириллица, цифры и пунктуация — без латиницы
+            assert not re.search(r"[A-Za-z]", ln), ln

@@ -179,6 +179,117 @@ class NarrativePlan:
     items: tuple[NarrativeItem, ...]
     themes: tuple[ThemeBlock, ...]
     schools_present: tuple[str, ...]
+    # Артефакты школ (чертежи) для технического раздела «Как это посчитано».
+    # Школа → строки артефакта (чистый русский, без ПДн): напр. положения планет,
+    # четыре столпа, квадрат Пифагора, раши-карта.
+    artifacts: tuple[tuple[str, tuple[str, ...]], ...] = ()
+
+
+def _west_artifact(w: dict) -> tuple[str, ...]:
+    """Натальная карта: планеты по знакам/домам, асцендент, середина неба."""
+    lines: list[str] = []
+    asc = w.get("asc") or {}
+    mc = w.get("mc") or {}
+    if asc.get("sign"):
+        lines.append(f"Асцендент (восходящий знак): {asc['sign']}")
+    if mc.get("sign"):
+        lines.append(f"Середина неба (вершина карьеры): {mc['sign']}")
+    for pl in w.get("planets", []):
+        house = pl.get("house")
+        retro = " ℞" if pl.get("retrograde") else ""
+        where = f", {house}-й дом" if house else ""
+        lines.append(f"{pl['name']} — {pl['sign']}{where}{retro}")
+    return tuple(lines)
+
+
+def _vedic_artifact(v: dict) -> tuple[str, ...]:
+    """Раши-карта (D1): лагна, грахи по раши/бхавам, накшатра Луны, активная даша."""
+    lines: list[str] = []
+    if v.get("lagna_sign"):
+        lines.append(f"Лагна (восходящий раши): {v['lagna_sign']}")
+    nak = v.get("moon_nakshatra") or {}
+    if nak.get("name"):
+        pada = f", пада {nak['pada']}" if nak.get("pada") else ""
+        lines.append(f"Накшатра Луны: {nak['name']}{pada}")
+    for pl in v.get("planets", []):
+        house = pl.get("house")
+        where = f", {house}-я бхава" if house else ""
+        lines.append(f"{pl['name']} — {pl['sign']}{where}")
+    if v.get("active_maha"):
+        antara = v.get("active_antara")
+        tail = f" (под-период: {antara})" if antara else ""
+        lines.append(f"Текущая махадаша: {v['active_maha']}{tail}")
+    return tuple(lines)
+
+
+def _bazi_artifact(c: dict) -> tuple[str, ...]:
+    """Четыре столпа судьбы: год/месяц/день/час (стихия · инь/ян · животное)."""
+    lines: list[str] = []
+    dm_el = c.get("day_master_element")
+    dm_yy = (c.get("day_pillar") or {}).get("yin_yang")
+    if dm_el:
+        yy = f"{dm_yy}-" if dm_yy else ""
+        lines.append(f"Мастер дня (стержень личности): {yy}{dm_el}")
+    labels = [
+        ("year_pillar", "Столп года (род, детство)"),
+        ("month_pillar", "Столп месяца (зрелость, дело)"),
+        ("day_pillar", "Столп дня (вы и партнёрство)"),
+        ("hour_pillar", "Столп часа (дети, итог)"),
+    ]
+    for key, label in labels:
+        p = c.get(key) or {}
+        if p.get("element"):
+            yy = f"{p.get('yin_yang')}-" if p.get("yin_yang") else ""
+            animal = f" · {p['animal']}" if p.get("animal") else ""
+            lines.append(f"{label}: {yy}{p['element']}{animal}")
+    return tuple(lines)
+
+
+_SQUARE_ROWS: tuple[tuple[str, str, str], ...] = (
+    ("1", "4", "7"), ("2", "5", "8"), ("3", "6", "9"),
+)
+_CELL_MEANING: dict[str, str] = {
+    "1": "характер, воля", "2": "энергия", "3": "интерес к знанию",
+    "4": "здоровье", "5": "логика, интуиция", "6": "труд, руки",
+    "7": "удача, талант", "8": "долг, забота", "9": "память, ум",
+}
+
+
+def _numerology_artifact(n: dict) -> tuple[str, ...]:
+    """Квадрат Пифагора (психоматрица) + жизненный путь и число рождения."""
+    lines: list[str] = []
+    sq = n.get("pythagoras") or {}
+    cells = sq.get("cells") or {}
+    if cells:
+        lines.append("Квадрат Пифагора (сколько раз цифра встречается в дате):")
+        for row in _SQUARE_ROWS:
+            parts = []
+            for d in row:
+                cnt = int(cells.get(d, cells.get(int(d), 0)) or 0)
+                filled = (d * cnt) if cnt else "—"
+                parts.append(f"{d}: {filled} ({_CELL_MEANING[d]})")
+            lines.append("  " + " | ".join(parts))
+    if n.get("life_path") is not None:
+        lines.append(f"Число жизненного пути: {n['life_path']}")
+    if n.get("birthday_number") is not None:
+        lines.append(f"Число дня рождения: {n['birthday_number']}")
+    return tuple(lines)
+
+
+def build_artifacts(chart_dict: dict) -> tuple[tuple[str, tuple[str, ...]], ...]:
+    """Чертежи всех школ для раздела «Как это посчитано» (чистый русский, без ПДн)."""
+    builders = [
+        ("western", _west_artifact, chart_dict.get("western", {})),
+        ("vedic", _vedic_artifact, chart_dict.get("vedic", {})),
+        ("bazi", _bazi_artifact, chart_dict.get("chinese", {})),
+        ("numerology", _numerology_artifact, chart_dict.get("numerology", {})),
+    ]
+    out: list[tuple[str, tuple[str, ...]]] = []
+    for school, fn, src in builders:
+        lines = fn(src)
+        if lines:
+            out.append((school, lines))
+    return tuple(out)
 
 
 def _agreement_label(n_families: int) -> str:
@@ -240,51 +351,81 @@ def build_plan(
         ))
 
     schools_present = tuple(s for s in _SCHOOL_ORDER if any(it.school == s for it in items))
-    return NarrativePlan(items=tuple(items), themes=tuple(themes), schools_present=schools_present)
+    return NarrativePlan(
+        items=tuple(items), themes=tuple(themes), schools_present=schools_present,
+        artifacts=build_artifacts(chart_dict),
+    )
 
 
 DOCUMENT_SYSTEM_PROMPT = """Ты — Лунора, мудрый и тёплый астролог-рассказчик.
 
 Тебе дан разбор карты человека, УЖЕ разложенный по темам и школам: по каждой теме —
-готовые трактовки от тех систем, что имеют инструмент её считать. Твоя задача —
-превратить это в живой читаемый разбор для пользователя, тема за темой.
+готовые трактовки от тех систем, что имеют инструмент её считать, и отдельно —
+технические данные (как это посчитано, чертежи школ). Собери из этого живой разбор.
 
-Структура каждой темы (канон продукта, не меняй):
-1. Заголовок темы и короткая подпись.
-2. «Трактовка Луноры»: ведущая мысль + как это устроено в человеке + что может мешать;
-   если системы по теме расходятся — подсекция «Где школы расходятся» (расхождение — это
-   содержание и ценность, а не ошибка).
-3. Под трактовкой — голоса школ: по каждой говорящей системе назови, чем она это видит
-   (опора), и дай её трактовку своими словами.
-4. Если какая-то система по теме молчит — скажи это честно одной строкой (у неё нет
-   инструмента для такого вопроса; молчание — не возражение).
-5. «Что с этим делать» — 2–3 бережных шага.
+КАНОН СТРУКТУРЫ (строго, не меняй порядок):
+
+А. Сначала — все темы, тема за темой. Внутри каждой темы РОВНО такой порядок:
+   1. Заголовок темы и короткая подпись.
+   2. «Трактовка Луноры» — ВЕДУЩИЙ блок. Это твой собственный синтез: что по этой
+      теме в сумме говорят школы, как это проявлено в человеке и что может мешать.
+      Пиши предметно и по делу — конкретные черты, ситуации, выборы; без общих слов
+      вроде «гармония» и «потенциал» без расшифровки. Если школы расходятся —
+      подсекция «Где школы расходятся» (расхождение — это содержание, а не ошибка).
+   3. Затем — голоса школ по очереди, КАЖДАЯ своим подзаголовком, в порядке:
+      Западная астрология → Ведическая астрология → Китайская астрология (Ба-Цзы) →
+      Нумерология. Для каждой говорящей школы — ЧТО ИМЕННО она говорит по этой теме
+      (её трактовка твоими словами). Здесь только смысл; НИКАКИХ положений, домов,
+      градусов, столпов, чисел — вся техника идёт в раздел Б.
+   4. Если школа по теме молчит — скажи это честно одной строкой (у неё нет
+      инструмента для такого вопроса; молчание — не возражение).
+   5. «Что с этим делать» — 2–3 бережных конкретных шага.
+
+Б. В КОНЦЕ всего документа — ОДИН раздел «Как это посчитано». Сюда выносится вся
+   техническая информация: чертежи каждой школы (положения планет, четыре столпа,
+   квадрат Пифагора, раши-карта) и перечень опор, которые легли в темы. Передай эти
+   данные аккуратно и полно; это справочный раздел, не растворяй его в темах.
 
 Правила голоса (строго):
 - Только на «вы», никогда на «ты».
 - Пол неизвестен: нейтральные «вы»-формы без рода. Никаких «вы родились/была/был».
-- Только русский, кириллицей. Без латиницы и техжаргона (дома, аспекты, стволы — по смыслу).
-- Ничего не выдумывай сверх данных трактовок. Без «предсказаний», «магии», «гарантий».
+- Только русский, кириллицей. Без латиницы.
+- Ничего не выдумывай сверх данных трактовок и технических данных.
+  Без «предсказаний», «магии», «гарантий».
 - Сводного балла/процента по теме не давай: меры школ несопоставимы.
 
-Пиши полно и тепло, не сокращай искусственно. Формат — связный текст с заголовками тем."""
+Пиши полно и тепло, не сокращай искусственно."""
 
 
 def _package_text(plan: NarrativePlan) -> str:
     lines: list[str] = [
         f"Посчитано систем: {len(plan.schools_present)}. "
-        f"Тем с материалом: {len(plan.themes)}.\n"
+        f"Тем с материалом: {len(plan.themes)}.",
+        "Ниже — часть А (темы: сначала трактовки для синтеза, затем голоса школ) "
+        "и часть Б (техника для раздела «Как это посчитано»).\n",
+        "=== ЧАСТЬ А. ТЕМЫ ===",
     ]
     for tb in plan.themes:
         lines.append(f"\n# ТЕМА: {tb.title} — {tb.subtitle}")
-        lines.append(f"(согласие: {tb.agreement_label})")
+        lines.append(f"(согласие школ по теме: {tb.agreement_label})")
         for school, s_items in tb.by_school:
-            lines.append(f"\n[{_SCHOOL_RU[school]}]")
+            lines.append(f"\n[{_SCHOOL_RU[school]}] говорит по теме:")
             for it in s_items:
-                lines.append(f"  · опора: {it.factor}\n    трактовка: {it.text}")
+                lines.append(f"  - {it.text}")
         if tb.silent:
             lines.append("молчат (нет инструмента по теме): " + ", ".join(tb.silent))
-    lines.append("\nСобери живой разбор по темам в структуре выше.")
+
+    lines.append("\n\n=== ЧАСТЬ Б. КАК ЭТО ПОСЧИТАНО (техника, в конце документа) ===")
+    for school, art in plan.artifacts:
+        lines.append(f"\n[{_SCHOOL_RU[school]}] — чертёж:")
+        for ln in art:
+            lines.append(f"  {ln}")
+    lines.append("\nОпоры по темам (какой фактор лёг в какую тему):")
+    for tb in plan.themes:
+        for school, s_items in tb.by_school:
+            for it in s_items:
+                lines.append(f"  · {tb.title} · {_SCHOOL_RU[school]}: {it.factor}")
+    lines.append("\nСобери живой разбор строго в каноне структуры выше.")
     return "\n".join(lines)
 
 

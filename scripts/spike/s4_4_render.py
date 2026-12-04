@@ -47,17 +47,23 @@ def _print_plan(plan, full: bool = False) -> None:
     print(f"ПЛАН РАЗБОРА · систем: {len(plan.schools_present)} · "
           f"тем: {len(plan.themes)} · факторов: {len(plan.items)}")
     print("=" * 70)
+    print("\n— ЧАСТЬ А. ТЕМЫ (Трактовка Луноры → голоса школ, без техники) —")
     for tb in plan.themes:
         print(f"\n### {tb.title} — {tb.subtitle}   ({tb.agreement_label})")
         for school, s_items in tb.by_school:
-            print(f"  [{_SCHOOL_RU[school]}]")
-            for it in s_items:
-                flag = " [один голос]" if it.coverage == "low_coverage" else ""
-                print(f"    · опора: {it.factor}{flag}")
-                if full:
-                    print(f"      {it.text}")
+            flag = " [один голос]" if any(i.coverage == "low_coverage" for i in s_items) else ""
+            print(f"  [{_SCHOOL_RU[school]}]{flag}")
+            if full:
+                for it in s_items:
+                    print(f"    {it.text}")
         if tb.silent:
             print(f"  молчат: {', '.join(tb.silent)}")
+
+    print("\n\n— ЧАСТЬ Б. КАК ЭТО ПОСЧИТАНО (чертежи школ + опоры) —")
+    for school, art in plan.artifacts:
+        print(f"\n  [{_SCHOOL_RU[school]}] — чертёж:")
+        for ln in art:
+            print(f"    {ln}")
 
 
 def _parse_args() -> argparse.Namespace:
