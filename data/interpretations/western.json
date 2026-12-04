@@ -8091,6 +8091,895 @@
           "note": "один источник — нужен второй голос"
         }
       ]
+    },
+    {
+      "key": "western.aspect_type.conjunction",
+      "factor": "Соединение (аспект)",
+      "slice": "aspect_type",
+      "text": "Соединение: две точки карты стоят рядом, в одном и том же месте круга. Их темы не разделены, а сливаются в одну: сила обеих усиливается, и отделить одну от другой бывает непросто. Всё зависит от того, насколько дружны между собой эти планеты.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Alan Leo",
+          "source": "Esoteric Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "William Lilly",
+          "source": "An Introduction to Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect_type.sextile",
+      "factor": "Секстиль (аспект)",
+      "slice": "aspect_type",
+      "text": "Секстиль: точки отстоят на 60 градусов, примерно на два знака. Это мягкая, дружественная связь между стихиями, которые хорошо понимают друг друга. Возможность открыта, но она раскрывается, когда вы сами делаете шаг навстречу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "William Lilly",
+          "source": "An Introduction to Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "Esoteric Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect_type.square",
+      "factor": "Квадрат (аспект)",
+      "slice": "aspect_type",
+      "text": "Квадрат: точки отстоят на 90 градусов, на три знака. Их стихии плохо сочетаются, и между темами возникает напряжение. Оно же даёт движение: квадрат подталкивает действовать и искать решение, а не оставаться на месте.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Alan Leo",
+          "source": "Esoteric Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "William Lilly",
+          "source": "An Introduction to Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect_type.trine",
+      "factor": "Тригон (аспект)",
+      "slice": "aspect_type",
+      "text": "Тригон: точки отстоят на 120 градусов и находятся в знаках одной стихии. Это самая согласная связь: темы поддерживают друг друга, и многое получается легко. Лёгкость легко принять как должное, поэтому потенциал раскрывается тогда, когда вы его используете.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "William Lilly",
+          "source": "An Introduction to Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "Esoteric Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect_type.opposition",
+      "factor": "Оппозиция (аспект)",
+      "slice": "aspect_type",
+      "text": "Оппозиция: точки стоят друг напротив друга, на 180 градусов. Две темы тянут в разные стороны, и вы то переходите от одной к другой, то видите одну из них в других людях. Когда удаётся найти общее дело для обеих, они хорошо дополняют друг друга.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "Alan Leo",
+          "source": "Esoteric Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.moon.conjunction",
+      "factor": "Солнце соединение Луна",
+      "slice": "aspect.sun.moon",
+      "text": "Солнце и Луна вместе: воля и чувства работают как одно целое, а начинания похожи на новое начало. Эмоции могут поддерживать вашу силу, но порой они же и подтачивают её.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.moon.sextile",
+      "factor": "Солнце секстиль Луна",
+      "slice": "aspect.sun.moon",
+      "text": "Солнце в секстиле к Луне: сознательные цели и привычные чувства ладят между собой. Жизнь складывается довольно спокойно, а внутренний мир не требует долгой борьбы с собой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.moon.square",
+      "factor": "Солнце квадрат Луна",
+      "slice": "aspect.sun.moon",
+      "text": "Солнце в квадрате к Луне: то, как вы хотите действовать, расходится с тем, что нужно для чувства безопасности. Отсюда внутреннее сомнение. Оно подсказывает, где вам нужно согласовать цели и потребности.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.moon.trine",
+      "factor": "Солнце тригон Луна",
+      "slice": "aspect.sun.moon",
+      "text": "Солнце в тригоне к Луне: между волей, привычками и чувствами есть естественное равновесие. Вам проще поступать так, как вы чувствуете, и не расходиться с собой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.moon.opposition",
+      "factor": "Солнце оппозиция Луна",
+      "slice": "aspect.sun.moon",
+      "text": "Солнце в оппозиции к Луне: воля и чувства тянут в разные стороны. Когда вы находите общую цель для обеих, они хорошо дополняют друг друга.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.venus.conjunction",
+      "factor": "Солнце соединение Венера",
+      "slice": "aspect.sun.venus",
+      "text": "Солнце рядом с Венерой: сильно развита способность любить и привязываться. Вы цените удовольствия и радости жизни, и порой в них можно увлечься сверх меры.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.mars.conjunction",
+      "factor": "Солнце соединение Марс",
+      "slice": "aspect.sun.mars",
+      "text": "Солнце рядом с Марсом: вы ощущаете силу, когда отстаиваете свою волю. Характер может быть горячим и вспыльчивым, энергия готова вспыхнуть.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.mars.square",
+      "factor": "Солнце квадрат Марс",
+      "slice": "aspect.sun.mars",
+      "text": "Солнце в квадрате к Марсу: у вас много энтузиазма и сил на дела. При долгом напряжении нужны перерывы, чтобы отойти от работы и восстановиться.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.mars.trine",
+      "factor": "Солнце тригон Марс",
+      "slice": "aspect.sun.mars",
+      "text": "Солнце в тригоне к Марсу: есть задатки лидера и уверенность, чтобы применять их творчески и справедливо.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.jupiter.conjunction",
+      "factor": "Солнце соединение Юпитер",
+      "slice": "aspect.sun.jupiter",
+      "text": "Солнце рядом с Юпитером: вы редко действуете вполсилы. Размах и щедрость даются легко, а чувство меры стоит развивать сознательно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.jupiter.square",
+      "factor": "Солнце квадрат Юпитер",
+      "slice": "aspect.sun.jupiter",
+      "text": "Солнце в квадрате к Юпитеру: в поступках и взглядах легко перейти границу умеренности. Размах помогает, когда вы сами задаёте ему рамки.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.jupiter.trine",
+      "factor": "Солнце тригон Юпитер",
+      "slice": "aspect.sun.jupiter",
+      "text": "Солнце в тригоне к Юпитеру: богатый творческий потенциал. Чтобы он принёс плоды, его нужно применять, а не просто иметь в запасе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.jupiter.opposition",
+      "factor": "Солнце оппозиция Юпитер",
+      "slice": "aspect.sun.jupiter",
+      "text": "Солнце в оппозиции к Юпитеру: вы энергичны, полны энтузиазма и хорошо осведомлены, когда применяете творческие способности. Поддерживайте баланс между размахом и реальными возможностями.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.saturn.conjunction",
+      "factor": "Солнце соединение Сатурн",
+      "slice": "aspect.sun.saturn",
+      "text": "Солнце рядом с Сатурном: вы серьёзны и глубоко переживаете то, что привлекает ваше внимание. Основательность идёт рядом с требовательностью к себе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.saturn.sextile",
+      "factor": "Солнце секстиль Сатурн",
+      "slice": "aspect.sun.saturn",
+      "text": "Солнце в секстиле к Сатурну: вы глубоко понимаете происходящее и способны помогать другим разбираться в том, что узнали сами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.saturn.square",
+      "factor": "Солнце квадрат Сатурн",
+      "slice": "aspect.sun.saturn",
+      "text": "Солнце в квадрате к Сатурну: вопросы собственной ценности, возможно, пришлось решать рано, а отзвуки их порой слышны и во взрослой жизни. Со временем это превращается в опору и зрелость.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.saturn.trine",
+      "factor": "Солнце тригон Сатурн",
+      "slice": "aspect.sun.saturn",
+      "text": "Солнце в тригоне к Сатурну: путь к успеху для вас проще, чем для многих, потому что принимать ответственность вам не трудно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.saturn.opposition",
+      "factor": "Солнце оппозиция Сатурн",
+      "slice": "aspect.sun.saturn",
+      "text": "Солнце в оппозиции к Сатурну: возможен период поисков себя, когда вы пытаетесь понять, кто вы и чего хотите. Это работа над самоощущением.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.uranus.conjunction",
+      "factor": "Солнце соединение Уран",
+      "slice": "aspect.sun.uranus",
+      "text": "Солнце рядом с Ураном: вы остро ощущаете себя и свою непохожесть. Тяга к независимости и обновлению заметна в характере.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.uranus.sextile",
+      "factor": "Солнце секстиль Уран",
+      "slice": "aspect.sun.uranus",
+      "text": "Солнце в секстиле к Урану: вам важно постоянно поддерживать общение с другими людьми. Новые идеи приходят в разговоре.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.uranus.square",
+      "factor": "Солнце квадрат Уран",
+      "slice": "aspect.sun.uranus",
+      "text": "Солнце в квадрате к Урану: тяга к обновлению может упираться в препятствия. В поведении нередко проявляется необычность, порой идущая вразрез с принятыми правилами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.uranus.trine",
+      "factor": "Солнце тригон Уран",
+      "slice": "aspect.sun.uranus",
+      "text": "Солнце в тригоне к Урану: есть задатки лидера, творческое начало и вдохновение, которое вы умеете применять.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.uranus.opposition",
+      "factor": "Солнце оппозиция Уран",
+      "slice": "aspect.sun.uranus",
+      "text": "Солнце в оппозиции к Урану: нервная система напряжена, раздражительность близко. Вам часто нужно расслабляться и давать себе отдых.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.neptune.conjunction",
+      "factor": "Солнце соединение Нептун",
+      "slice": "aspect.sun.neptune",
+      "text": "Солнце рядом с Нептуном: личному «я» трудно за что-то зацепиться, и вы очень впечатлительны, нередко сами того не желая.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.neptune.trine",
+      "factor": "Солнце тригон Нептун",
+      "slice": "aspect.sun.neptune",
+      "text": "Солнце в тригоне к Нептуну: есть возможность гармонично соединить личную волю и чуткость к тонким состояниям. Талантов много, и важно найти им выражение.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.neptune.opposition",
+      "factor": "Солнце оппозиция Нептун",
+      "slice": "aspect.sun.neptune",
+      "text": "Солнце в оппозиции к Нептуну: восприятие может искажаться и вводить в заблуждение, порождая лишние трудности в решениях. Помогает сверка с фактами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.aspect.sun.pluto.conjunction",
+      "factor": "Солнце соединение Плутон",
+      "slice": "aspect.sun.pluto",
+      "text": "Солнце рядом с Плутоном: вы склонны к крайностям и не любите терять контроль ни в какой ситуации. Эта сила глубока и требует осознанного применения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "—",
+          "source": "All Astrological Sign-House-Aspects",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: аспекты Солнца и типы аспектов; свой синтез; аспекты — составные ячейки (тип аспекта + пара планет), источник один"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
     }
   ]
 }
