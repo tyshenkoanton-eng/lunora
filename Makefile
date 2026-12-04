@@ -2,7 +2,7 @@
 # Воспроизводимость: любой в любой сессии прогоняет те же команды.
 # Рецепты — с ТАБУЛЯЦИЕЙ. Подставь реальные команды проекта под <...>.
 
-.PHONY: setup setup-oracle verify slice-check slice-check-s1 slice-check-s2a slice-check-s2c slice-check-s2b slice-check-s2d slice-check-s2e slice-check-s2f slice-check-s3a slice-check-s3b slice-check-s5-1 tokens spike-full docs board
+.PHONY: setup setup-oracle verify slice-check slice-check-s1 slice-check-s2a slice-check-s2c slice-check-s2b slice-check-s2d slice-check-s2e slice-check-s2f slice-check-s3a slice-check-s3b slice-check-s5-1 slice-check-s5-2 tokens spike-full docs board
 
 setup:          ## установка зависимостей/окружения + эфемериды DE440s (SHA-256 из манифеста)
 	pip install -e ".[dev]"
@@ -68,6 +68,10 @@ tokens:         ## перегенерировать токены фронта и
 slice-check-s5-1: ## G17-S5-1: фундамент токенов + дизайн-система (сторож ADR-003 + типы/линт фронта)
 	pytest -q tests/frontend
 	cd frontend && npm run lint && npx tsc -b
+
+slice-check-s5-2: ## G17-S5-2: контракт интерфейса (разбор элемента + инвентарь школы), без ПДн/БД
+	ruff check src/lunora/api tests/api
+	pytest -q tests/api
 
 spike-full:     ## долгие прогоны вручную; отчёт — docs/current/spike/ephem-oracle-дифф.md
 	pytest -q tests/diff -m full

@@ -6,6 +6,7 @@ from pathlib import Path
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 
+from lunora.api.interpretation import router as interpretation_router
 from lunora.api.routes import router
 from lunora.bot.setup import bot, dp
 from lunora.config import settings
@@ -37,8 +38,17 @@ async def lifespan(app: FastAPI):
     await engine.dispose()
 
 
-app = FastAPI(title="Lunora", version="0.1.0", lifespan=lifespan)
+# Нативную OpenTelemetry-телеметрию FastAPI выключаем явно: мы её не используем,
+# а при установленном opentelemetry-sdk она включается сама и падает на рассинхроне
+# версий otel (get_logger). Отключение детерминирует поведение во всех средах.
+app = FastAPI(
+    title="Lunora",
+    version="0.1.0",
+    lifespan=lifespan,
+    telemetry={"tracing": False, "metrics": False, "logs": False},
+)
 app.include_router(router)
+app.include_router(interpretation_router)
 
 
 @app.get("/health")
