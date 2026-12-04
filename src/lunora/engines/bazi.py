@@ -342,8 +342,11 @@ def day_master_strength(chart: BaziChart) -> dict | None:
                 roots.append((key, _ROOT_LEVELS[i]))
     roots_support = any(lvl == "main" for _, lvl in roots) or len(roots) >= 2
 
-    support_stems = [key for key, pv in (("year", chart.year), ("month", chart.month),
-                                         ("hour", chart.hour))
+    # §5.11 (ревью движка m-2): опора считается по проявленным стволам год/месяц/час той же
+    # стихии или стихии ресурса (r ∈ {0,4}). Возвращаем сами СТВОЛЫ (癸,乙,己…), а не ключи
+    # позиций — спека §5.11 перечисляет стволы, и поле называется `stems`.
+    support_stems = [STEMS[pv.stem] for key, pv in (("year", chart.year), ("month", chart.month),
+                                                    ("hour", chart.hour))
                      if (pv.stem // 2 - dm // 2) % 5 in (0, 4)]
     support = len(support_stems) >= 2
 

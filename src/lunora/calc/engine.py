@@ -167,11 +167,7 @@ def _western(moment: ResolvedMoment, data: BirthData) -> WesternChart:
         else:
             nc["sect"] = sect_row.not_computed
     dignities = [
-        EssentialDignity(
-            name=r.detail["body"], value=r.value, stability=r.stability,
-            peregrine=bool(r.detail.get("peregrine")),
-            components=dict(r.detail.get("components", {})),
-        )
+        _dignity(r)
         for r in rows if r.rule.id == "w.dignity.essential_own" and r.is_computed
     ]
 
@@ -207,6 +203,28 @@ def _asc_rate(lat: float, lon: float):
         a1 = eph.angles(_instant(dt + timedelta(seconds=5)), lat, lon).asc
         return abs(((a1 - a0 + 180.0) % 360.0) - 180.0) / 5.0  # °/сек
     return rate
+
+
+def _dignity(r) -> EssentialDignity:
+    """Эссенциальный балл (§3.4) из сигнала `w.dignity.essential_own` в продукт.
+
+    m-1 (ревью движка): при `range` (секта неизвестна/неустойчива) движок кладёт в detail
+    `day_*`/`night_*`, а не `peregrine`/`components` — раньше сборка читала отсутствующие ключи
+    и теряла разбор. Теперь состав обоих вариантов сохраняется, `peregrine` = перегрин хотя бы
+    в одной секте."""
+    d = r.detail
+    if r.stability == "range":
+        day_c = dict(d.get("day_components", {}))
+        night_c = dict(d.get("night_components", {}))
+        return EssentialDignity(
+            name=d["body"], value=r.value, stability="range",
+            peregrine=bool(d.get("day_peregrine") or d.get("night_peregrine")),
+            components={**night_c, **day_c}, day_components=day_c, night_components=night_c,
+        )
+    return EssentialDignity(
+        name=d["body"], value=r.value, stability=r.stability,
+        peregrine=bool(d.get("peregrine")), components=dict(d.get("components", {})),
+    )
 
 
 # ─────────────────────────────── ведическая ───────────────────────────────
