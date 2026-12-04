@@ -1,5 +1,6 @@
 import { SchoolChip, type SchoolId } from '../ui'
 import { WesternChart } from './charts/WesternChart'
+import { VedicChart, type VedicData } from './charts/VedicChart'
 import type { ChartPlanet, WesternData } from './charts/types'
 
 const ORDER: SchoolId[] = ['west', 'ved', 'bazi', 'num']
@@ -26,6 +27,12 @@ const PLANET_RU: Record<string, string> = {
   Sun: 'Солнце', Moon: 'Луна', Mercury: 'Меркурий', Venus: 'Венера', Mars: 'Марс',
   Jupiter: 'Юпитер', Saturn: 'Сатурн', Uranus: 'Уран', Neptune: 'Нептун', Pluto: 'Плутон',
 }
+// Грахи ведической карты — санскритские имена рядом с привычными.
+const GRAHA_RU: Record<string, string> = {
+  Sun: 'Сурья (Солнце)', Moon: 'Чандра (Луна)', Mars: 'Мангала (Марс)',
+  Mercury: 'Будха (Меркурий)', Jupiter: 'Гуру (Юпитер)', Venus: 'Шукра (Венера)',
+  Saturn: 'Шани (Сатурн)', Rahu: 'Раху', Ketu: 'Кету',
+}
 
 export function SchoolScreen({
   school,
@@ -42,6 +49,7 @@ export function SchoolScreen({
 }) {
   const next = ORDER[(ORDER.indexOf(school) + 1) % ORDER.length]
   const western = chartData?.western as WesternData | undefined
+  const vedic = chartData?.vedic as VedicData | undefined
 
   return (
     <div style={{ padding: 'var(--space-5)' }}>
@@ -74,6 +82,17 @@ export function SchoolScreen({
             Нажмите планету — откроется разбор.
           </p>
           <PositionsTable planets={western.planets ?? []} onOpenElement={onOpenElement} />
+        </>
+      ) : school === 'ved' && vedic ? (
+        <>
+          <VedicChart
+            data={vedic}
+            onSelect={(key, label) => onOpenElement(API_SCHOOL.ved, key, label)}
+          />
+          <p style={{ textAlign: 'center', fontSize: 'calc(var(--type-base) * 0.8125)', color: 'var(--color-text-soft)', margin: 'var(--space-3) 0 var(--space-5)' }}>
+            Нажмите граху — откроется разбор.
+          </p>
+          <GrahaTable planets={vedic.planets ?? []} onOpenElement={onOpenElement} />
         </>
       ) : (
         <div
@@ -132,6 +151,44 @@ function PositionsTable({
             >
               <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text)' }}>
                 {PLANET_RU[p.name]}
+              </td>
+              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)' }}>
+                {SIGN_RU[p.sign] ?? p.sign} {p.degree_in_sign.toFixed(1)}°
+              </td>
+              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right' }}>
+                {house ? `${house} дом` : '—'}
+              </td>
+            </tr>
+          )
+        })}
+      </tbody>
+    </table>
+  )
+}
+
+function GrahaTable({
+  planets,
+  onOpenElement,
+}: {
+  planets: ChartPlanet[]
+  onOpenElement: (apiSchool: string, key: string, label: string) => void
+}) {
+  const rows = planets.filter((p) => GRAHA_RU[p.name])
+  if (!rows.length) return null
+  return (
+    <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 'calc(var(--type-base) * 0.875)' }}>
+      <tbody>
+        {rows.map((p) => {
+          const house = p.house ?? 0
+          const label = `${GRAHA_RU[p.name]}${house ? ` · ${house} дом` : ''}`
+          return (
+            <tr
+              key={p.name}
+              onClick={() => onOpenElement('vedic', `vedic.bhava.${p.name.toLowerCase()}.${house}`, label)}
+              style={{ cursor: 'pointer' }}
+            >
+              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text)' }}>
+                {GRAHA_RU[p.name]}
               </td>
               <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)' }}>
                 {SIGN_RU[p.sign] ?? p.sign} {p.degree_in_sign.toFixed(1)}°
