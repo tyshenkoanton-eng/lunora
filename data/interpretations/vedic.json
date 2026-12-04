@@ -10557,6 +10557,263 @@
           "note": "один источник — нужен второй голос"
         }
       ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.2",
+      "factor": "Луна в накшатре Бхарани",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Бхарани описывается как сила нести ответственность: вы выносливы, независимы и чувствуете очень остро. Чувства нередко копятся и вырываются, когда терпения не остаётся. Честность и прямота идут рядом с упрямством и порывами. Помогает вовремя отпускать обиды и груз, который уже не нужен.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "AstroMedha",
+          "source": "AstroMedha: Moon in bharani",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroTalk",
+          "source": "AstroTalk: bharani Nakshatra",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: накшатры; AstroMedha и AstroTalk (grey); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.18",
+      "factor": "Луна в накшатре Джйештха",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Джйештхе даёт ощущение внутреннего авторитета: вы заботитесь о близких, защищаете их и остро реагируете на неуважение. Ум острый и стратегичный, а чувство долга велико. Риск в том, что вы молча берёте на себя слишком много, а ожидание признания может копить обиду. Просить о помощи не стыдно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "AstroMedha",
+          "source": "AstroMedha: Moon in jyeshtha",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroTalk",
+          "source": "AstroTalk: jyeshtha Nakshatra",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: накшатры; AstroMedha и AstroTalk (grey); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.26",
+      "factor": "Луна в накшатре Уттара-Бхадрапада",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Уттара-Бхадрападе описывается как глубина и сдержанность. Вы наблюдательны, терпеливы, спокойно принимаете перемены и умеете сострадать, не давая себя использовать. Эмоции копятся внутри и нуждаются в выходе через письмо, пение или разговор. Помогает не молчать о тяжёлом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "AstroMedha",
+          "source": "AstroMedha: Moon in uttara-bhadrapada",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroTalk",
+          "source": "AstroTalk: uttara-bhadrapada Nakshatra",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: накшатры; AstroMedha и AstroTalk (grey); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "vedic.nakshatra.moon.27",
+      "factor": "Луна в накшатре Ревати",
+      "slice": "nakshatra.moon",
+      "text": "Луна в Ревати связана с мягкостью, состраданием и внимательностью к чужим чувствам. Вы убеждаете скорее чувством, чем доводом, любите дорогу и осмысленные путешествия. Риск в том, что вы слишком доверчивы и впитываете чужие переживания, забывая прожить свои завершения. Помогает беречь границы и отмечать собственные итоги.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "AstroMedha",
+          "source": "AstroMedha: Moon in revati",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroTalk",
+          "source": "AstroTalk: revati Nakshatra",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: накшатры; AstroMedha и AstroTalk (grey); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "vedic.yoga.budhaditya",
+      "factor": "Будхадитья-йога",
+      "slice": "yoga",
+      "text": "Будхадитья-йога: Солнце и Меркурий находятся в одном доме. Солнце даёт силу и достоинство, Меркурий — ум и речь, поэтому сочетание поддерживает образование, статус и умение вести дела. Важнее дом, чем знак. Слишком близкое соседство планет ослабляет эффект, а помощь Венеры или Юпитера усиливает его.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "GaneshaSpeaks",
+          "source": "GaneshaSpeaks: Budhaditya Yoga",
+          "bucket": "grey"
+        },
+        {
+          "author": "Indastro",
+          "source": "Indastro: Budh Aditya Yoga",
+          "bucket": "grey"
+        },
+        {
+          "author": "Ishvaram",
+          "source": "Ishvaram: Budhaditya Yoga",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: йоги Будхадитья, Шаката, Дхана, Чандра-Мангала, Раджа; Indastro, GaneshaSpeaks, OnlineJyotish, Ishvaram, Jagannatha Hora (grey); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "vedic.yoga.shakata",
+      "factor": "Шаката-йога",
+      "slice": "yoga",
+      "text": "Шаката-йога: Юпитер находится в 6-м, 8-м или 12-м доме от Луны. Её образ — колесо телеги, и жизнь может идти волнами: подъёмы чередуются со спадами, особенно в чувствах и деньгах. Сильный Юпитер и Луна в угловом доме смягчают это. Волны — повод учиться устойчивости, а не приговор.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Indastro",
+          "source": "Indastro: Shakat Yoga",
+          "bucket": "grey"
+        },
+        {
+          "author": "OnlineJyotish",
+          "source": "OnlineJyotish: Kemadruma and Sakata Yogas",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: йоги Будхадитья, Шаката, Дхана, Чандра-Мангала, Раджа; Indastro, GaneshaSpeaks, OnlineJyotish, Ishvaram, Jagannatha Hora (grey); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "vedic.yoga.dhana",
+      "factor": "Дхана-йоги (богатство)",
+      "slice": "yoga",
+      "text": "Дхана-йоги связывают дома богатства — 2-й, 9-й и 11-й, иногда и 5-й — через соединение, аспект или обмен управителей. Они показывают, откуда деньги приходят: накопления, доход, удача или талант. Конкретный вид йоги указывает путь заработка. Это возможность, которая раскрывается через действия.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "OnlineJyotish",
+          "source": "OnlineJyotish: Dhana Yogas",
+          "bucket": "grey"
+        },
+        {
+          "author": "Jagannatha Hora",
+          "source": "Jagannatha Hora: Dhana Yoga",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: йоги Будхадитья, Шаката, Дхана, Чандра-Мангала, Раджа; Indastro, GaneshaSpeaks, OnlineJyotish, Ishvaram, Jagannatha Hora (grey); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "vedic.yoga.chandra_mangala",
+      "factor": "Чандра-Мангала-йога",
+      "slice": "yoga",
+      "text": "Чандра-Мангала-йога: Луна и Марс вместе или в аспекте друг к другу. Чувства и энергия действуют сообща, придавая решимость, предприимчивость и умение добиваться цели. Результат зависит от силы планет: в слабых знаках йога беспокойнее, а помощь Юпитера смягчает напряжение.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "GaneshaSpeaks",
+          "source": "GaneshaSpeaks: Chandra Mangal Yoga",
+          "bucket": "grey"
+        },
+        {
+          "author": "Indastro",
+          "source": "Indastro: Chandra Mangal Yoga",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: йоги Будхадитья, Шаката, Дхана, Чандра-Мангала, Раджа; Indastro, GaneshaSpeaks, OnlineJyotish, Ishvaram, Jagannatha Hora (grey); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "vedic.yoga.raja",
+      "factor": "Раджа-йога",
+      "slice": "yoga",
+      "text": "Раджа-йога связывает управителей угловых и благоприятных домов (1-го, 4-го, 5-го, 7-го, 9-го, 10-го). Это сочетание даёт возможность влияния, положения и устойчивого успеха. Сила планет и их положение определяют, насколько это проявится. Успех не гарантирован одной йогой, но она открывает дорогу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "GaneshaSpeaks",
+          "source": "GaneshaSpeaks: Raj Yoga",
+          "bucket": "grey"
+        },
+        {
+          "author": "Indastro",
+          "source": "Indastro: Raj Yoga",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: йоги Будхадитья, Шаката, Дхана, Чандра-Мангала, Раджа; Indastro, GaneshaSpeaks, OnlineJyotish, Ishvaram, Jagannatha Hora (grey); свой синтез"
+        }
+      ]
     }
   ]
 }
