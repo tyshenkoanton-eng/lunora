@@ -38,19 +38,26 @@ def _chart_dict(data: BirthData) -> dict:
     }
 
 
-def _print_plan(plan) -> None:
+_SCHOOL_RU = {"western": "Западная", "vedic": "Ведическая",
+              "bazi": "Ба-Цзы", "numerology": "Нумерология"}
+
+
+def _print_plan(plan, full: bool = False) -> None:
     print("=" * 70)
-    print(f"ПЛАН РАЗБОРА · систем: {len(plan.schools_present)} · факторов: {len(plan.items)}")
+    print(f"ПЛАН РАЗБОРА · систем: {len(plan.schools_present)} · "
+          f"тем: {len(plan.themes)} · факторов: {len(plan.items)}")
     print("=" * 70)
-    for dom, grp in plan.domains:
-        print(f"\n### {dom}  ({len(grp)})")
-        for it in grp:
-            flag = " [один голос]" if it.coverage == "low_coverage" else ""
-            print(f"  · [{it.school}] {it.factor}{flag}")
-    if plan.cross_school:
-        print("\n### Разговор школ")
-        for c in plan.cross_school:
-            print(f"  · {c}")
+    for tb in plan.themes:
+        print(f"\n### {tb.title} — {tb.subtitle}   ({tb.agreement_label})")
+        for school, s_items in tb.by_school:
+            print(f"  [{_SCHOOL_RU[school]}]")
+            for it in s_items:
+                flag = " [один голос]" if it.coverage == "low_coverage" else ""
+                print(f"    · опора: {it.factor}{flag}")
+                if full:
+                    print(f"      {it.text}")
+        if tb.silent:
+            print(f"  молчат: {', '.join(tb.silent)}")
 
 
 def _parse_args() -> argparse.Namespace:
@@ -67,6 +74,8 @@ def _parse_args() -> argparse.Namespace:
     p.add_argument("--given", default="Тест")
     p.add_argument("--patronymic", default=None)
     p.add_argument("--dry", action="store_true", help="не звать модель — печать плана и пакета")
+    p.add_argument("--full-plan", action="store_true",
+                   help="печать плана с полными текстами ячеек")
     return p.parse_args()
 
 
@@ -82,8 +91,10 @@ async def _main() -> None:
         name=a.given,
     )
     plan = build_plan(_chart_dict(data))
-    _print_plan(plan)
+    _print_plan(plan, full=a.full_plan)
 
+    if a.full_plan:
+        return
     if a.dry:
         print("\n" + "=" * 70 + "\nПАКЕТ ДЛЯ МОДЕЛИ (dry)\n" + "=" * 70)
         for msg in build_document_package(plan):
