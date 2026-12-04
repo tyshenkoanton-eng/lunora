@@ -1,0 +1,148 @@
+import { SchoolChip, type SchoolId } from '../ui'
+import { WesternChart } from './charts/WesternChart'
+import type { ChartPlanet, WesternData } from './charts/types'
+
+const ORDER: SchoolId[] = ['west', 'ved', 'bazi', 'num']
+const LABEL: Record<SchoolId, string> = {
+  west: 'Западная', ved: 'Ведическая', bazi: 'Ба-Цзы', num: 'Нумерология',
+}
+const LEAD: Record<SchoolId, string> = {
+  west: 'Круг планет, знаков и домов — от момента и места рождения.',
+  ved: 'Карта от лагны: грахи, знаки и дома по айанамше Лахири.',
+  bazi: 'Четыре столпа из солнечного календаря; столп дня — это вы.',
+  num: 'Квадрат Пифагора и числа даты и имени.',
+}
+// Школа интерпретаций → ключ API (fc.chinese для Ба-Цзы).
+const API_SCHOOL: Record<SchoolId, string> = {
+  west: 'western', ved: 'vedic', bazi: 'bazi', num: 'numerology',
+}
+
+const SIGN_RU: Record<string, string> = {
+  Aries: 'Овен', Taurus: 'Телец', Gemini: 'Близнецы', Cancer: 'Рак',
+  Leo: 'Лев', Virgo: 'Дева', Libra: 'Весы', Scorpio: 'Скорпион',
+  Sagittarius: 'Стрелец', Capricorn: 'Козерог', Aquarius: 'Водолей', Pisces: 'Рыбы',
+}
+const PLANET_RU: Record<string, string> = {
+  Sun: 'Солнце', Moon: 'Луна', Mercury: 'Меркурий', Venus: 'Венера', Mars: 'Марс',
+  Jupiter: 'Юпитер', Saturn: 'Сатурн', Uranus: 'Уран', Neptune: 'Нептун', Pluto: 'Плутон',
+}
+
+export function SchoolScreen({
+  school,
+  chartData,
+  onOpenElement,
+  onOpenSchool,
+  onBack,
+}: {
+  school: SchoolId
+  chartData: Record<string, unknown>
+  onOpenElement: (apiSchool: string, key: string, label: string) => void
+  onOpenSchool: (s: SchoolId) => void
+  onBack: () => void
+}) {
+  const next = ORDER[(ORDER.indexOf(school) + 1) % ORDER.length]
+  const western = chartData?.western as WesternData | undefined
+
+  return (
+    <div style={{ padding: 'var(--space-5)' }}>
+      <button
+        type="button"
+        onClick={onBack}
+        style={{
+          border: 'none', background: 'none', cursor: 'pointer', padding: 0,
+          color: 'var(--color-text-soft)', fontFamily: 'var(--type-family)',
+          fontSize: 'calc(var(--type-base) * 0.875)', marginBottom: 'var(--space-4)',
+        }}
+      >
+        ‹ К профилю
+      </button>
+
+      <div style={{ marginBottom: 'var(--space-2)' }}>
+        <SchoolChip school={school} />
+      </div>
+      <p style={{ color: 'var(--color-text-soft)', margin: '0 0 var(--space-5)', lineHeight: 1.5 }}>
+        {LEAD[school]}
+      </p>
+
+      {school === 'west' && western ? (
+        <>
+          <WesternChart
+            data={western}
+            onSelect={(key, label) => onOpenElement(API_SCHOOL.west, key, label)}
+          />
+          <p style={{ textAlign: 'center', fontSize: 'calc(var(--type-base) * 0.8125)', color: 'var(--color-text-soft)', margin: 'var(--space-3) 0 var(--space-5)' }}>
+            Нажмите планету — откроется разбор.
+          </p>
+          <PositionsTable planets={western.planets ?? []} onOpenElement={onOpenElement} />
+        </>
+      ) : (
+        <div
+          style={{
+            padding: 'var(--space-5)',
+            border: '1px solid var(--color-rule)',
+            borderRadius: 'var(--radius-md)',
+            background: 'var(--color-accent-bg)',
+            color: 'var(--color-text-soft)',
+            lineHeight: 1.5,
+          }}
+        >
+          Чертёж школы «{LABEL[school]}» собирается в следующем шаге интерфейса. Расчёт
+          уже готов — покажем его честно, как только отрисуем чертёж.
+        </div>
+      )}
+
+      <button
+        type="button"
+        onClick={() => onOpenSchool(next)}
+        style={{
+          display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+          width: '100%', marginTop: 'var(--space-6)', padding: 'var(--space-4)',
+          border: '1px solid var(--color-rule)', borderRadius: 'var(--radius-md)',
+          background: 'var(--color-surface)', color: 'var(--color-text)', cursor: 'pointer',
+          fontFamily: 'var(--type-family)', fontSize: 'var(--type-base)',
+        }}
+      >
+        <span>Следующая школа: {LABEL[next]}</span>
+        <span aria-hidden style={{ color: 'var(--color-text-soft)' }}>›</span>
+      </button>
+    </div>
+  )
+}
+
+function PositionsTable({
+  planets,
+  onOpenElement,
+}: {
+  planets: ChartPlanet[]
+  onOpenElement: (apiSchool: string, key: string, label: string) => void
+}) {
+  const rows = planets.filter((p) => PLANET_RU[p.name])
+  if (!rows.length) return null
+  return (
+    <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 'calc(var(--type-base) * 0.875)' }}>
+      <tbody>
+        {rows.map((p) => {
+          const house = p.house ?? 0
+          const label = `${PLANET_RU[p.name]}${house ? ` · ${house} дом` : ''}`
+          return (
+            <tr
+              key={p.name}
+              onClick={() => onOpenElement('western', `western.${p.name.toLowerCase()}.${house}`, label)}
+              style={{ cursor: 'pointer' }}
+            >
+              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text)' }}>
+                {PLANET_RU[p.name]}
+              </td>
+              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)' }}>
+                {SIGN_RU[p.sign] ?? p.sign} {p.degree_in_sign.toFixed(1)}°
+              </td>
+              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right' }}>
+                {house ? `${house} дом` : '—'}
+              </td>
+            </tr>
+          )
+        })}
+      </tbody>
+    </table>
+  )
+}
