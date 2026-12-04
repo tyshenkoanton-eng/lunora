@@ -23,6 +23,9 @@ import pytest
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 UI_DIR = ROOT / "frontend" / "src" / "ui"
+# Экраны, уже переписанные на токены (растёт по мере S5-3+). Экраны-наследники в
+# frontend/src/screens/ сюда ещё не входят — они переписываются в следующих под-слайсах.
+SCANNED_DIRS = (UI_DIR, ROOT / "frontend" / "src" / "views")
 GEN = ROOT / "scripts" / "frontend" / "gen_tokens.py"
 
 # Генерируются из tokens.json → не сканируем на хардкод (в них и живут значения).
@@ -36,8 +39,11 @@ PX_ALLOWED = {"1px", "2px"}  # волосяная граница и focus-ring �
 
 def _ui_sources() -> list[pathlib.Path]:
     files: list[pathlib.Path] = []
-    for ext in ("*.ts", "*.tsx", "*.css"):
-        files.extend(UI_DIR.rglob(ext))
+    for d in SCANNED_DIRS:
+        if not d.is_dir():
+            continue
+        for ext in ("*.ts", "*.tsx", "*.css"):
+            files.extend(d.rglob(ext))
     return [f for f in files if f.name not in GENERATED]
 
 

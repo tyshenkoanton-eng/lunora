@@ -1,17 +1,18 @@
 import { useState, useEffect } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
 import { StarField } from './components/StarField'
 import { WelcomeScreen } from './screens/WelcomeScreen'
 import { OnboardScreen } from './screens/OnboardScreen'
-import { PortraitScreen } from './screens/PortraitScreen'
-import { SystemsScreen } from './screens/SystemsScreen'
-import { ChatScreen } from './screens/ChatScreen'
+import { AppShell } from './views/AppShell'
+import { ProfileView } from './views/ProfileView'
+import { PlaceholderView } from './views/PlaceholderView'
+import type { TabId } from './ui'
 import { api } from './hooks/useApi'
 
-type Screen = 'welcome' | 'onboard' | 'portrait' | 'systems' | 'chat'
+type Stage = 'welcome' | 'onboard' | 'app'
 
 export default function App() {
-  const [screen, setScreen] = useState<Screen>('welcome')
+  const [stage, setStage] = useState<Stage>('welcome')
+  const [tab, setTab] = useState<TabId>('profile')
   const [userId, setUserId] = useState<string | null>(localStorage.getItem('lunora_user_id'))
   const [chartData, setChartData] = useState<Record<string, unknown> | null>(null)
 
@@ -25,53 +26,53 @@ export default function App() {
     api<Record<string, unknown>>(`/api/chart/${userId}`)
       .then(data => {
         setChartData(data)
-        setScreen('portrait')
+        setStage('app')
       })
       .catch(() => {
         localStorage.removeItem('lunora_user_id')
         setUserId(null)
-        setScreen('welcome')
+        setStage('welcome')
       })
   }, [userId])
 
   const handleOnboardComplete = (data: { user_id: string; chart: Record<string, unknown> }) => {
     setUserId(data.user_id)
     setChartData(data.chart)
-    setScreen('portrait')
+    setStage('app')
+    setTab('profile')
   }
 
-  const handleNav = (tab: string) => {
-    setScreen(tab as Screen)
+  if (stage === 'welcome') {
+    return (
+      <>
+        <StarField />
+        <WelcomeScreen onStart={() => setStage('onboard')} />
+      </>
+    )
   }
+
+  if (stage === 'onboard') {
+    return (
+      <>
+        <StarField />
+        <OnboardScreen onComplete={handleOnboardComplete} />
+      </>
+    )
+  }
+
+  const name = localStorage.getItem('lunora_name') || 'Ваша карта'
 
   return (
-    <>
-      <StarField />
-      <AnimatePresence mode="wait">
-        <motion.div
-          key={screen}
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: 0.3 }}
-        >
-          {screen === 'welcome' && (
-            <WelcomeScreen onStart={() => setScreen('onboard')} />
-          )}
-          {screen === 'onboard' && (
-            <OnboardScreen onComplete={handleOnboardComplete} />
-          )}
-          {screen === 'portrait' && userId && chartData && (
-            <PortraitScreen userId={userId} chartData={chartData} onNav={handleNav} />
-          )}
-          {screen === 'systems' && chartData && (
-            <SystemsScreen chartData={chartData} onNav={handleNav} />
-          )}
-          {screen === 'chat' && userId && (
-            <ChatScreen userId={userId} />
-          )}
-        </motion.div>
-      </AnimatePresence>
-    </>
+    <AppShell active={tab} onNav={setTab} badges={{ chat: false, shop: false }}>
+      {tab === 'profile' && userId && chartData ? (
+        <ProfileView userId={userId} chartData={chartData} name={name} />
+      ) : tab === 'today' ? (
+        <PlaceholderView title="Сегодня" />
+      ) : tab === 'chat' ? (
+        <PlaceholderView title="Чаты" />
+      ) : (
+        <PlaceholderView title="Разборы" />
+      )}
+    </AppShell>
   )
 }
