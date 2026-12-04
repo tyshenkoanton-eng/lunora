@@ -425,11 +425,17 @@ def signals(chart: BaziChart) -> list[Result]:
             rows.append(Result.missing(_rule(rid), "no_birth_time", stability=chart.stability))
     else:
         count8, weighted, hidden_only = bal
-        rows.append(Result.computed(_rule("elements.count8"), count8, stability=chart.stability))
+        # §5.6/§5.7 (ревью движка B-2): состав «8» (главный ци без весов) и веса скрытых стволов —
+        # авторские правила Луноры (в каноне весов нет). method_status=authorial, голос запрещён
+        # до подписи практика — иначе авторская бинаризация попадает в консенсус как каноника.
+        rows.append(Result.computed(_rule("elements.count8"), count8, stability=chart.stability,
+                                    method_status="authorial", can_vote=False))
         rows.append(Result.computed(_rule("elements.weighted"), weighted,
-                                    stability=chart.stability))
+                                    stability=chart.stability,
+                                    method_status="authorial", can_vote=False))
         rows.append(Result.computed(_rule("elements.hidden_only"), hidden_only,
-                                    stability=chart.stability))
+                                    stability=chart.stability,
+                                    method_status="authorial", can_vote=False))
 
     # §5.8 десять богов: для проявленных (кроме господина дня) и всех скрытых стволов; плюс
     # командование месяца (бог главного скрытого ствола ветви месяца). Нужен господин дня (день).
@@ -463,16 +469,22 @@ def signals(chart: BaziChart) -> list[Result]:
         for rid in ("dm.season", "dm.roots", "dm.support", "dm.class"):
             rows.append(Result.missing(_rule(rid), "no_birth_time", stability=chart.stability))
     else:
+        # §5.11 (ревью движка B-2): три признака силы ГД — авторские бинаризации (порогов в
+        # каноне нет). method_status=authorial, голос запрещён до подписи практика — основания
+        # свода не должны голосовать как каноника, как и сам свод (dm.class — experimental).
         rows.append(Result.computed(
             _rule("dm.season"), dms["season_support"], stability=chart.stability,
+            method_status="authorial", can_vote=False,
             state=dms["season_state"], day_master=dms["day_master"], element=dms["element"],
         ))
         rows.append(Result.computed(
             _rule("dm.roots"), dms["roots_support"], stability=chart.stability,
+            method_status="authorial", can_vote=False,
             roots=[{"pillar": p, "level": lvl} for p, lvl in dms["roots"]],
         ))
         rows.append(Result.computed(
             _rule("dm.support"), dms["support"], stability=chart.stability,
+            method_status="authorial", can_vote=False,
             stems=dms["support_stems"],
         ))
         rows.append(Result.computed(
