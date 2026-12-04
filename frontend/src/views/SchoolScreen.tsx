@@ -1,6 +1,7 @@
 import { SchoolChip, type SchoolId } from '../ui'
 import { WesternChart } from './charts/WesternChart'
 import { VedicChart, type VedicData } from './charts/VedicChart'
+import { BaziChart, type BaziData, STEM_CHARS, STEM_RU, STEM_PINYIN } from './charts/BaziChart'
 import type { ChartPlanet, WesternData } from './charts/types'
 
 const ORDER: SchoolId[] = ['west', 'ved', 'bazi', 'num']
@@ -50,6 +51,7 @@ export function SchoolScreen({
   const next = ORDER[(ORDER.indexOf(school) + 1) % ORDER.length]
   const western = chartData?.western as WesternData | undefined
   const vedic = chartData?.vedic as VedicData | undefined
+  const bazi = chartData?.chinese as BaziData | undefined
 
   return (
     <div style={{ padding: 'var(--space-5)' }}>
@@ -93,6 +95,17 @@ export function SchoolScreen({
             Нажмите граху — откроется разбор.
           </p>
           <GrahaTable planets={vedic.planets ?? []} onOpenElement={onOpenElement} />
+        </>
+      ) : school === 'bazi' && bazi ? (
+        <>
+          <BaziChart
+            data={bazi}
+            onSelect={(key, label) => onOpenElement(API_SCHOOL.bazi, key, label)}
+          />
+          <p style={{ textAlign: 'center', fontSize: 'calc(var(--type-base) * 0.8125)', color: 'var(--color-text-soft)', margin: 'var(--space-4) 0 var(--space-2)' }}>
+            Нажмите столп дня — откроется разбор дневного господина.
+          </p>
+          <DayMasterRow dayMaster={bazi.day_master} onOpenElement={onOpenElement} />
         </>
       ) : (
         <div
@@ -161,6 +174,36 @@ function PositionsTable({
             </tr>
           )
         })}
+      </tbody>
+    </table>
+  )
+}
+
+function DayMasterRow({
+  dayMaster,
+  onOpenElement,
+}: {
+  dayMaster?: string
+  onOpenElement: (apiSchool: string, key: string, label: string) => void
+}) {
+  if (!dayMaster) return null
+  const si = STEM_CHARS.indexOf(dayMaster)
+  if (si < 0) return null
+  const label = `Дневной господин · ${STEM_RU[si]}`
+  return (
+    <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 'calc(var(--type-base) * 0.875)' }}>
+      <tbody>
+        <tr
+          onClick={() => onOpenElement('bazi', `bazi.day_master.${STEM_PINYIN[si]}`, label)}
+          style={{ cursor: 'pointer' }}
+        >
+          <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text)' }}>
+            Дневной господин
+          </td>
+          <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right' }}>
+            {dayMaster} · {STEM_RU[si]}
+          </td>
+        </tr>
       </tbody>
     </table>
   )
