@@ -2,7 +2,7 @@
 # Воспроизводимость: любой в любой сессии прогоняет те же команды.
 # Рецепты — с ТАБУЛЯЦИЕЙ. Подставь реальные команды проекта под <...>.
 
-.PHONY: setup setup-oracle verify slice-check slice-check-s1 slice-check-s2a slice-check-s2c slice-check-s2b slice-check-s2d slice-check-s2e slice-check-s2f slice-check-s3a slice-check-s3b spike-full docs board
+.PHONY: setup setup-oracle verify slice-check slice-check-s1 slice-check-s2a slice-check-s2c slice-check-s2b slice-check-s2d slice-check-s2e slice-check-s2f slice-check-s3a slice-check-s3b slice-check-s5-1 tokens spike-full docs board
 
 setup:          ## установка зависимостей/окружения + эфемериды DE440s (SHA-256 из манифеста)
 	pip install -e ".[dev]"
@@ -61,6 +61,13 @@ slice-check-s3b: ## офлайн-гарды LLM: приватность паке
 	if [ -f tests/test_llm_cost_thresholds.py ]; then PYTHONPATH=src pytest -q tests/test_llm_cost_thresholds.py; else echo "slice-check-s3b: нет набора tests/test_llm_cost_thresholds.py — пропущен"; fi
 	if [ -f tests/test_llm_cost.py ]; then PYTHONPATH=src pytest -q tests/test_llm_cost.py; else echo "slice-check-s3b: нет набора tests/test_llm_cost.py — пропущен"; fi
 	if [ -f docs/current/spike/llm_cost.json ]; then python scripts/spike/llm_cost.py --check; else echo "slice-check-s3b: нет артефакта docs/current/spike/llm_cost.json — сверка с порогами ждёт живого замера"; fi
+
+tokens:         ## перегенерировать токены фронта из docs/grillmax/tokens.json (ADR-003)
+	python scripts/frontend/gen_tokens.py
+
+slice-check-s5-1: ## G17-S5-1: фундамент токенов + дизайн-система (сторож ADR-003 + типы/линт фронта)
+	pytest -q tests/frontend
+	cd frontend && npm run lint && npx tsc -b
 
 spike-full:     ## долгие прогоны вручную; отчёт — docs/current/spike/ephem-oracle-дифф.md
 	pytest -q tests/diff -m full
