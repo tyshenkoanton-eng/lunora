@@ -19,6 +19,17 @@ client = TestClient(app)
 LATIN = re.compile(r"[A-Za-z]")
 
 
+def test_native_telemetry_disabled() -> None:
+    """Нативная OTEL-телеметрия FastAPI выключена: при установленном otel-sdk она
+    включается сама и падает на рассинхроне версий otel (get_logger). Регресс этого
+    конфига снова уронит api-contract в CI — ловим детерминированно."""
+    cfg = getattr(app, "_telemetry", None)
+    assert cfg is not None, "нет app._telemetry — проверь версию FastAPI"
+    assert cfg.get("tracing") is False
+    assert cfg.get("metrics") is False
+    assert cfg.get("logs") is False
+
+
 def test_list_schools() -> None:
     r = client.get("/api/i/schools")
     assert r.status_code == 200
