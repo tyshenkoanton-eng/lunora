@@ -95,7 +95,9 @@ async def generate_response(
     return raw, category
 
 
-async def _call_llm(messages: list[dict], model: str | None = None) -> str:
+async def _call_llm(
+    messages: list[dict], model: str | None = None, max_tokens: int | None = None
+) -> str:
     # Рантайм-страж ПДн (152-ФЗ): единая точка перед сетью на обоих путях (чат и
     # портрет). Fail-closed: при ПДн в служебной части пакета он в сеть не уходит.
     # Проверка — первой, до чтения конфига: предохранитель не зависит от настроек.
@@ -107,7 +109,7 @@ async def _call_llm(messages: list[dict], model: str | None = None) -> str:
     body = {
         "model": model or settings.llm_model,
         "messages": messages,
-        "max_tokens": settings.llm_max_tokens,
+        "max_tokens": max_tokens or settings.llm_max_tokens,
         "temperature": 0.7,
     }
     # Минимальный ризонинг для Claude 5.5 (мышление не выключить; по умолчанию съедает

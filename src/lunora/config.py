@@ -28,6 +28,10 @@ class Settings(BaseSettings):
     # живым замером S3b (scripts/spike/llm_measure.py). Пустая строка в reasoning_effort —
     # не слать поле reasoning (для провайдеров/моделей, где оно не нужно).
     llm_max_tokens: int = 3000
+    # Документный разбор (S4-4) длиннее чата: до 9 тем по 4 школам. Больше бюджета вывода,
+    # чтобы документ не обрывался на лимите (finish_reason=length). 4500 + собранный промпт
+    # дают полный разбор; в проде при пополненном балансе можно поднять.
+    llm_max_tokens_document: int = 4500
     llm_reasoning_effort: str = "low"
 
     # серверный перец для input_hash карты: HMAC, а не голый SHA-256 входа (ARCHITECTURE §3.2)

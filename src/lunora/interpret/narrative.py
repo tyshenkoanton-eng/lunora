@@ -189,7 +189,9 @@ DOCUMENT_SYSTEM_PROMPT = """Ты — Лунора, мудрый и тёплый 
    как грани одного человека, как внутреннее напряжение, а не как ошибку расчёта.
 7. Тон тёплый, поддерживающий, уважительный. Без техжаргона (транзиты, аспекты, дома,
    стволы — не называй терминами, говори по смыслу). Без «предсказаний», «магии», «гарантий».
-8. Заверши коротким абзацем — чем уникально это сочетание и куда оно приглашает.
+8. Будь СОБРАННЫМ: на каждую тему — один-два плотных абзаца, без повторов и воды.
+   Не раздувай текст; выбирай главное. Весь разбор держи примерно в 800–1000 слов.
+9. Заверши коротким абзацем — чем уникально это сочетание и куда оно приглашает.
 
 Формат — связный текст с короткими заголовками тем. Без маркеров-списков."""
 
@@ -227,4 +229,7 @@ async def render_document(plan: NarrativePlan, model: str | None = None) -> str:
     from lunora.llm.client import _call_llm  # локальный импорт: тесты плана без сети/httpx
 
     messages = build_document_package(plan)
-    return await _call_llm(messages, model=model or settings.llm_model_document)
+    return await _call_llm(
+        messages, model=model or settings.llm_model_document,
+        max_tokens=settings.llm_max_tokens_document,
+    )
