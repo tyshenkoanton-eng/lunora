@@ -3804,11 +3804,21 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "CrystalStones.com",
+          "source": "CrystalStones.com (Maturity Number)",
+          "bucket": "grey"
+        },
+        {
+          "author": "NumerologyReading.org",
+          "source": "NumerologyReading.org (Maturity Number 33)",
           "bucket": "grey"
         }
       ],
@@ -3818,8 +3828,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4083,11 +4093,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Pinnacle Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4097,8 +4122,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4110,11 +4135,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Pinnacle Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4124,8 +4164,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4137,11 +4177,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Pinnacle Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4151,8 +4206,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4164,11 +4219,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Pinnacle Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4178,8 +4248,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4191,11 +4261,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Pinnacle Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4205,8 +4290,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4218,11 +4303,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Pinnacle Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4232,8 +4332,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4245,11 +4345,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Pinnacle Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4259,8 +4374,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4272,11 +4387,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Pinnacle Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4286,8 +4416,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4299,11 +4429,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Pinnacle Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4313,8 +4458,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4326,11 +4471,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Challenge Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4340,8 +4500,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4353,11 +4513,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Challenge Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4367,8 +4542,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4380,11 +4555,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Challenge Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4394,8 +4584,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4407,11 +4597,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Challenge Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4421,8 +4626,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4434,11 +4639,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Challenge Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4448,8 +4668,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4461,11 +4681,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Challenge Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4475,8 +4710,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4488,11 +4723,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Challenge Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4502,8 +4752,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4515,11 +4765,21 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Challenge Numbers)",
           "bucket": "grey"
         }
       ],
@@ -4529,8 +4789,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     },
@@ -4542,11 +4802,26 @@
       "tone": "нейтральный",
       "priority": 1,
       "status": "draft",
-      "coverage": "low_coverage",
+      "coverage": "ok",
       "references": [
         {
           "author": "Mathew Olive Goodwin",
           "source": "Numerology: The Complete Guide, vol. 1",
+          "bucket": "grey"
+        },
+        {
+          "author": "Celesian",
+          "source": "Celesian (Pinnacle and Challenge Numbers in Numerology)",
+          "bucket": "grey"
+        },
+        {
+          "author": "netNumerology",
+          "source": "netNumerology (Challenge Numbers)",
+          "bucket": "grey"
+        },
+        {
+          "author": "Yes Astrology",
+          "source": "Yes Astrology (Numerology Pinnacles and Life Challenges)",
           "bucket": "grey"
         }
       ],
@@ -4556,8 +4831,8 @@
           "note": "создана из ответа MiniMax (расширение), S4-3 numerology; текст — наш синтез по тезисам источников"
         },
         {
-          "date": "2026-12-03",
-          "note": "один источник — нужен второй голос"
+          "date": "2026-12-04",
+          "note": "второй и третий голос из ответа MiniMax (доборы): сайты про числа вызовов и вершин (Celesian, netNumerology, Yes Astrology) / зрелости; провенанс grey; текст ячейки не менялся"
         }
       ]
     }
