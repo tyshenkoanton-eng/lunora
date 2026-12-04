@@ -1,6 +1,10 @@
-// Чертёж нумерологии (Ш-04): квадрат Пифагора (психоматрица Александрова) 3×3.
-// Клетка содержит повтор своей цифры по дате рождения; тап по клетке → разбор
-// (ключ numerology.pythagorean.quantity.<цифра>). Клетка nc2 по спеке schools.md.
+import { useState } from 'react'
+
+// Чертёж нумерологии (Ш-04): квадрат Пифагора (психоматрица Александрова) 3×3
+// с кнопками линий (прототип 02-report.html .sqbox): строки — треугольники
+// слева, столбцы — треугольники сверху, диагонали — по углам, остриё в квадрат.
+// Тап по клетке → numerology.pythagorean.quantity.<цифра>; тап по линии →
+// numerology.line.<id> (трактовок линий пока нет — честная заглушка). Спека: клетка nc2.
 
 export interface PythagorasSquare {
   cells?: Record<string, number>
@@ -29,6 +33,57 @@ const SPHERE: Record<number, string> = {
 const GRID: number[] = []
 for (let r = 0; r < 3; r++) {
   for (let c = 0; c < 3; c++) GRID.push(c * 3 + r + 1)
+}
+
+// 8 линий: id ↔ движок LINE_* (§5.4), цифры и имя линии (Александров).
+const COLS: { id: string; label: string }[] = [
+  { id: 'col_1', label: 'Самооценка · 1·2·3' },
+  { id: 'col_2', label: 'Быт · 4·5·6' },
+  { id: 'col_3', label: 'Талант · 7·8·9' },
+]
+const ROWS: { id: string; label: string }[] = [
+  { id: 'row_1', label: 'Целеустремлённость · 1·4·7' },
+  { id: 'row_2', label: 'Семья · 2·5·8' },
+  { id: 'row_3', label: 'Стабильность · 3·6·9' },
+]
+const DIAG_DOWN = { id: 'diag_down', label: 'Духовность · 1·5·9' }
+const DIAG_UP = { id: 'diag_up', label: 'Темперамент · 3·5·7' }
+
+type TriDir = 'down' | 'right' | 'diagDown' | 'diagUp'
+const TRI_POINTS: Record<TriDir, string> = {
+  down: '0,0 14,0 7,11',
+  right: '0,0 0,14 11,7',
+  diagDown: '0,0 12,0 0,12',
+  diagUp: '12,0 12,12 0,0',
+}
+
+function TriBtn({ dir, label, onClick }: { dir: TriDir; label: string; onClick: () => void }) {
+  const [hover, setHover] = useState(false)
+  const vb = dir === 'down' ? '0 0 14 11' : dir === 'right' ? '0 0 11 14' : '0 0 12 12'
+  return (
+    <button
+      type="button"
+      aria-label={label}
+      title={label}
+      onClick={onClick}
+      onMouseEnter={() => setHover(true)}
+      onMouseLeave={() => setHover(false)}
+      onFocus={() => setHover(true)}
+      onBlur={() => setHover(false)}
+      style={{
+        display: 'flex', alignItems: 'center', justifyContent: 'center',
+        width: '100%', height: '100%', padding: 0, border: 'none',
+        background: 'none', cursor: 'pointer', borderRadius: 'var(--radius-sm)',
+      }}
+    >
+      <svg viewBox={vb} style={{ width: '0.9rem', height: '0.9rem', display: 'block' }} aria-hidden>
+        <polygon
+          points={TRI_POINTS[dir]}
+          style={{ fill: hover ? 'var(--color-accent)' : 'var(--color-text-soft)' }}
+        />
+      </svg>
+    </button>
+  )
 }
 
 function Cell({ digit, count, onSelect }: { digit: number; count: number; onSelect: Select }) {
@@ -78,12 +133,43 @@ export function NumeroChart({ data, onSelect }: { data: NumeroData; onSelect: Se
     )
   }
   const counts = sq.cells ?? {}
+  const line = (id: string, label: string) => onSelect(`numerology.line.${id}`, label)
+
   return (
-    <div>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 'var(--space-2)', maxWidth: '20rem', margin: '0 auto' }}>
-        {GRID.map((digit) => (
-          <Cell key={digit} digit={digit} count={Number(counts[String(digit)] ?? 0)} onSelect={onSelect} />
-        ))}
+    <div style={{ maxWidth: '20rem', margin: '0 auto' }}>
+      {/* Сетка-гаттер: угол-диагонали + полоса столбцов сверху, полоса строк слева. */}
+      <div
+        style={{
+          display: 'grid',
+          gridTemplateColumns: 'var(--space-5) 1fr var(--space-5)',
+          gridTemplateRows: 'var(--space-5) 1fr',
+          gap: 'var(--space-2)',
+        }}
+      >
+        {/* угол: диагональ 1·5·9 */}
+        <TriBtn dir="diagDown" label={DIAG_DOWN.label} onClick={() => line(DIAG_DOWN.id, DIAG_DOWN.label)} />
+        {/* верхняя полоса: три столбца */}
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 'var(--space-2)' }}>
+          {COLS.map((c) => (
+            <TriBtn key={c.id} dir="down" label={c.label} onClick={() => line(c.id, c.label)} />
+          ))}
+        </div>
+        {/* угол: диагональ 3·5·7 */}
+        <TriBtn dir="diagUp" label={DIAG_UP.label} onClick={() => line(DIAG_UP.id, DIAG_UP.label)} />
+        {/* левая полоса: три строки */}
+        <div style={{ display: 'grid', gridTemplateRows: 'repeat(3, 1fr)', gap: 'var(--space-2)' }}>
+          {ROWS.map((r) => (
+            <TriBtn key={r.id} dir="right" label={r.label} onClick={() => line(r.id, r.label)} />
+          ))}
+        </div>
+        {/* сам квадрат 3×3 */}
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 'var(--space-2)' }}>
+          {GRID.map((digit) => (
+            <Cell key={digit} digit={digit} count={Number(counts[String(digit)] ?? 0)} onSelect={onSelect} />
+          ))}
+        </div>
+        {/* правый нижний угол пуст */}
+        <div />
       </div>
     </div>
   )
