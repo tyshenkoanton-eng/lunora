@@ -125,6 +125,14 @@ def _sect(sun_lon: float, asc: float) -> str:
     return "дневная" if (sun_lon - asc) % 360.0 > 180.0 else "ночная"
 
 
+def sect_at(dt: datetime, lat: float, lon: float) -> str:
+    """Секта (§3.2) на мгновение `dt` — сигнал устойчивости §4.5. Зависит от Солнца и ASC,
+    поэтому у горизонта (и на высоких широтах с быстрым асцендентом) может смениться в пределах
+    допуска времени — тогда `w.sect` помечается `range` общим механизмом, как и всё остальное."""
+    t = eph.instant(dt if dt.tzinfo else dt.replace(tzinfo=UTC))
+    return _sect(eph.body(t, "sun").lon, eph.angles(t, lat, lon).asc)
+
+
 def _find_house(lon: float, cusps: tuple[float, ...]) -> int:
     for i in range(12):
         a, b = cusps[i], cusps[(i + 1) % 12]

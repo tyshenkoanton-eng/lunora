@@ -158,7 +158,12 @@ def _western(moment: ResolvedMoment, data: BirthData) -> WesternChart:
     sect_row = next((x for x in rows if x.rule.id == "w.sect"), None)
     if sect_row is not None:
         if sect_row.is_computed:
-            sect, sect_stability = sect_row.value, sect_row.stability
+            sect = sect_row.value
+            # M-1 (ревью движка): устойчивость секты — общим механизмом `_stab` (все гипотезы
+            # смещения + бисекция по интервалу), а не по двум краям основной гипотезы. Секта у
+            # горизонта может смениться внутри допуска; тогда `range`, как и у всех сигналов.
+            sect_stability, _ = _stab(
+                moment, lambda dt: western_engine.sect_at(dt, lat, lon), rate=arate)
         else:
             nc["sect"] = sect_row.not_computed
     dignities = [
