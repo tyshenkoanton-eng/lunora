@@ -12534,6 +12534,678 @@
           "note": "один источник — нужен второй голос"
         }
       ]
+    },
+    {
+      "key": "western.node.sign.1",
+      "factor": "Северный узел в Овне",
+      "slice": "node.sign",
+      "text": "Северный узел в Овне: направление роста — самостоятельность. Привычная опора, южный узел в Весах, тянет к зависимости от других и колебаниям. Вам предстоит учиться доверять своим порывам, действовать без страха и находить покой внутри себя, а не только в отношениях.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.1",
+      "factor": "Северный узел в 1-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 1-м доме: направление роста — самостоятельность и уверенное самовыражение. Привычная опора находится в партнёрстве (7-й дом). Вам предстоит действовать по собственной инициативе, слушать внутренний голос и меньше искать одобрения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.2",
+      "factor": "Северный узел в Тельце",
+      "slice": "node.sign",
+      "text": "Северный узел в Тельце: направление роста — устойчивость и опора на собственные ценности. Привычная опора, южный узел в Скорпионе, тянет к напряжённым ситуациям и жизни ради чужих нужд. Вам предстоит определять свою ценность самостоятельно и ценить спокойные периоды без лишних кризисов.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.2",
+      "factor": "Северный узел в 2-м доме",
+      "slice": "node.house",
+      "text": "Северный узел во 2-м доме: направление роста — собственные ценности и ресурсы. Привычная опора, 8-й дом, это чужие кризисы и общие ресурсы. Вам предстоит строить самооценку через собственные усилия и учиться ценить спокойную, предсказуемую жизнь.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.3",
+      "factor": "Северный узел в Близнецах",
+      "slice": "node.sign",
+      "text": "Северный узел в Близнецах: направление роста — любопытство и умение слушать. Привычная опора, южный узел в Стрельце, склоняет к готовым убеждениям и спешке. Вам предстоит собирать факты, видеть обе стороны и вести равный разговор, а не провозглашать истины.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.3",
+      "factor": "Северный узел в 3-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 3-м доме: направление роста — равный диалог и любопытство. Привычная опора, 9-й дом, это готовые убеждения и поучение. Вам предстоит собирать факты, слушать собеседника и видеть обе стороны.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.4",
+      "factor": "Северный узел в Раке",
+      "slice": "node.sign",
+      "text": "Северный узел в Раке: направление роста — чувства, забота и дом. Привычная опора, южный узел в Козероге, это контроль, строгие требования и жизнь по оценке общества. Вам предстоит позволять себе уязвимость, уделять время семье и опираться на внутренний фундамент.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.4",
+      "factor": "Северный узел в 4-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 4-м доме: направление роста — дом, семья и внутренняя основа. Привычная опора, 10-й дом, это статус, контроль и жизнь на виду. Вам предстоит позволить себе уязвимость и выделять время близким.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.5",
+      "factor": "Северный узел в Льве",
+      "slice": "node.sign",
+      "text": "Северный узел во Льве: направление роста — творческое самовыражение и личный путь. Привычная опора, южный узел в Водолее, это растворение в группе и забота о чужом мнении. Вам предстоит смелее проявляться как личность и относиться к людям теплее и ближе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.5",
+      "factor": "Северный узел в 5-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 5-м доме: направление роста — творчество, радость и личный риск. Привычная опора, 11-й дом, это группа и согласие других. Вам предстоит делать шаги по собственным желаниям, не дожидаясь общего одобрения.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.6",
+      "factor": "Северный узел в Деве",
+      "slice": "node.sign",
+      "text": "Северный узел в Деве: направление роста — порядок, повседневные дела и ясные цели. Привычная опора, южный узел в Рыбах, это расплывчатые тревоги и надежда на общий замысел. Вам предстоит создать полезные привычки, устанавливать границы и опираться на практичные системы.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.6",
+      "factor": "Северный узел в 6-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 6-м доме: направление роста — практика, режим и забота о теле. Привычная опора, 12-й дом, это широкие замыслы и растворение в чужих просьбах. Вам предстоит воплощать идеи в расписании, привычках и границах.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.7",
+      "factor": "Северный узел в Весах",
+      "slice": "node.sign",
+      "text": "Северный узел в Весах: направление роста — партнёрство, такт и сотрудничество. Привычная опора, южный узел в Овне, это самостоятельность до отчуждения и порывистость. Вам предстоит учитывать чувства других, слушать обратную связь и вставать на чужое место.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.7",
+      "factor": "Северный узел в 7-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 7-м доме: направление роста — равноправное партнёрство. Привычная опора, 1-й дом, это самостоятельные решения и опора только на себя. Вам предстоит выслушивать партнёра, принимать обратную связь и договариваться.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.8",
+      "factor": "Северный узел в Скорпионе",
+      "slice": "node.sign",
+      "text": "Северный узел в Скорпионе: направление роста — глубина, доверие и готовность меняться. Привычная опора, южный узел в Тельце, это цепляние за вещи, привычки и безопасность. Вам предстоит ослабить хватку, делиться с близкими и принимать перемены.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.8",
+      "factor": "Северный узел в 8-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 8-м доме: направление роста — доверие и общие ресурсы. Привычная опора, 2-й дом, это крепость самостоятельности и контроль над своим. Вам предстоит открываться близости и признавать, что не всё поддаётся вашей воле.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.9",
+      "factor": "Северный узел в Стрельце",
+      "slice": "node.sign",
+      "text": "Северный узел в Стрельце: направление роста — смысл, вера и широкий взгляд. Привычная опора, южный узел в Близнецах, это избыток информации и застревание в деталях. Вам предстоит доверять интуиции, принимать решения и принимать идеи, которые не нужно доказывать.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.9",
+      "factor": "Северный узел в 9-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 9-м доме: направление роста — смысл, вера и широкий взгляд. Привычная опора, 3-й дом, это устоявшиеся мнения и привычные схемы. Вам предстоит выходить за известное, доверять интуиции и искать собственную правду.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.10",
+      "factor": "Северный узел в Козероге",
+      "slice": "node.sign",
+      "text": "Северный узел в Козероге: направление роста — ответственность и зрелое положение в мире. Привычная опора, южный узел в Раке, это привязанность к прошлому и зависимость от других. Вам предстоит брать жизнь в свои руки и сочетать чуткость с ответственностью.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.10",
+      "factor": "Северный узел в 10-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 10-м доме: направление роста — видимый путь, дело и репутация. Привычная опора, 4-й дом, это уход во внутренний круг и привязанность к прошлому. Вам предстоит строить цели по своим ценностям и брать ответственность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.11",
+      "factor": "Северный узел в Водолее",
+      "slice": "node.sign",
+      "text": "Северный узел в Водолее: направление роста — свобода, равенство и участие в общем деле. Привычная опора, южный узел во Льве, это драматичные отношения и желание быть особенным. Вам предстоит давать свободу близким и находить себя в сообществе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.11",
+      "factor": "Северный узел в 11-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 11-м доме: направление роста — участие в общем деле и дружба. Привычная опора, 5-й дом, это драма личных отношений и желание быть в центре. Вам предстоит находить себя в сообществе и давать свободу людям рядом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.sign.12",
+      "factor": "Северный узел в Рыбах",
+      "slice": "node.sign",
+      "text": "Северный узел в Рыбах: направление роста — вера, воображение и сострадание. Привычная опора, южный узел в Деве, это тревога, самокритика и стремление всё проанализировать. Вам предстоит отпускать перфекционизм и доверять большому замыслу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroLibrary",
+          "source": "AstroLibrary: North Node in the Signs",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
+    },
+    {
+      "key": "western.node.house.12",
+      "factor": "Северный узел в 12-м доме",
+      "slice": "node.house",
+      "text": "Северный узел в 12-м доме: направление роста — тишина, воображение и доверие. Привычная опора, 6-й дом, это бесконечная занятость и желание быть полезным. Вам предстоит отказаться от постоянных подтверждений своей ценности и позволить себе покой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "Cafe Astrology",
+          "source": "Cafe Astrology: The Nodes of the Moon",
+          "bucket": "grey"
+        },
+        {
+          "author": "AstroMatrix",
+          "source": "AstroMatrix: North Node in Houses",
+          "bucket": "grey"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "поиск источников: северный узел в знаках и домах; Cafe Astrology (знак и дом), AstroLibrary (знак), AstroMatrix (дом); свой синтез"
+        }
+      ]
     }
   ]
 }
