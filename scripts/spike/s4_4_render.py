@@ -47,17 +47,19 @@ def _print_plan(plan, full: bool = False) -> None:
     print(f"ПЛАН РАЗБОРА · систем: {len(plan.schools_present)} · "
           f"тем: {len(plan.themes)} · факторов: {len(plan.items)}")
     print("=" * 70)
-    print("\n— ЧАСТЬ А. ТЕМЫ (Трактовка Луноры → голоса школ, без техники) —")
+    print("\n— ЧАСТЬ А. ТЕМЫ (Трактовка Луноры → Источники → голоса школ) —")
     for tb in plan.themes:
         print(f"\n### {tb.title} — {tb.subtitle}   ({tb.agreement_label})")
+        print(f"  Трактовка Луноры: ведущая фраза · «{tb.th1}» · «Что мешает»")
+        print("  — Источники —")
         for school, s_items in tb.by_school:
             flag = " [один голос]" if any(i.coverage == "low_coverage" for i in s_items) else ""
             print(f"  [{_SCHOOL_RU[school]}]{flag}")
             if full:
                 for it in s_items:
                     print(f"    {it.text}")
-        if tb.silent:
-            print(f"  молчат: {', '.join(tb.silent)}")
+        for name in tb.silent:
+            print(f"  {name} — молчит. В этой системе нет инструмента для расчёта такой темы.")
 
     print("\n\n— ЧАСТЬ Б. КАК ЭТО ПОСЧИТАНО (чертежи школ + опоры) —")
     for school, art in plan.artifacts:

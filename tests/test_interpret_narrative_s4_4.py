@@ -8,6 +8,7 @@
 import re
 
 from lunora.interpret.narrative import (
+    SILENT_NOTE,
     THEMES,
     build_artifacts,
     build_document_package,
@@ -105,3 +106,25 @@ def test_artifacts_cyrillic_only():
         for ln in lines:
             # только кириллица, цифры и пунктуация — без латиницы
             assert not re.search(r"[A-Za-z]", ln), ln
+
+
+def test_theme_carries_th1_subsection_heading():
+    # Прототип: у «Трактовки Луноры» первая подсекция названа по теме (TH1).
+    for tb in build_plan(CHART, _TABLES).themes:
+        assert tb.th1 and isinstance(tb.th1, str)
+    titles = {tb.title: tb.th1 for tb in build_plan(CHART, _TABLES).themes}
+    if "Характер и внутренний мир" in titles:
+        assert titles["Характер и внутренний мир"] == "Как вы устроены"
+
+
+def test_package_feeds_th1_and_exact_silent_wording():
+    plan = build_plan(CHART, _TABLES)
+    user = next(m["content"] for m in build_document_package(plan) if m["role"] == "user")
+    # заголовок подсекции даётся модели
+    assert "«Что мешает»" in user
+    assert any(tb.th1 in user for tb in plan.themes)
+    # молчащая школа — ровно формулировкой прототипа
+    if any(tb.silent for tb in plan.themes):
+        assert SILENT_NOTE in user
+    # школа Ба-Цзы названа коротко, как в прототипе (SCH_NAME)
+    assert "Китайская астрология" not in user
