@@ -119,6 +119,11 @@ class EssentialDignity:
     stability: str = "stable"
     peregrine: bool = False
     components: dict[str, int] = field(default_factory=dict)
+    # §3.4 (ревью движка m-1): при `range` (секта неизвестна/неустойчива) триплицитет и перегрин
+    # зависят от секты — храним состав обоих вариантов, чтобы не терять разбор достоинств там,
+    # где он неоднозначен. `peregrine` при range = перегрин хотя бы в одной секте.
+    day_components: dict[str, int] = field(default_factory=dict)
+    night_components: dict[str, int] = field(default_factory=dict)
 
 
 @dataclass
