@@ -8980,6 +8980,3479 @@
           "note": "один источник — нужен второй голос"
         }
       ]
+    },
+    {
+      "key": "western.ruler.1.1",
+      "factor": "Управитель первого дома в первом доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 1-м доме. Жизненные силы и самочувствие опираются на ваше «я». Путь чаще складывается удачно, а с противниками вы справляетесь. Напряжение в карте отнимает уверенность, поэтому стоит беречь здоровье и покой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.1.2",
+      "factor": "Управитель первого дома в втором доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 2-м доме. Достаток вы наращиваете собственным трудом и умением. Если планета слаба или под напряжением, возможны тревоги о нехватке денег.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.1.3",
+      "factor": "Управитель первого дома в третьем доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 3-м доме. Жизнь богата поездками, переездами и короткими перемещениями. Вам нужно движение и общение.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.1.4",
+      "factor": "Управитель первого дома в четвёртом доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 4-м доме. Тема дома, земли и семейного наследия занимает вас сильно. С родными стенами связаны опора и наследство.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.1.5",
+      "factor": "Управитель первого дома в пятом доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 5-м доме. В вашей жизни много места для детей, творчества и удовольствий. Вы склонны искать радость и отдавать ей время.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.1.7",
+      "factor": "Управитель первого дома в седьмом доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 7-м доме. Вас заметно определяют отношения с другими людьми, в том числе открытые споры. Порой вы сами становитесь для себя главным противником, если не слышите себя.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.1.8",
+      "factor": "Управитель первого дома в восьмом доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 8-м доме. Важны наследство и общие ресурсы. При напряжении планеты возможны мрачные настроения, тревога и тяжёлые периоды, когда нужна поддержка и внимание к себе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.1.9",
+      "factor": "Управитель первого дома в девятом доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 9-м доме. Вам свойственны вера, поиск смысла и тяга к знаниям. Дальние дороги и чужие страны притягивают, а учёба идёт легко.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.1.10",
+      "factor": "Управитель первого дома в десятом доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 10-м доме. Путь ведёт к известности, продвижению и вниманию влиятельных людей. Профессия занимает видное место в вашей жизни.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.1.11",
+      "factor": "Управитель первого дома в одиннадцатом доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 11-м доме. Друзья и круг единомышленников играют большую роль, и вы получаете от них поддержку. Мечты и планы легче воплощаются вместе с людьми.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.1.12",
+      "factor": "Управитель первого дома в двенадцатом доме",
+      "slice": "ruler.1",
+      "text": "Управитель 1-го дома стоит в 12-м доме. Вам нужно уединение, а временами возможны ощущение скованности и скрытые недоброжелатели. Отчасти трудности могут создаваться собственными поступками, поэтому полезно осознавать свои шаги.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.1",
+      "factor": "Управитель второго дома в первом доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 1-м доме. Деньги приходят легко, благодаря вашей личности и удачному стечению обстоятельств. Если планета под напряжением, возможны крупные потери.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.2",
+      "factor": "Управитель второго дома в втором доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 2-м доме. Доход зарабатывается собственным умением и трудом. Если планета под напряжением, деньги легко уходят и возможны тревоги о нехватке.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.3",
+      "factor": "Управитель второго дома в третьем доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 3-м доме. Доход связан с братьями и сёстрами, поездками и коротким общением. Под напряжением возможны потери из-за ближайших родных и соседей.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.4",
+      "factor": "Управитель второго дома в четвёртом доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 4-м доме. Достаток связан с отцом и родительской семьёй, с домом и землёй.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.5",
+      "factor": "Управитель второго дома в пятом доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 5-м доме. Деньги приходят через игру, риск и развлечения. Здесь важна мера.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.6",
+      "factor": "Управитель второго дома в шестом доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 6-м доме. Доход связан с хозяйством, животными и повседневной работой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.7",
+      "factor": "Управитель второго дома в седьмом доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 7-м доме. Достаток приходит через брак, партнёрство и женщин в вашем окружении.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.8",
+      "factor": "Управитель второго дома в восьмом доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 8-м доме. Деньги связаны с наследством и чужими ресурсами. При напряжении легко тратить лишнее, а при благоприятных условиях возможна выгода от наследства.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.9",
+      "factor": "Управитель второго дома в девятом доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 9-м доме. Доход приходит через торговлю, дальние поездки, связи с другими странами, книги, науку, право или религию.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.10",
+      "factor": "Управитель второго дома в десятом доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 10-м доме. Заработок связан с положением, должностью, торговлей и делом. Репутация приносит деньги.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.11",
+      "factor": "Управитель второго дома в одиннадцатом доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 11-м доме. Достаток приходит через друзей и знакомых. При благоприятных условиях они помогают вам встать на ноги.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.2.12",
+      "factor": "Управитель второго дома в двенадцатом доме",
+      "slice": "ruler.2",
+      "text": "Управитель 2-го дома стоит в 12-м доме. Деньги связаны с крупным хозяйством и вложениями, а также с уединёнными делами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.3.1",
+      "factor": "Управитель третьего дома в первом доме",
+      "slice": "ruler.3",
+      "text": "Управитель 3-го дома стоит в 1-м доме. Вы живёте благополучнее братьев и сестёр или единственный ребёнок в семье. Родные и соседи получают от вас пользу, пока планета не под напряжением.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.3.3",
+      "factor": "Управитель третьего дома в третьем доме",
+      "slice": "ruler.3",
+      "text": "Управитель 3-го дома стоит в 3-м доме. Отношения с братьями и сёстрами тёплые, а поездки удачные.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.3.4",
+      "factor": "Управитель третьего дома в четвёртом доме",
+      "slice": "ruler.3",
+      "text": "Управитель 3-го дома стоит в 4-м доме. Поездки и перемещения приносят выгоду. С ними связано улучшение условий дома.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.1",
+      "factor": "Управитель четвёртого дома в первом доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 1-м доме. Имущество связано с землёй, строительством, хозяйством, недрами. Вы можете стать заметнее братьев и сестёр, если планета не под напряжением.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.2",
+      "factor": "Управитель четвёртого дома в втором доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 2-м доме. Имущество приобретается покупкой, собственными силами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.3",
+      "factor": "Управитель четвёртого дома в третьем доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 3-м доме. Имущество связано с поездками и событиями в жизни братьев и сестёр.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.4",
+      "factor": "Управитель четвёртого дома в четвёртом доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 4-м доме. Складываются хорошее имущество и наследство, а отец долговечен и крепок.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.5",
+      "factor": "Управитель четвёртого дома в пятом доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 5-м доме. Имущество достанется детям. Дом и род продолжаются через следующее поколение.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.6",
+      "factor": "Управитель четвёртого дома в шестом доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 6-м доме. Имущество может быть нажито через заботу о здоровье и врачевание.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.7",
+      "factor": "Управитель четвёртого дома в седьмом доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 7-м доме. Имущество связано с партнёром. При благоприятных условиях вы получаете выгоду от брака, при напряжении возможны потери.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.8",
+      "factor": "Управитель четвёртого дома в восьмом доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 8-м доме. Имущество приходит через дар, наследство или вклад партнёра.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.9",
+      "factor": "Управитель четвёртого дома в девятом доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 9-м доме. Имущество приобретается торговлей, знаниями, наукой или через религиозную среду.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.10",
+      "factor": "Управитель четвёртого дома в десятом доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 10-м доме. Имущество приходит через должность, положение и признание.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.11",
+      "factor": "Управитель четвёртого дома в одиннадцатом доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 11-м доме. Имущество приходит через помощь друзей.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.4.12",
+      "factor": "Управитель четвёртого дома в двенадцатом доме",
+      "slice": "ruler.4",
+      "text": "Управитель 4-го дома стоит в 12-м доме. Имущество связано с крупным хозяйством и уединёнными делами.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.1",
+      "factor": "Управитель пятого дома в первом доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 1-м доме. Дети живые, образованные и привязаны к вам. Вы склонны к творчеству и увлечённо идёте на риск, если планета не под напряжением.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.2",
+      "factor": "Управитель пятого дома в втором доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 2-м доме. Дети достойны и со временем распоряжаются вашим имуществом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.3",
+      "factor": "Управитель пятого дома в третьем доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 3-м доме. У детей много друзей, часто из родни.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.4",
+      "factor": "Управитель пятого дома в четвёртом доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 4-м доме. Вокруг детей возможны недоброжелатели, поэтому им нужны защита и ваше внимание.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.5",
+      "factor": "Управитель пятого дома в пятом доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 5-м доме. Дети крепкие, живые и добродетельные. Тема детей и творчества выражена полно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.6",
+      "factor": "Управитель пятого дома в шестом доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 6-м доме. Дети трудолюбивы, зарабатывают, нередко с помощью подчинённых.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.7",
+      "factor": "Управитель пятого дома в седьмом доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 7-м доме. Дети много путешествуют, но между вами и ими возможны разногласия.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.8",
+      "factor": "Управитель пятого дома в восьмом доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 8-м доме. Дети получат имущество по материнской линии.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.9",
+      "factor": "Управитель пятого дома в девятом доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 9-м доме. Дети любят удовольствия и связаны с дальними дорогами и делом отца.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.10",
+      "factor": "Управитель пятого дома в десятом доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 10-м доме. У детей возможны сложности со здоровьем, и они продолжают дело отца.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.11",
+      "factor": "Управитель пятого дома в одиннадцатом доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 11-м доме. У детей много противников, и они порой вредят самим себе.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.5.12",
+      "factor": "Управитель пятого дома в двенадцатом доме",
+      "slice": "ruler.5",
+      "text": "Управитель 5-го дома стоит в 12-м доме. Детям достанется немало наследств, однако отношения с родителями могут быть напряжёнными.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.6.1",
+      "factor": "Управитель шестого дома в первом доме",
+      "slice": "ruler.6",
+      "text": "Управитель 6-го дома стоит в 1-м доме. Здоровье бывает не очень крепким, особенно в юности. Характер недуга показывают знак шестого дома и планеты в нём. Неупорядоченный образ жизни ослабляет вас.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.6.2",
+      "factor": "Управитель шестого дома в втором доме",
+      "slice": "ruler.6",
+      "text": "Управитель 6-го дома стоит в 2-м доме. Здоровье связано с потерями имущества и заботами о деньгах.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.6.3",
+      "factor": "Управитель шестого дома в третьем доме",
+      "slice": "ruler.6",
+      "text": "Управитель 6-го дома стоит в 3-м доме. Здоровье зависит от поездок и перемещений. Берегите силы в дороге.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.6.6",
+      "factor": "Управитель шестого дома в шестом доме",
+      "slice": "ruler.6",
+      "text": "Управитель 6-го дома стоит в 6-м доме. Тема здоровья и труда выражена сильно. Вы добросовестно относитесь к обязанностям и к помощникам.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.6.7",
+      "factor": "Управитель шестого дома в седьмом доме",
+      "slice": "ruler.6",
+      "text": "Управитель 6-го дома стоит в 7-м доме. Здоровье и покой страдают из-за отношений с партнёрами, возможны ссоры.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.6.8",
+      "factor": "Управитель шестого дома в восьмом доме",
+      "slice": "ruler.6",
+      "text": "Управитель 6-го дома стоит в 8-м доме. Возможны тяжёлые периоды со здоровьем. Могут быть потери в общих деньгах с партнёром, поэтому важны осторожность и порядок в обязательствах.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.6.9",
+      "factor": "Управитель шестого дома в девятом доме",
+      "slice": "ruler.6",
+      "text": "Управитель 6-го дома стоит в 9-м доме. Здоровье зависит от дальних путешествий и поездок по воде. Берегите себя в дороге.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.6.10",
+      "factor": "Управитель шестого дома в десятом доме",
+      "slice": "ruler.6",
+      "text": "Управитель 6-го дома стоит в 10-м доме. Здоровье страдает от тяжёлого труда и служебных нагрузок.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.6.11",
+      "factor": "Управитель шестого дома в одиннадцатом доме",
+      "slice": "ruler.6",
+      "text": "Управитель 6-го дома стоит в 11-м доме. Переживания о потере друга или несбывшихся надеждах отражаются на здоровье.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.6.12",
+      "factor": "Управитель шестого дома в двенадцатом доме",
+      "slice": "ruler.6",
+      "text": "Управитель 6-го дома стоит в 12-м доме. Здоровье связано с тревогами и скрытыми недоброжелателями.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.1",
+      "factor": "Управитель седьмого дома в первом доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 1-м доме. Партнёр вас любит и поддерживает. Вы имеете успех в профессии, а люди вокруг помогают вам в делах.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.2",
+      "factor": "Управитель седьмого дома в втором доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 2-м доме. Партнёр приумножает ваш достаток. Союз заключается скорее по любви, чем по расчёту.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.3",
+      "factor": "Управитель седьмого дома в третьем доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 3-м доме. Партнёр хорошо относится к вашим родным и тянется к дальним краям.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.4",
+      "factor": "Управитель седьмого дома в четвёртом доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 4-м доме. Партнёр уважаем, а имущество приходит через него. Вы склонны продолжать дело отца.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.5",
+      "factor": "Управитель седьмого дома в пятом доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 5-м доме. Партнёр любит ваших детей.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.6",
+      "factor": "Управитель седьмого дома в шестом доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 6-м доме. В отношениях с партнёром возможны трудности, а союз связан с более простой средой или службой. Важно беречь доверие.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.7",
+      "factor": "Управитель седьмого дома в седьмом доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 7-м доме. Тема партнёрства очень заметна и временами тяжела. Тем не менее партнёр может оказаться хорошим человеком.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.8",
+      "factor": "Управитель седьмого дома в восьмом доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 8-м доме. Партнёр состоятелен, а вы можете пользоваться его ресурсами. Возможны хлопоты и споры вокруг наследства.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.9",
+      "factor": "Управитель седьмого дома в девятом доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 9-м доме. Партнёр приходит из другой среды или страны, а знакомство возможно в дороге. Убеждения и вера могут стать причиной споров, зато родня партнёра бывает полезна.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.10",
+      "factor": "Управитель седьмого дома в десятом доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 10-м доме. Партнёр достойный, с положением, и вы получаете от него выгоду. При напряжении возникают споры из-за должности и репутации.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.11",
+      "factor": "Управитель седьмого дома в одиннадцатом доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 11-м доме. Партнёр любит вас и вашу семью.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.7.12",
+      "factor": "Управитель седьмого дома в двенадцатом доме",
+      "slice": "ruler.7",
+      "text": "Управитель 7-го дома стоит в 12-м доме. Партнёр может превратиться в скрытого противника. Берегите себя и доверяйте с осторожностью.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.1",
+      "factor": "Управитель восьмого дома в первом доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 1-м доме. Склонность к мрачным настроениям и унынию, которые нужно осознавать. При этом возможна выгода от наследства и чужих ресурсов.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.2",
+      "factor": "Управитель восьмого дома в втором доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 2-м доме. Деньги связаны с партнёром, возвращением долгов или полученными средствами. Если планета под напряжением, возможно расточительство.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.3",
+      "factor": "Управитель восьмого дома в третьем доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 3-м доме. Возможны сложности и тайные интриги через родных, соседей или посторонних.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.4",
+      "factor": "Управитель восьмого дома в четвёртом доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 4-м доме. Возможны потери имущества и душевная боль. Дом нужно беречь.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.5",
+      "factor": "Управитель восьмого дома в пятом доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 5-м доме. Излишества и невоздержанность вредят. Держите меру в удовольствиях.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.6",
+      "factor": "Управитель восьмого дома в шестом доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 6-м доме. Тема здоровья и кризисов сильна. Берегите себя при болезнях.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.7",
+      "factor": "Управитель восьмого дома в седьмом доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 7-м доме. Партнёр обеспечен, и возможен неожиданный доход через него. Остерегайтесь публичных противников и скорби.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.8",
+      "factor": "Управитель восьмого дома в восьмом доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 8-м доме. Жизнь идёт естественным ходом, без частых болезней, а партнёр обеспечен. Лёгкое недомогание возможно, но серьёзных поводов для тревоги мало.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.9",
+      "factor": "Управитель восьмого дома в девятом доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 9-м доме. Родня партнёра может оспаривать часть имущества и вызывать споры. В дороге по воде берегите себя.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.10",
+      "factor": "Управитель восьмого дома в десятом доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 10-м доме. Возможны резкие повороты в положении и судебные разбирательства. Важны осторожность и соблюдение закона в публичных делах.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.11",
+      "factor": "Управитель восьмого дома в одиннадцатом доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 11-м доме. Возможны интриги мнимых друзей. Доверяйте с проверкой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.8.12",
+      "factor": "Управитель восьмого дома в двенадцатом доме",
+      "slice": "ruler.8",
+      "text": "Управитель 8-го дома стоит в 12-м доме. Возможны козни скрытых недоброжелателей. Осторожность помогает.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.1",
+      "factor": "Управитель девятого дома в первом доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 1-м доме. Вы религиозны или склонны к философии, учёны, любите науку и путешествия. Люди издалека относятся к вам с уважением.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.2",
+      "factor": "Управитель девятого дома в втором доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 2-м доме. Достаток приходит через науку, дальние связи, море и церковь.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.3",
+      "factor": "Управитель девятого дома в третьем доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 3-м доме. Ваши убеждения самостоятельны и отличаются от общепринятых.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.4",
+      "factor": "Управитель девятого дома в четвёртом доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 4-м доме. Выгода приходит через церковь, родню партнёра и деньги из других стран.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.5",
+      "factor": "Управитель девятого дома в пятом доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 5-м доме. Ваше отношение к вере свободно. Дети и их дела могут вести вас в поездки.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.6",
+      "factor": "Управитель девятого дома в шестом доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 6-м доме. Возможно почётное положение при церкви или учебном заведении, но убеждения могут связывать вас.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.7",
+      "factor": "Управитель девятого дома в седьмом доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 7-м доме. Возможны конфликты по вопросам веры, а к церкви вы относитесь настороженно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.8",
+      "factor": "Управитель девятого дома в восьмом доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 8-м доме. Из-за убеждений возможны трудности и давление. Берегите свободу совести.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.9",
+      "factor": "Управитель девятого дома в девятом доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 9-м доме. Хорошие дальние пути, знания и вера. Вы склонны к проповеди, праву, а мечты чаще сбываются.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.10",
+      "factor": "Управитель девятого дома в десятом доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 10-м доме. Знания и вера приносят вам почёт и известность. Дальние поездки приносят уважение, а родня партнёра относится к вам с честью.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.11",
+      "factor": "Управитель девятого дома в одиннадцатом доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 11-м доме. Церковное достоинство и торговля возможны через друга. Однако убеждения могут принести трудности, а помощь приходит от доброжелательных связей.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.9.12",
+      "factor": "Управитель девятого дома в двенадцатом доме",
+      "slice": "ruler.9",
+      "text": "Управитель 9-го дома стоит в 12-м доме. Начало жизни удачнее, а позже растёт число недоброжелателей, нередко из духовенства. Возможны владения при церкви.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.10.1",
+      "factor": "Управитель десятого дома в первом доме",
+      "slice": "ruler.10",
+      "text": "Управитель 10-го дома стоит в 1-м доме. Вас ждёт высокое положение и достоинство, особенно когда планета благоприятна. При напряжении возможны неудачи.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.10.4",
+      "factor": "Управитель десятого дома в четвёртом доме",
+      "slice": "ruler.10",
+      "text": "Управитель 10-го дома стоит в 4-м доме. Профессия связана с землёй, хозяйством, недвижимостью и недрами. Вы получаете выгоду в делах с плодами земли.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.10.6",
+      "factor": "Управитель десятого дома в шестом доме",
+      "slice": "ruler.10",
+      "text": "Управитель 10-го дома стоит в 6-м доме. Положение может быть скромным, а работа однообразной. При благоприятной планете возможны почёт и достаток через службу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.10.7",
+      "factor": "Управитель десятого дома в седьмом доме",
+      "slice": "ruler.10",
+      "text": "Управитель 10-го дома стоит в 7-м доме. Вы получаете выгоду от судебных дел и партнёра, а репутация связана с его окружением. При напряжении партнёры могут вредить.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.10.10",
+      "factor": "Управитель десятого дома в десятом доме",
+      "slice": "ruler.10",
+      "text": "Управитель 10-го дома стоит в 10-м доме. Профессия приносит большую честь, славу и известность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.10.11",
+      "factor": "Управитель десятого дома в одиннадцатом доме",
+      "slice": "ruler.10",
+      "text": "Управитель 10-го дома стоит в 11-м доме. Положение достигается через помощь друга.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.10.12",
+      "factor": "Управитель десятого дома в двенадцатом доме",
+      "slice": "ruler.10",
+      "text": "Управитель 10-го дома стоит в 12-м доме. Вам нужно беречь положение и осмотрительно выбирать доверенных людей, потому что близкие по виду друзья могут оказаться недоброжелателями.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.1",
+      "factor": "Управитель одиннадцатого дома в первом доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 1-м доме. Друзья и знакомые помогают вам справляться с противниками. Надежды сбываются, а дела идут удачно.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.2",
+      "factor": "Управитель одиннадцатого дома в втором доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 2-м доме. Друзья приумножают ваш достаток и помогают встать на ноги. Если планета под напряжением, возможны потери через друзей.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.3",
+      "factor": "Управитель одиннадцатого дома в третьем доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 3-м доме. Друзья связаны с родными, соседями и поездками. При благоприятных условиях родные добиваются успеха и помогают вам.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.4",
+      "factor": "Управитель одиннадцатого дома в четвёртом доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 4-м доме. Друзья связаны с отцом и семьёй.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.5",
+      "factor": "Управитель одиннадцатого дома в пятом доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 5-м доме. Друзья приходят из окружения партнёра.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.6",
+      "factor": "Управитель одиннадцатого дома в шестом доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 6-м доме. Друзья находятся среди подчинённых и помощников.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.7",
+      "factor": "Управитель одиннадцатого дома в седьмом доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 7-м доме. Друг — это партнёр, и союз любящий и счастливый. В молодости возможна нехватка, но к средним годам обстоятельства улучшаются.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.8",
+      "factor": "Управитель одиннадцатого дома в восьмом доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 8-м доме. Друзья связаны с окружением брата или сестры и их помощниками.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.9",
+      "factor": "Управитель одиннадцатого дома в девятом доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 9-м доме. Друзья из духовенства, торговли и искусства. Возможна заметная должность в других странах.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.10",
+      "factor": "Управитель одиннадцатого дома в десятом доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 10-м доме. Друзья влиятельны, и вы можете занять высокое положение. Знакомства с важными людьми становятся опорой.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.11",
+      "factor": "Управитель одиннадцатого дома в одиннадцатом доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 11-м доме. Друзья значительны, а круг единомышленников крепок.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.11.12",
+      "factor": "Управитель одиннадцатого дома в двенадцатом доме",
+      "slice": "ruler.11",
+      "text": "Управитель 11-го дома стоит в 12-м доме. Друзья скрытны. Возможна ненадёжность близких, поэтому дружбу стоит проверять временем.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.1",
+      "factor": "Управитель двенадцатого дома в первом доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 1-м доме. Недоброжелатели находятся среди домашних и близких. Хлопот и тревог бывает много, особенно в юности.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.2",
+      "factor": "Управитель двенадцатого дома в втором доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 2-м доме. Есть те, кто завидует вашему положению и имуществу.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.3",
+      "factor": "Управитель двенадцатого дома в третьем доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 3-м доме. Тайные недоброжелатели находятся среди родни и соседей.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.4",
+      "factor": "Управитель двенадцатого дома в четвёртом доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 4-м доме. Тайные трудности связаны с отцом.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.5",
+      "factor": "Управитель двенадцатого дома в пятом доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 5-м доме. Тайные трудности связаны с детьми.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.6",
+      "factor": "Управитель двенадцатого дома в шестом доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 6-м доме. Тайные недоброжелатели находятся среди слуг и подчинённых.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.7",
+      "factor": "Управитель двенадцатого дома в седьмом доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 7-м доме. Партнёр может обернуться противником, а отношения доставят тревоги. Здесь важны доверие и внимательность.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.8",
+      "factor": "Управитель двенадцатого дома в восьмом доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 8-м доме. Недоброжелатели находятся среди дальней родни.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.9",
+      "factor": "Управитель двенадцатого дома в девятом доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 9-м доме. Скрытые противники есть среди торговцев, иностранцев и духовенства.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.10",
+      "factor": "Управитель двенадцатого дома в десятом доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 10-м доме. Недоброжелатели находятся среди власть имущих.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.11",
+      "factor": "Управитель двенадцатого дома в одиннадцатом доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 11-м доме. Мнимые друзья могут действовать вероломно, а дела не всегда складываются. Бывает уныние и недовольство.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "low_coverage",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "один источник — нужен второй голос"
+        }
+      ]
+    },
+    {
+      "key": "western.ruler.12.12",
+      "factor": "Управитель двенадцатого дома в двенадцатом доме",
+      "slice": "ruler.12",
+      "text": "Управитель 12-го дома стоит в 12-м доме. Сильные скрытые недоброжелатели могут распускать ложные слухи и отравлять жизнь. Нужны осторожность и порядочные союзники.",
+      "tone": "нейтральный",
+      "priority": 1,
+      "status": "draft",
+      "coverage": "ok",
+      "references": [
+        {
+          "author": "L. D. Broughton",
+          "source": "The Elements of Astrology",
+          "bucket": "free"
+        },
+        {
+          "author": "E. Sibly",
+          "source": "A New and Complete Illustration of the Celestial Science of Astrology",
+          "bucket": "free"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "note": "второй прогон MiniMax: управитель дома h1 в доме h2 (любая планета); свой синтез по Сибли и Бротону, смягчена трактовка"
+        }
+      ]
     }
   ]
 }
