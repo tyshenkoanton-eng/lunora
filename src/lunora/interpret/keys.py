@@ -69,6 +69,13 @@ _ASPECT_EN: dict[str, str] = {
     "Тригон": "trine", "Секстиль": "sextile",
 }
 
+# Управитель знака (традиционный, чтобы всегда разрешался в присутствующую планету).
+_WEST_SIGN_RULER: dict[str, str] = {
+    "Овен": "Марс", "Телец": "Венера", "Близнецы": "Меркурий", "Рак": "Луна",
+    "Лев": "Солнце", "Дева": "Меркурий", "Весы": "Венера", "Скорпион": "Марс",
+    "Стрелец": "Юпитер", "Козерог": "Сатурн", "Водолей": "Сатурн", "Рыбы": "Юпитер",
+}
+
 # Слаг типа аспекта → русская подпись (для описания факта без латиницы).
 _ASPECT_RU: dict[str, str] = {
     "conjunction": "соединение", "opposition": "оппозиция", "square": "квадрат",
@@ -176,6 +183,18 @@ def _west_keys(w: dict) -> list[FactorKey]:
         lo, hi = sorted((p1, p2), key=lambda x: _WEST_ASPECT_ORDER.get(x, 99))
         out.append(FactorKey("western", f"western.aspect.{lo}.{hi}.{at}",
                              f"{a['planet1']}–{a['planet2']}: {_ASPECT_RU.get(at, at)}"))
+
+    # Управители домов: управитель знака на куспиде дома N → дом M, где стоит эта планета.
+    ru_house = {ru: (p.get("house_whole") or p.get("house")) for ru, p in by_name.items()}
+    for h in w.get("houses") or []:
+        n = h.get("number")
+        ruler_ru = _WEST_SIGN_RULER.get(h.get("sign", ""))
+        if not n or not ruler_ru:
+            continue
+        m = ru_house.get(ruler_ru)
+        if m:
+            out.append(FactorKey("western", f"western.ruler.{n}.{m}",
+                                 f"управитель {n}-го дома ({ruler_ru}) в {m}-м доме"))
     return out
 
 
@@ -209,6 +228,22 @@ def _vedic_keys(v: dict) -> list[FactorKey]:
         slug = _YOGA_SLUG.get(y.get("name", "")) or _YOGA_SLUG.get(y.get("family", ""))
         if slug:
             out.append(FactorKey("vedic", f"vedic.yoga.{slug}", f"Йога: {y.get('name') or slug}"))
+
+    # Управители бхав: лагна (цельные знаки) → знак бхавы N → его управитель → бхава M.
+    lagna = v.get("lagna_sign")
+    if lagna in _vedic.RASHIS:
+        lagna_i = _vedic.RASHIS.index(lagna)
+        graha_bhava = {
+            p.get("name"): (p.get("house_whole") or p.get("house"))
+            for p in v.get("planets") or []
+        }
+        for n in range(1, 13):
+            sign_i = (lagna_i + n - 1) % 12
+            lord_ru = _vedic.RASHI_LORDS[sign_i]
+            m = graha_bhava.get(lord_ru)
+            if m:
+                out.append(FactorKey("vedic", f"vedic.lord.{n}.{m}",
+                                     f"управитель {n}-й бхавы ({lord_ru}) в {m}-й бхаве"))
     return out
 
 

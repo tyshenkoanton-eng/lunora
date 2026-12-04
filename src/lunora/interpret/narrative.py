@@ -51,6 +51,23 @@ THEMES: tuple[tuple[str, str], ...] = (
 _THEME_ORDER: tuple[str, ...] = tuple(t for t, _ in THEMES)
 
 
+# Дом/бхава → тема (жизненная сфера) по theme-matrix.
+_HOUSE_THEME: dict[int, str] = {
+    1: "Характер и внутренний мир", 2: "Деньги и достаток",
+    3: "Мышление и решения", 4: "Семья и род",
+    5: "Таланты и способности", 6: "Энергия и здоровье",
+    7: "Отношения и любовь", 8: "Кризисы и переломы",
+    9: "Путь и предназначение", 10: "Работа и карьера",
+    11: "Деньги и достаток", 12: "Кризисы и переломы",
+}
+
+
+_WEST_PLANET_SLUGS: frozenset[str] = frozenset({
+    "sun", "moon", "mercury", "venus", "mars",
+    "jupiter", "saturn", "uranus", "neptune", "pluto",
+})
+
+
 def _planet_theme(slug: str) -> str:
     return {
         "sun": "Характер и внутренний мир", "moon": "Характер и внутренний мир",
@@ -65,19 +82,33 @@ def _planet_theme(slug: str) -> str:
 def _theme_of(school: str, key: str) -> str:
     """Тема фактора по матрице theme-matrix (первый проход: по планете/фактору)."""
     p = key.split(".")
+
+    def house_theme(n: str) -> str:
+        return _HOUSE_THEME.get(int(n), "Характер и внутренний мир") if n.isdigit() else \
+            "Характер и внутренний мир"
+
     if school == "western":
+        # По знаку — тема по природе планеты; по дому/управителю — по сфере дома.
         if p[1] == "sign" and len(p) >= 3:
             return _planet_theme(p[2])
+        if p[1] == "ruler" and len(p) >= 3:
+            return house_theme(p[2])           # управитель дома N → сфера дома N
+        if p[1] == "node":
+            return house_theme(p[3]) if p[2] == "house" else "Путь и предназначение"
         if p[1] in ("asc", "aspect"):
             return "Характер и внутренний мир"
         if p[1] == "mc":
             return "Работа и карьера"
-        if p[1] == "node":
-            return "Путь и предназначение"
+        if p[1] in _WEST_PLANET_SLUGS and len(p) >= 3:  # планета в доме → сфера дома
+            return house_theme(p[2])
         return _planet_theme(p[1])
     if school == "vedic":
-        if p[1] in ("rasha", "bhava") and len(p) >= 3:
-            return _planet_theme(p[2])
+        if p[1] == "rasha" and len(p) >= 3:
+            return _planet_theme(p[2])         # граха в раши → природа грахи
+        if p[1] == "bhava" and len(p) >= 4:
+            return house_theme(p[3])           # граха в бхаве → сфера бхавы
+        if p[1] == "lord" and len(p) >= 3:
+            return house_theme(p[2])           # управитель бхавы N → сфера бхавы N
         if p[1] in ("lagna", "nakshatra"):
             return "Характер и внутренний мир"
         if p[1] == "dasha":
