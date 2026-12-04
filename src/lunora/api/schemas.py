@@ -73,3 +73,55 @@ class InterpretationBlock(BaseModel):
 class PortraitResponse(BaseModel):
     blocks: list[InterpretationBlock]
     portrait: str
+
+
+# ── Контракт интерфейса: разбор элемента + инвентарь школы (S5-2) ──────────────
+# Эти эндпоинты отдают ОБОБЩЁННЫЕ трактовки из data/interpretations/<школа>.json
+# (без ПДн, без дословного текста источников). Персональные градусы элемента
+# фронт накладывает отдельно из /api/chart — здесь их нет.
+
+# Состояние разбора — fail-closed (ядро «считаемости»):
+#   interpreted    — ячейка есть, показываем текст;
+#   not_interpreted — элемент посчитан, но трактовки ещё нет (честная заглушка);
+#   not_computed   — движок не посчитал элемент (ставит фронт, сверяя с /chart).
+INTERPRETATION_STATES = ("interpreted", "not_interpreted", "not_computed")
+
+
+class ProvenanceRef(BaseModel):
+    """Провенанс одного голоса — только метаданные, без дословного текста."""
+
+    author: str
+    source: str
+    bucket: str  # free | paid | grey
+
+
+class ElementResponse(BaseModel):
+    school: str
+    key: str
+    state: str  # см. INTERPRETATION_STATES
+    factor: str | None = None
+    slice: str | None = None
+    text: str | None = None
+    tone: str | None = None
+    coverage: str | None = None  # ok | low_coverage
+    status: str | None = None  # draft | review | approved
+    references: list[ProvenanceRef] = Field(default_factory=list)
+    note: str | None = None  # текст честной заглушки при not_interpreted
+
+
+class SliceCount(BaseModel):
+    slice: str
+    count: int
+
+
+class SchoolInventoryResponse(BaseModel):
+    school: str
+    available: bool
+    cells_total: int
+    coverage: dict[str, int]  # {"ok": N, "low_coverage": M}
+    slices: list[SliceCount]
+
+
+class SchoolsResponse(BaseModel):
+    schools: list[str]  # все четыре школы
+    available: list[str]  # у которых уже есть таблица трактовок
