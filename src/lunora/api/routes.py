@@ -31,6 +31,7 @@ from lunora.interpret.portrait import (
     PORTRAIT_SYSTEM_PROMPT,
     build_interpretation_blocks,
     build_portrait_prompt,
+    parse_portrait_response,
 )
 from lunora.llm.client import generate_response
 from lunora.models.chart import CalculationRun, NatalChart
@@ -332,8 +333,9 @@ async def get_portrait(user_id: uuid.UUID, telegram_id: int = Depends(require_te
             {"role": "system", "content": PORTRAIT_SYSTEM_PROMPT},
             {"role": "user", "content": prompt},
         ]
-        portrait = await _call_llm(messages)
-        return PortraitResponse(blocks=blocks, portrait=portrait)
+        raw = await _call_llm(messages)
+        claims, portrait = parse_portrait_response(raw)
+        return PortraitResponse(blocks=blocks, portrait=portrait, claims=claims)
 
 
 @router.get("/geocode", response_model=list[GeoResult])

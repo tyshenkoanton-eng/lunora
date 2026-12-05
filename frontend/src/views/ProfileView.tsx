@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Button, Card, Divider, Skeleton, type SchoolId } from '../ui'
 import { api } from '../hooks/useApi'
 
@@ -84,6 +84,57 @@ const SUN_RU: Record<string, string> = {
 
 interface PortraitData {
   portrait: string
+  claims?: string[]
+}
+
+// Карусель тезисов о человеке (прототип pclaims): один тезис на экране,
+// точки снизу, автосмена каждые 6 с. Автосмена отключается при
+// prefers-reduced-motion и когда тезис один. Точки — кнопки (доступность).
+function ClaimsCarousel({ claims }: { claims: string[] }) {
+  const [i, setI] = useState(0)
+  const reduced = useMemo(
+    () => typeof window !== 'undefined'
+      && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches,
+    [],
+  )
+  useEffect(() => {
+    if (reduced || claims.length < 2) return
+    const t = setInterval(() => setI((p) => (p + 1) % claims.length), 6000)
+    return () => clearInterval(t)
+  }, [reduced, claims.length])
+  const cur = claims[Math.min(i, claims.length - 1)]
+  return (
+    <Card style={{ marginBottom: 'var(--space-5)' }}>
+      <div
+        aria-live="polite"
+        style={{
+          minHeight: 'calc(var(--type-base) * 3.2)',
+          display: 'flex', alignItems: 'center',
+          fontSize: 'calc(var(--type-base) * 1.0625)', lineHeight: 1.45,
+        }}
+      >
+        {cur}
+      </div>
+      {claims.length > 1 && (
+        <div style={{ display: 'flex', gap: 'var(--space-2)', marginTop: 'var(--space-3)' }}>
+          {claims.map((_, n) => (
+            <button
+              key={n}
+              type="button"
+              aria-label={`Тезис ${n + 1} из ${claims.length}`}
+              aria-current={n === i}
+              onClick={() => setI(n)}
+              style={{
+                width: 'var(--space-2)', height: 'var(--space-2)', padding: 0,
+                border: 'none', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
+                background: n === i ? 'var(--color-accent)' : 'var(--color-rule)',
+              }}
+            />
+          ))}
+        </div>
+      )}
+    </Card>
+  )
 }
 
 function ThemeRow({ id, title, q, onClick }: { id: string; title: string; q: string; onClick?: () => void }) {
@@ -261,29 +312,36 @@ export function ProfileView({
 
       <Divider />
 
-      {/* Коротко о вас — синтез Луноры */}
-      <Card style={{ marginBottom: 'var(--space-5)' }}>
-        <div style={{ fontSize: 'calc(var(--type-base) * 0.75)', letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--color-text-soft)', marginBottom: 'var(--space-3)' }}>
-          Коротко о вас
-        </div>
-        {loading ? (
+      {/* Три тезиса о человеке (прототип pclaims). Пока тезисов нет —
+          честный запас: абзац «Коротко о вас» под тем же заголовком. */}
+      {loading ? (
+        <Card style={{ marginBottom: 'var(--space-5)' }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-2)' }}>
             <Skeleton />
             <Skeleton width="90%" />
             <Skeleton width="70%" />
           </div>
-        ) : portrait?.portrait ? (
-          <div style={{ lineHeight: 1.6 }}>
-            {portrait.portrait.split('\n\n').filter(Boolean).map((p, i) => (
-              <p key={i} style={{ margin: i === 0 ? 0 : 'var(--space-3) 0 0' }}>{p}</p>
-            ))}
+        </Card>
+      ) : portrait?.claims && portrait.claims.length > 0 ? (
+        <ClaimsCarousel claims={portrait.claims} />
+      ) : (
+        <Card style={{ marginBottom: 'var(--space-5)' }}>
+          <div style={{ fontSize: 'calc(var(--type-base) * 0.75)', letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--color-text-soft)', marginBottom: 'var(--space-3)' }}>
+            Коротко о вас
           </div>
-        ) : (
-          <p style={{ margin: 0, color: 'var(--color-text-soft)' }}>
-            Портрет собирается по вашей карте. Если он не появился — откройте экран позже.
-          </p>
-        )}
-      </Card>
+          {portrait?.portrait ? (
+            <div style={{ lineHeight: 1.6 }}>
+              {portrait.portrait.split('\n\n').filter(Boolean).map((p, i) => (
+                <p key={i} style={{ margin: i === 0 ? 0 : 'var(--space-3) 0 0' }}>{p}</p>
+              ))}
+            </div>
+          ) : (
+            <p style={{ margin: 0, color: 'var(--color-text-soft)' }}>
+              Портрет собирается по вашей карте. Если он не появился — откройте экран позже.
+            </p>
+          )}
+        </Card>
+      )}
 
       <div style={{ fontSize: 'calc(var(--type-base) * 0.75)', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 700, color: 'var(--color-text-soft)', margin: 'var(--space-6) 0 var(--space-2)' }}>
         Подробно о вас
