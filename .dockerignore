@@ -1,0 +1,16 @@
+# Контекст сборки: не тащим тяжёлое и пересобираемое.
+.git
+.venv
+**/node_modules
+frontend/dist
+# static/ собирается заново в stage 1 (vite) — не копируем закоммиченный билд
+static
+# эфемериды/оракулы качаются в образе (fetch_vendor) — не копируем локальные
+data/vendor/jpl
+data/vendor/jpl-oracle
+# прочее
+**/__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.env
