@@ -396,9 +396,6 @@ export function OnboardFlow({ onComplete }: { onComplete: (data: OnboardResult) 
             )}
           </div>
         </Field>
-        <p style={{ fontSize: fs(0.75), color: 'var(--color-text-soft)', lineHeight: 1.5, margin: 'var(--space-2) 0 0' }}>
-          Нет вашего села или хутора — выберите ближайший город или станицу. На расчёт это почти не влияет: часовой пояс тот же, а координаты рядом.
-        </p>
 
         <div
           role="checkbox" aria-checked={knowAddress} tabIndex={0} onClick={toggleAddr}
