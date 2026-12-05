@@ -9,10 +9,18 @@ import re
 
 from lunora.interpret.narrative import (
     SILENT_NOTE,
+    THEME_SLUGS,
     THEMES,
     build_artifacts,
     build_document_package,
     build_plan,
+    build_theme_package,
+    find_theme,
+    is_medical_theme,
+    parse_theme_response,
+    slug_for_title,
+    theme_digest,
+    title_for_slug,
 )
 from lunora.interpret.tables import available_schools, load_table
 from lunora.llm.pii import find_pii, guard_package
@@ -128,3 +136,77 @@ def test_package_feeds_th1_and_exact_silent_wording():
         assert SILENT_NOTE in user
     # школа Ба-Цзы названа коротко, как в прототипе (SCH_NAME)
     assert "Китайская астрология" not in user
+
+
+# ── S5-6: экран темы (один блок темы для фронта themeScreen) ───────────────────
+
+
+def test_theme_slugs_cover_all_eleven_themes_in_order():
+    # слаги фронта (TORDER) ↔ канонические заголовки THEMES, один в один по порядку.
+    assert [t for _, t in THEME_SLUGS] == [t for t, _ in THEMES]
+    assert title_for_slug("tCharacter") == "Характер и внутренний мир"
+    assert title_for_slug("tCrisis") == "Кризисы и переломы"
+    assert title_for_slug("tNope") is None
+    for slug, title in THEME_SLUGS:
+        assert slug_for_title(title) == slug
+
+
+def test_find_theme_returns_requested_block():
+    plan = build_plan(CHART, _TABLES)
+    title = plan.themes[0].title
+    assert find_theme(plan, title) is plan.themes[0]
+    assert find_theme(plan, "нет такой темы") is None
+
+
+def test_theme_digest_from_cell_and_bounded():
+    plan = build_plan(CHART, _TABLES)
+    for tb in plan.themes:
+        for _school, items in tb.by_school:
+            d = theme_digest(items)
+            assert d  # голос школы непустой
+            # выжимка берётся из текста ведущей ячейки, не выдумывается
+            assert d[:20] in " ".join(items[0].text.split())
+            assert len(d) <= 320
+
+
+def test_theme_digest_cuts_on_sentence_boundary():
+    long = "Первое предложение. " * 30
+    from lunora.interpret.narrative import NarrativeItem
+
+    it = NarrativeItem(
+        school="western", key="western.sun.1", factor="Солнце",
+        text=long, tone="warm", priority=5, coverage="ok", placement="знак",
+    )
+    d = theme_digest((it,), limit=100)
+    assert d.endswith(".") and len(d) <= 100
+
+
+def test_is_medical_theme_only_energy():
+    assert is_medical_theme("Энергия и здоровье")
+    assert not is_medical_theme("Характер и внутренний мир")
+
+
+def test_parse_theme_response_fail_closed():
+    assert parse_theme_response("")["woven"] is False
+    assert parse_theme_response("не json")["woven"] is False
+    assert parse_theme_response("{}")["woven"] is False  # пустой свод → не woven
+    ok = parse_theme_response(
+        '```json\n{"lead":"Вы собранны.","how":"Как.","hinders":"Что мешает.",'
+        '"diverge":"","todo":["Шаг один","Шаг два","Шаг три","лишний"]}\n```'
+    )
+    assert ok["woven"] is True
+    assert ok["lead"] == "Вы собранны."
+    assert ok["todo"] == ["Шаг один", "Шаг два", "Шаг три"]  # не больше трёх
+
+
+def test_theme_package_is_russian_and_pii_safe():
+    plan = build_plan(CHART, _TABLES)
+    tb = plan.themes[0]
+    pkg = build_theme_package(tb)
+    user = next(m["content"] for m in pkg if m["role"] == "user")
+    assert tb.title in user
+    assert tb.th1 in user
+    # просим строгий JSON, на «вы», без техники
+    sys_msg = next(m["content"] for m in pkg if m["role"] == "system")
+    assert "JSON" in sys_msg
+    guard_package(pkg)  # fail-closed: без ПДн

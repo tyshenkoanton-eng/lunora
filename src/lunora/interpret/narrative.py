@@ -379,6 +379,168 @@ def build_plan(
     )
 
 
+# Слаг темы на фронте (TORDER прототипа) → канонический русский заголовок.
+THEME_SLUGS: tuple[tuple[str, str], ...] = (
+    ("tCharacter", "Характер и внутренний мир"),
+    ("tMind", "Мышление и решения"),
+    ("tLove", "Отношения и любовь"),
+    ("tWork", "Работа и карьера"),
+    ("tTalent", "Таланты и способности"),
+    ("tMoney", "Деньги и достаток"),
+    ("tEnergy", "Энергия и здоровье"),
+    ("tFamily", "Семья и род"),
+    ("tPurpose", "Путь и предназначение"),
+    ("tPeriod", "Периоды жизни"),
+    ("tCrisis", "Кризисы и переломы"),
+)
+_SLUG_TO_TITLE: dict[str, str] = dict(THEME_SLUGS)
+_TITLE_TO_SLUG: dict[str, str] = {t: s for s, t in THEME_SLUGS}
+# Тема с медицинским дисклеймером (прототип d.med).
+_MEDICAL_THEME = "Энергия и здоровье"
+
+
+def title_for_slug(slug: str) -> str | None:
+    return _SLUG_TO_TITLE.get(slug)
+
+
+def slug_for_title(title: str) -> str | None:
+    return _TITLE_TO_SLUG.get(title)
+
+
+def find_theme(plan: NarrativePlan, title: str) -> ThemeBlock | None:
+    for tb in plan.themes:
+        if tb.title == title:
+            return tb
+    return None
+
+
+def is_medical_theme(title: str) -> bool:
+    return title == _MEDICAL_THEME
+
+
+def theme_digest(items: tuple[NarrativeItem, ...], limit: int = 300) -> str:
+    """Выжимка голоса школы по теме: текст ведущей ячейки, по целым предложениям.
+
+    Копию текста не плодим (как и чертежи школ — из самой ячейки): берём ячейку
+    наибольшего приоритета и обрезаем по границе предложения, не на полуслове.
+    """
+    if not items:
+        return ""
+    text = " ".join(items[0].text.split())
+    if len(text) <= limit:
+        return text
+    out = ""
+    buf = ""
+    for ch in text:
+        buf += ch
+        if ch in ".!?":
+            if out and len(out) + len(buf) > limit:
+                break
+            out += buf
+            buf = ""
+    return (out or text[:limit]).strip()
+
+
+THEME_SYSTEM_PROMPT = """Ты — Лунора, мудрый и тёплый астролог-рассказчик.
+
+Тебе дан материал по ОДНОЙ теме разбора: готовые трактовки от систем, которые
+имеют инструмент её считать. Собери «Трактовку Луноры» по этой теме.
+
+Верни СТРОГО JSON без обрамления, с ключами:
+{
+  "lead": "одно сильное предметное предложение о сути темы у человека",
+  "how": "абзац: как это устроено в человеке, конкретно (черты, выборы, ситуации)",
+  "hinders": "абзац: где тень, риск, что сбивает",
+  "diverge": "если системы расходятся — абзац про расхождение, иначе пустая строка",
+  "todo": ["2–3 бережных конкретных шага"]
+}
+
+Правила голоса (строго):
+- Только на «вы», никогда на «ты». Пол неизвестен — нейтральные формы без рода.
+- Только русский, кириллицей. Без латиницы.
+- Ничего не выдумывай сверх данных трактовок. Без «предсказаний», «магии», «гарантий».
+- Никаких положений, домов, градусов, столпов, чисел — только смысл.
+- Сводного балла/процента не давай."""
+
+
+def _theme_package_text(tb: ThemeBlock) -> str:
+    lines = [
+        f"ТЕМА: {tb.title} — {tb.subtitle}",
+        f"(согласие школ: {tb.agreement_label}; "
+        f"заголовок подсекции «как устроено»: «{tb.th1}»)\n",
+        "Материал по говорящим системам:",
+    ]
+    for school, s_items in tb.by_school:
+        lines.append(f"\n[{_SCHOOL_RU[school]}]:")
+        for it in s_items:
+            lines.append(f"  - {it.text}")
+    if tb.silent:
+        lines.append("\nМолчат (инструмента по теме нет): " + ", ".join(tb.silent))
+    lines.append("\nСобери JSON «Трактовки Луноры» строго по формату выше.")
+    return "\n".join(lines)
+
+
+def build_theme_package(tb: ThemeBlock) -> list[dict]:
+    return [
+        {"role": "system", "content": THEME_SYSTEM_PROMPT},
+        {"role": "user", "content": _theme_package_text(tb)},
+    ]
+
+
+def parse_theme_response(raw: str) -> dict:
+    """Разобрать JSON ответа модели fail-closed: мусор → woven=False, пустой свод."""
+    import json
+
+    empty = {"lead": "", "how": "", "hinders": "", "diverge": "", "todo": [],
+             "woven": False}
+    if not raw or not raw.strip():
+        return empty
+    s = raw.strip()
+    if s.startswith("```"):
+        s = s.split("\n", 1)[-1] if "\n" in s else s
+        if s.endswith("```"):
+            s = s[: -3]
+        s = s.strip()
+        if s.lower().startswith("json"):
+            s = s[4:].strip()
+    try:
+        data = json.loads(s)
+    except (ValueError, TypeError):
+        return empty
+    if not isinstance(data, dict):
+        return empty
+    lead = str(data.get("lead", "")).strip()
+    how = str(data.get("how", "")).strip()
+    hinders = str(data.get("hinders", "")).strip()
+    diverge = str(data.get("diverge", "")).strip()
+    todo_raw = data.get("todo", [])
+    todo = [str(x).strip() for x in todo_raw if isinstance(x, str) and x.strip()] \
+        if isinstance(todo_raw, list) else []
+    if not (lead or how or hinders):
+        return empty
+    return {"lead": lead, "how": how, "hinders": hinders, "diverge": diverge,
+            "todo": todo[:3], "woven": True}
+
+
+async def render_theme(tb: ThemeBlock, model: str | None = None) -> dict:
+    """«Трактовка Луноры» по одной теме через модель; при сбое — честный пустой свод.
+
+    Голоса школ и молчащие — детерминированы (строятся отдельно из ячеек); здесь
+    только свод. Если модель недоступна/вернула мусор — woven=False, свода нет,
+    экран показывает голоса систем (fail-closed, всегда с содержанием).
+    """
+    from lunora.llm.client import _call_llm
+
+    try:
+        raw = await _call_llm(
+            build_theme_package(tb), model=model or settings.llm_model_document,
+            max_tokens=settings.llm_max_tokens_document,
+        )
+    except Exception:
+        return parse_theme_response("")
+    return parse_theme_response(raw)
+
+
 DOCUMENT_SYSTEM_PROMPT = """Ты — Лунора, мудрый и тёплый астролог-рассказчик.
 
 Тебе дан разбор карты человека, УЖЕ разложенный по темам и школам: по каждой теме —
