@@ -1,31 +1,14 @@
-import httpx
+"""Подбор города — локальный поиск по снимку GeoNames (офлайн, без сети).
 
-NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
-HEADERS = {"User-Agent": "Lunora/0.1 (astro mini-app)"}
+Раньше ходили в живой Nominatim (OSM): мусорные результаты и жёсткий лимит.
+Теперь — `calc.places.search_places` по вендоренному снимку. Функция остаётся
+async для совместимости с вызовом в роуте (сетевого ожидания внутри нет).
+"""
+
+from __future__ import annotations
+
+from lunora.calc.places import search_places
 
 
 async def geocode_city(query: str) -> list[dict]:
-    async with httpx.AsyncClient(timeout=10) as client:
-        resp = await client.get(
-            NOMINATIM_URL,
-            params={
-                "q": query,
-                "format": "jsonv2",
-                "limit": 5,
-                "accept-language": "ru",
-                "featuretype": "city",
-            },
-            headers=HEADERS,
-        )
-        resp.raise_for_status()
-        results = resp.json()
-
-    return [
-        {
-            "name": r.get("display_name", ""),
-            "lat": float(r["lat"]),
-            "lon": float(r["lon"]),
-        }
-        for r in results
-        if "lat" in r and "lon" in r
-    ]
+    return search_places(query)

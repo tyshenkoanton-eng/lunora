@@ -433,7 +433,8 @@ async def geocode(q: str = Query(min_length=2, max_length=200)):
     results = await geocode_city(q)
     out = []
     for r in results:
-        tz = timezone_for(r["lat"], r["lon"])
+        # зона из снимка GeoNames; подстраховка — по полигону (timezonefinder)
+        tz = r.get("timezone") or timezone_for(r["lat"], r["lon"])
         if tz:
             out.append(GeoResult(name=r["name"], lat=r["lat"], lon=r["lon"], timezone=tz))
     return out
