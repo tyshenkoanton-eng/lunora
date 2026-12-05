@@ -73,6 +73,10 @@ class InterpretationBlock(BaseModel):
 class PortraitResponse(BaseModel):
     blocks: list[InterpretationBlock]
     portrait: str
+    # Три коротких тезиса для карусели на экране профиля (прототип pclaims).
+    # Пусто, если модель не вернула их в структурном виде — фронт тогда
+    # показывает цельный абзац portrait.
+    claims: list[str] = []
 
 
 # ── Контракт интерфейса: разбор элемента + инвентарь школы (S5-2) ──────────────

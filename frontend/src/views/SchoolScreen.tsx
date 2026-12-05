@@ -1,3 +1,4 @@
+import type { KeyboardEvent } from 'react'
 import { SchoolChip, type SchoolId } from '../ui'
 import { WesternChart } from './charts/WesternChart'
 import { VedicChart, type VedicData } from './charts/VedicChart'
@@ -6,8 +7,20 @@ import { NumeroChart, type NumeroData } from './charts/NumeroChart'
 import type { ChartPlanet, WesternData } from './charts/types'
 
 const ORDER: SchoolId[] = ['west', 'ved', 'bazi', 'num']
+
+// Клавиатурная доступность кликабельных строк таблиц (WCAG 2.1.1 / 4.1.2):
+// строка объявляется кнопкой и срабатывает по Enter/Space.
+function rowKeyDown(fn: () => void) {
+  return (e: KeyboardEvent) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault()
+      fn()
+    }
+  }
+}
+// Полные названия школ — дословно из прототипа (SCH_NAME/SCHOOLS в 02-report.html).
 const LABEL: Record<SchoolId, string> = {
-  west: 'Западная', ved: 'Ведическая', bazi: 'Ба-Цзы', num: 'Нумерология',
+  west: 'Западная астрология', ved: 'Ведическая астрология', bazi: 'Ба-Цзы', num: 'Нумерология',
 }
 const LEAD: Record<SchoolId, string> = {
   west: 'Круг планет, знаков и домов — от момента и места рождения.',
@@ -66,11 +79,11 @@ export function SchoolScreen({
           fontSize: 'calc(var(--type-base) * 0.875)', marginBottom: 'var(--space-4)',
         }}
       >
-        ‹ К профилю
+        ‹ Назад · Профиль
       </button>
 
       <div style={{ marginBottom: 'var(--space-2)' }}>
-        <SchoolChip school={school} />
+        <SchoolChip school={school} label={LABEL[school]} />
       </div>
       <p style={{ color: 'var(--color-text-soft)', margin: '0 0 var(--space-5)', lineHeight: 1.5 }}>
         {LEAD[school]}
@@ -147,8 +160,13 @@ export function SchoolScreen({
           fontFamily: 'var(--type-family)', fontSize: 'var(--type-base)',
         }}
       >
-        <span>Следующая школа: {LABEL[next]}</span>
-        <span aria-hidden style={{ color: 'var(--color-text-soft)' }}>›</span>
+        <span>
+          <span style={{ display: 'block', fontSize: 'calc(var(--type-base) * 0.75)', letterSpacing: '0.04em', textTransform: 'uppercase', color: 'var(--color-text-soft)' }}>
+            Следующая школа
+          </span>
+          <span style={{ display: 'block', fontWeight: 600 }}>{LABEL[next]}</span>
+        </span>
+        <span aria-hidden style={{ color: 'var(--color-text-soft)' }}>→</span>
       </button>
     </div>
   )
@@ -172,7 +190,11 @@ function PositionsTable({
           return (
             <tr
               key={p.name}
+              role="button"
+              tabIndex={0}
+              aria-label={label}
               onClick={() => onOpenElement('western', `western.${p.name.toLowerCase()}.${house}`, label)}
+              onKeyDown={rowKeyDown(() => onOpenElement('western', `western.${p.name.toLowerCase()}.${house}`, label))}
               style={{ cursor: 'pointer' }}
             >
               <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text)' }}>
@@ -181,7 +203,7 @@ function PositionsTable({
               <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)' }}>
                 {SIGN_RU[p.sign] ?? p.sign} {p.degree_in_sign.toFixed(1)}°
               </td>
-              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right' }}>
+              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right', whiteSpace: 'nowrap' }}>
                 {house ? `${house} дом` : '—'}
               </td>
             </tr>
@@ -213,7 +235,11 @@ function NumbersTable({
         {rows.map((r) => (
           <tr
             key={r.key}
+            role="button"
+            tabIndex={0}
+            aria-label={`${r.title} · ${r.value}`}
             onClick={() => onOpenElement('numerology', r.key, `${r.title} · ${r.value}`)}
+            onKeyDown={rowKeyDown(() => onOpenElement('numerology', r.key, `${r.title} · ${r.value}`))}
             style={{ cursor: 'pointer' }}
           >
             <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text)' }}>
@@ -244,7 +270,11 @@ function DayMasterRow({
     <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 'calc(var(--type-base) * 0.875)' }}>
       <tbody>
         <tr
+          role="button"
+          tabIndex={0}
+          aria-label={label}
           onClick={() => onOpenElement('bazi', `bazi.day_master.${STEM_PINYIN[si]}`, label)}
+          onKeyDown={rowKeyDown(() => onOpenElement('bazi', `bazi.day_master.${STEM_PINYIN[si]}`, label))}
           style={{ cursor: 'pointer' }}
         >
           <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text)' }}>
@@ -277,7 +307,11 @@ function GrahaTable({
           return (
             <tr
               key={p.name}
+              role="button"
+              tabIndex={0}
+              aria-label={label}
               onClick={() => onOpenElement('vedic', `vedic.bhava.${p.name.toLowerCase()}.${house}`, label)}
+              onKeyDown={rowKeyDown(() => onOpenElement('vedic', `vedic.bhava.${p.name.toLowerCase()}.${house}`, label))}
               style={{ cursor: 'pointer' }}
             >
               <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text)' }}>
@@ -286,7 +320,7 @@ function GrahaTable({
               <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)' }}>
                 {SIGN_RU[p.sign] ?? p.sign} {p.degree_in_sign.toFixed(1)}°
               </td>
-              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right' }}>
+              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right', whiteSpace: 'nowrap' }}>
                 {house ? `${house} дом` : '—'}
               </td>
             </tr>
