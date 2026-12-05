@@ -29,6 +29,18 @@ button {
   color: inherit;
 }
 
+/* Видимый фокус для клавиатуры (WCAG 2.4.7) на всех интерактивных элементах,
+   включая кликабельные строки таблиц (role="button"). Только для :focus-visible,
+   чтобы указатель мыши не рисовал обводку. */
+a:focus-visible,
+button:focus-visible,
+[role='button']:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
