@@ -1,22 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Button, Card, Divider, Skeleton, type SchoolId } from '../ui'
 import { api } from '../hooks/useApi'
+import { THEME_LIST } from './themes'
 
 // Порядок тем TORDER (spec/themes.md): им же определяется «Следующая тема».
-// title + q (подпись-вопрос) — дословно из THEMES/TQ прототипа 02-report.html.
-const THEMES: { id: string; title: string; q: string }[] = [
-  { id: 'tCharacter', title: 'Характер и внутренний мир', q: 'Кто вы, когда никто не смотрит' },
-  { id: 'tMind', title: 'Мышление и решения', q: 'Как вы думаете и принимаете решения' },
-  { id: 'tLove', title: 'Отношения и любовь', q: 'Почему с одними легко, а с другими нет' },
-  { id: 'tWork', title: 'Работа и карьера', q: 'Что вам подходит, а что разрушает' },
-  { id: 'tTalent', title: 'Таланты и способности', q: 'Что даётся вам легче, чем другим' },
-  { id: 'tMoney', title: 'Деньги и достаток', q: 'Как вы зарабатываете, тратите и копите' },
-  { id: 'tEnergy', title: 'Энергия и здоровье', q: 'Откуда берутся силы и куда уходят' },
-  { id: 'tFamily', title: 'Семья и род', q: 'Что связывает вас с близкими и родом' },
-  { id: 'tPurpose', title: 'Путь и предназначение', q: 'Куда вы движетесь и зачем' },
-  { id: 'tPeriod', title: 'Периоды жизни', q: 'Какой сейчас период и в чём его особенность' },
-  { id: 'tCrisis', title: 'Кризисы и переломы', q: 'Как вы проходите трудные времена' },
-]
+// Единый список тем — в ./themes (его же читает экран темы).
+const THEMES = THEME_LIST
 
 // Минималистичные иконки тем (одна фигура, линия 1.3, без заливки) — из TICON прототипа.
 const TICON: Record<string, string> = {

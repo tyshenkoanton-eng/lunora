@@ -129,3 +129,42 @@ class SchoolInventoryResponse(BaseModel):
 class SchoolsResponse(BaseModel):
     schools: list[str]  # все четыре школы
     available: list[str]  # у которых уже есть таблица трактовок
+
+
+# ── Экран темы: разбор по одной из 11 тем (S5-6, прототип themeScreen) ──────────
+# Персональный (строится из карты пользователя через narrative.build_plan), поэтому
+# живёт в /api с авторизацией по initData — в отличие от обобщённого /api/i.
+# Голоса школ — реальные тексты ячеек; «Трактовка Луноры» (lead/how/hinders) —
+# свод, который формулирует модель; при недоступности модели — честный свод из
+# тех же ячеек (fail-closed, экран всегда с содержанием).
+
+
+class ThemeSchoolVoice(BaseModel):
+    school: str  # western | vedic | bazi | numerology (для /api/i/element)
+    name: str  # имя школы по-русски
+    text: str  # выжимка голоса школы по теме (из ячеек, твоими словами)
+    element_school: str  # школа для ссылки «Прочитать подробно» (= school)
+    element_key: str  # ключ ведущей ячейки (western.sun.1 и т.п.)
+    element_label: str  # подпись элемента для шапки разбора
+
+
+class ThemeLuna(BaseModel):
+    lead: str = ""  # ведущая фраза «Трактовки Луноры»
+    how: str = ""  # подсекция TH1 (как устроено)
+    hinders: str = ""  # подсекция «Что мешает»
+    diverge: str = ""  # «Где школы расходятся» (пусто → секции нет)
+    woven: bool = False  # True — свод собрала модель; False — честный свод из ячеек
+
+
+class ThemeResponse(BaseModel):
+    slug: str  # tCharacter … tCrisis (как на фронте)
+    title: str
+    subtitle: str
+    th1: str  # заголовок первой подсекции «Трактовки Луноры»
+    state: str  # ready (есть материал) | empty (тему пока не посчитать)
+    luna: ThemeLuna = Field(default_factory=ThemeLuna)
+    schools: list[ThemeSchoolVoice] = Field(default_factory=list)
+    silent: list[str] = Field(default_factory=list)  # имена молчащих школ
+    agreement_label: str = ""
+    todo: list[str] = Field(default_factory=list)  # «Что с этим делать»
+    medical: bool = False  # дисклеймер для темы «Энергия и здоровье»

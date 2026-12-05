@@ -7,14 +7,16 @@ import { ProfileView } from './views/ProfileView'
 import { PlaceholderView } from './views/PlaceholderView'
 import { SchoolScreen } from './views/SchoolScreen'
 import { ElementView } from './views/ElementView'
+import { ThemeScreen } from './views/ThemeScreen'
 import type { TabId, SchoolId } from './ui'
 import { api } from './hooks/useApi'
 
 type Stage = 'welcome' | 'onboard' | 'app'
-type Pushed =
+type View =
   | { type: 'school'; school: SchoolId }
-  | { type: 'element'; fromSchool: SchoolId; apiSchool: string; key: string; label: string }
-  | null
+  | { type: 'theme'; slug: string }
+  | { type: 'element'; apiSchool: string; key: string; label: string; back: View }
+type Pushed = View | null
 
 export default function App() {
   const [stage, setStage] = useState<Stage>('welcome')
@@ -71,12 +73,27 @@ export default function App() {
 
   let content
   if (pushed?.type === 'element') {
+    const back = pushed.back
     content = (
       <ElementView
         school={pushed.apiSchool}
         elementKey={pushed.key}
         label={pushed.label}
-        onBack={() => setPushed({ type: 'school', school: pushed.fromSchool })}
+        onBack={() => setPushed(back)}
+      />
+    )
+  } else if (pushed?.type === 'theme' && userId) {
+    const slug = pushed.slug
+    content = (
+      <ThemeScreen
+        userId={userId}
+        slug={slug}
+        onBack={() => { setPushed(null); setTab('profile') }}
+        onOpenElement={(apiSchool, key, label) =>
+          setPushed({ type: 'element', apiSchool, key, label, back: { type: 'theme', slug } })
+        }
+        onOpenTheme={(s) => setPushed({ type: 'theme', slug: s })}
+        onOpenChat={() => navTab('chat')}
       />
     )
   } else if (pushed?.type === 'school' && chartData) {
@@ -86,7 +103,7 @@ export default function App() {
         school={school}
         chartData={chartData}
         onOpenElement={(apiSchool, key, label) =>
-          setPushed({ type: 'element', fromSchool: school, apiSchool, key, label })
+          setPushed({ type: 'element', apiSchool, key, label, back: { type: 'school', school } })
         }
         onOpenSchool={(s) => setPushed({ type: 'school', school: s })}
         onBack={() => setPushed(null)}
@@ -97,6 +114,7 @@ export default function App() {
       <ProfileView
         userId={userId}
         name={name}
+        onOpenTheme={(s) => setPushed({ type: 'theme', slug: s })}
         onOpenSchool={(s) => setPushed({ type: 'school', school: s })}
       />
     )
@@ -108,11 +126,13 @@ export default function App() {
     content = <PlaceholderView title="Разборы" />
   }
 
-  const scrollKey = pushed
-    ? pushed.type === 'element'
+  const scrollKey = !pushed
+    ? `tab:${tab}`
+    : pushed.type === 'element'
       ? `element:${pushed.apiSchool}:${pushed.key}`
-      : `school:${pushed.school}`
-    : `tab:${tab}`
+      : pushed.type === 'theme'
+        ? `theme:${pushed.slug}`
+        : `school:${pushed.school}`
 
   return (
     <AppShell active={tab} onNav={navTab} badges={{ chat: false, shop: false }} scrollKey={scrollKey}>

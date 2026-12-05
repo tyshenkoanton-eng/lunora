@@ -16,6 +16,9 @@ from lunora.api.schemas import (
     OnboardRequest,
     OnboardResponse,
     PortraitResponse,
+    ThemeLuna,
+    ThemeResponse,
+    ThemeSchoolVoice,
 )
 from lunora.calc.engine import calculate, provenance, resolve_moment
 from lunora.calc.geocode import geocode_city
@@ -27,6 +30,14 @@ from lunora.config import settings
 from lunora.db import async_session
 from lunora.engines.numerology import FullName, NumerologyInputError
 from lunora.engines.numerology import normalize as normalize_name
+from lunora.interpret.narrative import (
+    build_plan,
+    find_theme,
+    is_medical_theme,
+    render_theme,
+    theme_digest,
+    title_for_slug,
+)
 from lunora.interpret.portrait import (
     PORTRAIT_SYSTEM_PROMPT,
     build_interpretation_blocks,
@@ -341,6 +352,80 @@ async def get_portrait(user_id: uuid.UUID, telegram_id: int = Depends(require_te
         raw = await _call_llm(messages)
         claims, portrait = parse_portrait_response(raw)
         return PortraitResponse(blocks=blocks, portrait=portrait, claims=claims)
+
+
+_SCHOOL_RU_UI: dict[str, str] = {
+    "western": "Западная астрология",
+    "vedic": "Ведическая астрология",
+    "bazi": "Ба-Цзы",
+    "numerology": "Нумерология",
+}
+
+
+@router.get("/theme/{user_id}/{slug}", response_model=ThemeResponse)
+async def get_theme(
+    user_id: uuid.UUID, slug: str, telegram_id: int = Depends(require_telegram_id)
+):
+    """Экран разбора по одной теме (прототип themeScreen). Персональный: строит
+    план по карте пользователя, берёт блок темы. Голоса школ — реальные ячейки;
+    «Трактовка Луноры» — свод модели, при сбое честно пустой (fail-closed)."""
+    title = title_for_slug(slug)
+    if title is None:
+        raise HTTPException(404, {"error": "unknown_theme", "message": f"нет темы «{slug}»"})
+
+    async with async_session() as session:
+        await _authorized_user(session, telegram_id, user_id)
+        chart_row = await session.execute(
+            select(NatalChart)
+            .where(NatalChart.user_id == user_id)
+            .order_by(NatalChart.created_at.desc())
+            .limit(1)
+        )
+        chart = chart_row.scalar_one_or_none()
+        if not chart:
+            raise HTTPException(404, "Chart not found")
+
+    chart_data = {
+        "western": chart.western,
+        "vedic": chart.vedic,
+        "chinese": chart.chinese,
+        "numerology": chart.numerology,
+    }
+    plan = build_plan(chart_data)
+    tb = find_theme(plan, title)
+    if tb is None:
+        # тему по карте пока не посчитать (нет ни одной ячейки) — честно пустой экран
+        return ThemeResponse(slug=slug, title=title, subtitle="", th1="", state="empty")
+
+    voices: list[ThemeSchoolVoice] = []
+    for school, s_items in tb.by_school:
+        lead_item = s_items[0]
+        voices.append(ThemeSchoolVoice(
+            school=school,
+            name=_SCHOOL_RU_UI.get(school, school),
+            text=theme_digest(s_items),
+            element_school=school,
+            element_key=lead_item.key,
+            element_label=lead_item.factor,
+        ))
+
+    woven = await render_theme(tb)
+    return ThemeResponse(
+        slug=slug,
+        title=tb.title,
+        subtitle=tb.subtitle,
+        th1=tb.th1,
+        state="ready",
+        luna=ThemeLuna(
+            lead=woven["lead"], how=woven["how"], hinders=woven["hinders"],
+            diverge=woven["diverge"], woven=woven["woven"],
+        ),
+        schools=voices,
+        silent=list(tb.silent),
+        agreement_label=tb.agreement_label,
+        todo=woven["todo"],
+        medical=is_medical_theme(tb.title),
+    )
 
 
 @router.get("/geocode", response_model=list[GeoResult])
