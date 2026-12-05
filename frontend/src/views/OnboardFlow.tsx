@@ -339,11 +339,11 @@ export function OnboardFlow({ onComplete }: { onComplete: (data: OnboardResult) 
           <input style={inputStyle} value={given} placeholder="Введите ваше имя"
             onChange={e => setGiven(e.target.value)} />
         </Field>
-        <Field label="Отчество" hint="Необязательно — с отчеством нумерология подробнее">
+        <Field label="Отчество">
           <input style={inputStyle} value={patronymic} placeholder="Введите ваше отчество"
             onChange={e => setPatronymic(e.target.value)} />
         </Field>
-        <Field label="Фамилия" hint="Необязательно — для родовой линии в нумерологии">
+        <Field label="Фамилия" hint="С фамилией и отчеством нумерология подробнее">
           <input style={inputStyle} value={surname} placeholder="Введите вашу фамилию"
             onChange={e => setSurname(e.target.value)} />
         </Field>
@@ -351,7 +351,6 @@ export function OnboardFlow({ onComplete }: { onComplete: (data: OnboardResult) 
           <Segment ariaLabel="Ваш пол" value={sex} onChange={setSex}
             options={[{ id: 'f', label: 'Женский' }, { id: 'm', label: 'Мужской' }]} />
         </Field>
-        <Body>Пол нужен для расчёта: в Ба-Цзы и ведической школе от него зависит направление жизненных периодов. В текстах он не используется.</Body>
       </Screen>
     )
   }
