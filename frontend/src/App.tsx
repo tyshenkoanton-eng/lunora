@@ -114,8 +114,14 @@ export default function App() {
     content = <PlaceholderView title="Разборы" />
   }
 
+  const scrollKey = pushed
+    ? pushed.type === 'element'
+      ? `element:${pushed.apiSchool}:${pushed.key}`
+      : `school:${pushed.school}`
+    : `tab:${tab}`
+
   return (
-    <AppShell active={tab} onNav={navTab} badges={{ chat: false, shop: false }}>
+    <AppShell active={tab} onNav={navTab} badges={{ chat: false, shop: false }} scrollKey={scrollKey}>
       {content}
     </AppShell>
   )

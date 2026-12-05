@@ -1,21 +1,49 @@
 import { useEffect, useState } from 'react'
-import { Button, Card, Divider, SchoolChip, Skeleton, type SchoolId } from '../ui'
+import { Button, Card, Divider, Skeleton, type SchoolId } from '../ui'
 import { api } from '../hooks/useApi'
 
 // Порядок тем TORDER (spec/themes.md): им же определяется «Следующая тема».
-const THEMES: { id: string; title: string }[] = [
-  { id: 'tCharacter', title: 'Характер и внутренний мир' },
-  { id: 'tMind', title: 'Мышление и решения' },
-  { id: 'tLove', title: 'Отношения и любовь' },
-  { id: 'tWork', title: 'Работа и карьера' },
-  { id: 'tTalent', title: 'Таланты и способности' },
-  { id: 'tMoney', title: 'Деньги и достаток' },
-  { id: 'tEnergy', title: 'Энергия и здоровье' },
-  { id: 'tFamily', title: 'Семья и род' },
-  { id: 'tPurpose', title: 'Путь и предназначение' },
-  { id: 'tPeriod', title: 'Периоды жизни' },
-  { id: 'tCrisis', title: 'Кризисы и переломы' },
+// title + q (подпись-вопрос) — дословно из THEMES/TQ прототипа 02-report.html.
+const THEMES: { id: string; title: string; q: string }[] = [
+  { id: 'tCharacter', title: 'Характер и внутренний мир', q: 'Кто вы, когда никто не смотрит' },
+  { id: 'tMind', title: 'Мышление и решения', q: 'Как вы думаете и принимаете решения' },
+  { id: 'tLove', title: 'Отношения и любовь', q: 'Почему с одними легко, а с другими нет' },
+  { id: 'tWork', title: 'Работа и карьера', q: 'Что вам подходит, а что разрушает' },
+  { id: 'tTalent', title: 'Таланты и способности', q: 'Что даётся вам легче, чем другим' },
+  { id: 'tMoney', title: 'Деньги и достаток', q: 'Как вы зарабатываете, тратите и копите' },
+  { id: 'tEnergy', title: 'Энергия и здоровье', q: 'Откуда берутся силы и куда уходят' },
+  { id: 'tFamily', title: 'Семья и род', q: 'Что связывает вас с близкими и родом' },
+  { id: 'tPurpose', title: 'Путь и предназначение', q: 'Куда вы движетесь и зачем' },
+  { id: 'tPeriod', title: 'Периоды жизни', q: 'Какой сейчас период и в чём его особенность' },
+  { id: 'tCrisis', title: 'Кризисы и переломы', q: 'Как вы проходите трудные времена' },
 ]
+
+// Минималистичные иконки тем (одна фигура, линия 1.3, без заливки) — из TICON прототипа.
+const TICON: Record<string, string> = {
+  tCharacter: 'M10 10m-7.2 0a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0 M10 10m-2.4 0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0',
+  tMind: 'M10 17V11.6 M10 11.6 5.8 7.4M10 11.6l4.2-4.2 M5 6m-1.9 0a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0 M15 6m-1.9 0a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0',
+  tLove: 'M7.4 10m-4.6 0a4.6 4.6 0 1 0 9.2 0a4.6 4.6 0 1 0 -9.2 0 M12.6 10m-4.6 0a4.6 4.6 0 1 0 9.2 0a4.6 4.6 0 1 0 -9.2 0',
+  tWork: 'M2.8 8.2a1.6 1.6 0 0 1 1.6-1.6h11.2a1.6 1.6 0 0 1 1.6 1.6v6.4a1.6 1.6 0 0 1-1.6 1.6H4.4a1.6 1.6 0 0 1-1.6-1.6z M7.6 6.6V5.2a1.4 1.4 0 0 1 1.4-1.4h2a1.4 1.4 0 0 1 1.4 1.4v1.4',
+  tTalent: 'M3.2 5.2h5a2.4 2.4 0 0 1 1.8.8 2.4 2.4 0 0 1 1.8-.8h5v9.6h-5a2.4 2.4 0 0 0-1.8.8 2.4 2.4 0 0 0-1.8-.8h-5z M10 6v9.6',
+  tMoney: 'M10 10m-7.2 0a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0 M10 5.6v8.8M7.8 8.2h3.6a1.8 1.8 0 0 1 0 3.6H8.6',
+  tEnergy: 'M11.4 2.8 4.6 11.2h4.4l-1 6 6.8-8.4h-4.4z',
+  tFamily: 'M10 17.2V9.4M10 9.4 5.6 5.4M10 9.4l4.4-4M10 9.4V3.2',
+  tPurpose: 'M10 10m-7.2 0a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0 M13.2 6.8 11.4 11.4 6.8 13.2 8.6 8.6z',
+  tPeriod: 'M2.8 10h14.4 M7.6 10m-1.8 0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0 M2.8 6.4v7.2M17.2 6.4v7.2',
+  tCrisis: 'M10 2.8 3.4 9.4l3.4 1.2-1.6 6.6 7.2-7.2-3.4-1.2z',
+}
+
+function ThemeIcon({ id }: { id: string }) {
+  return (
+    <svg
+      viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth={1.3}
+      strokeLinecap="round" strokeLinejoin="round" aria-hidden
+      style={{ width: 'var(--space-5)', height: 'var(--space-5)', flexShrink: 0, color: 'var(--color-text-soft)' }}
+    >
+      <path d={TICON[id] ?? ''} />
+    </svg>
+  )
+}
 
 // Названия и подписи школ — дословно из прототипа (SCHOOLS в 02-report.html).
 const SCHOOLS: { id: SchoolId; name: string; blurb: string }[] = [
@@ -58,7 +86,7 @@ interface PortraitData {
   portrait: string
 }
 
-function Row({ title, onClick }: { title: string; onClick?: () => void }) {
+function ThemeRow({ id, title, q, onClick }: { id: string; title: string; q: string; onClick?: () => void }) {
   return (
     <button
       type="button"
@@ -66,10 +94,9 @@ function Row({ title, onClick }: { title: string; onClick?: () => void }) {
       style={{
         display: 'flex',
         alignItems: 'center',
-        justifyContent: 'space-between',
         width: '100%',
         textAlign: 'left',
-        gap: 'var(--space-3)',
+        gap: 'var(--space-4)',
         padding: 'var(--space-4)',
         border: '1px solid var(--color-rule)',
         borderRadius: 'var(--radius-md)',
@@ -77,12 +104,15 @@ function Row({ title, onClick }: { title: string; onClick?: () => void }) {
         color: 'var(--color-text)',
         cursor: 'pointer',
         fontFamily: 'var(--type-family)',
-        fontSize: 'var(--type-base)',
         marginBottom: 'var(--space-3)',
       }}
     >
-      <span>{title}</span>
-      <span aria-hidden style={{ color: 'var(--color-text-soft)' }}>›</span>
+      <ThemeIcon id={id} />
+      <span style={{ flex: 1, minWidth: 0 }}>
+        <span style={{ display: 'block', fontSize: 'var(--type-base)', fontWeight: 600 }}>{title}</span>
+        <span style={{ display: 'block', fontSize: 'calc(var(--type-base) * 0.8125)', color: 'var(--color-text-soft)', marginTop: 'var(--space-1)' }}>{q}</span>
+      </span>
+      <span aria-hidden style={{ color: 'var(--color-text-soft)', flexShrink: 0 }}>›</span>
     </button>
   )
 }
@@ -267,21 +297,20 @@ export function ProfileView({
       {tab === 'themes' ? (
         <div>
           {THEMES.map((t) => (
-            <Row key={t.id} title={t.title} onClick={() => onOpenTheme?.(t.id)} />
+            <ThemeRow key={t.id} id={t.id} title={t.title} q={t.q} onClick={() => onOpenTheme?.(t.id)} />
           ))}
         </div>
       ) : (
         <div>
-          <p style={{ fontSize: 'calc(var(--type-base) * 0.875)', color: 'var(--color-text-soft)', margin: '0 0 var(--space-4)' }}>
-            У каждой школы свой взгляд и свой чертёж — меры школ не складываются в один балл.
-          </p>
           {SCHOOLS.map((s) => (
             <div key={s.id} style={{ marginBottom: 'var(--space-3)' }}>
               <button
                 type="button"
                 onClick={() => onOpenSchool?.(s.id)}
                 style={{
-                  display: 'block',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 'var(--space-4)',
                   width: '100%',
                   textAlign: 'left',
                   padding: 'var(--space-4)',
@@ -292,15 +321,24 @@ export function ProfileView({
                   cursor: 'pointer',
                 }}
               >
-                <div style={{ marginBottom: 'var(--space-2)' }}>
-                  <SchoolChip school={s.id} label={s.name} />
-                </div>
-                <div style={{ fontSize: 'calc(var(--type-base) * 0.875)', color: 'var(--color-text-soft)' }}>
-                  {s.blurb}
-                </div>
+                <span style={{ flex: 1, minWidth: 0 }}>
+                  <span style={{ display: 'block', fontSize: 'var(--type-base)', fontWeight: 600 }}>{s.name}</span>
+                  <span style={{ display: 'block', fontSize: 'calc(var(--type-base) * 0.8125)', color: 'var(--color-text-soft)', marginTop: 'var(--space-1)' }}>
+                    {s.blurb}
+                  </span>
+                </span>
+                <span aria-hidden style={{ color: 'var(--color-text-soft)', flexShrink: 0 }}>›</span>
               </button>
             </div>
           ))}
+          {/* Ориентир по школам — дословно из блока .orient прототипа. */}
+          <div style={{ marginTop: 'var(--space-4)', display: 'flex', flexDirection: 'column', gap: 'var(--space-3)', fontSize: 'calc(var(--type-base) * 0.875)', color: 'var(--color-text-soft)', lineHeight: 1.5 }}>
+            <p style={{ margin: 0 }}>У каждой школы свой взгляд и свой способ расчёта.</p>
+            <p style={{ margin: 0 }}><b style={{ color: 'var(--color-text)' }}>Западная</b> смотрит, где стояли планеты, и раскладывает их по областям жизни. Лучше всего она говорит о характере и отношениях.</p>
+            <p style={{ margin: 0 }}><b style={{ color: 'var(--color-text)' }}>Ведическая</b> берёт те же планеты, но считает от другой точки. Только она делит жизнь на периоды с датами.</p>
+            <p style={{ margin: 0 }}><b style={{ color: 'var(--color-text)' }}>Ба-Цзы</b> планеты не использует совсем. Она смотрит на баланс пяти стихий в момент рождения и говорит о запасе сил и выносливости.</p>
+            <p style={{ margin: 0 }}><b style={{ color: 'var(--color-text)' }}>Нумерология</b> работает не с небом, а с числами даты и имени. Лучше всего ей даются быт, семья и конкретные черты.</p>
+          </div>
         </div>
       )}
 

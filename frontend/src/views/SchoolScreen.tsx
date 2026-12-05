@@ -187,7 +187,7 @@ function PositionsTable({
               <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)' }}>
                 {SIGN_RU[p.sign] ?? p.sign} {p.degree_in_sign.toFixed(1)}°
               </td>
-              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right' }}>
+              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right', whiteSpace: 'nowrap' }}>
                 {house ? `${house} дом` : '—'}
               </td>
             </tr>
@@ -292,7 +292,7 @@ function GrahaTable({
               <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)' }}>
                 {SIGN_RU[p.sign] ?? p.sign} {p.degree_in_sign.toFixed(1)}°
               </td>
-              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right' }}>
+              <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right', whiteSpace: 'nowrap' }}>
                 {house ? `${house} дом` : '—'}
               </td>
             </tr>
