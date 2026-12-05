@@ -96,7 +96,6 @@ export default function App() {
     content = (
       <ProfileView
         userId={userId}
-        chartData={chartData}
         name={name}
         onOpenSchool={(s) => setPushed({ type: 'school', school: s })}
       />
