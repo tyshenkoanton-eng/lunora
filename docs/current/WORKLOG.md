@@ -791,3 +791,8 @@
 - Бэкенд: /api/portrait теперь отдаёт `claims: list[str]` (3 тезиса). Модель просят вернуть строгий JSON {"claims":[3],"portrait":"..."}; `parse_portrait_response` разбирает его fail-closed (не JSON → claims пусты, весь ответ = портрет). PORTRAIT_SYSTEM_PROMPT дополнен требованием трёх тезисов по тем же правилам голоса/152-ФЗ. Тест tests/test_portrait_claims.py (6 кейсов). Приватность-тесты совместимы (portrait при не-JSON = сырой ответ).
 - Фронт: на экране профиля карусель тезисов (ClaimsCarousel) — один тезис, точки-кнопки снизу (aria-label/aria-current), автосмена 6с, отключается при prefers-reduced-motion и при одном тезисе. Нет тезисов → запасной абзац «Коротко о вас». Как в прототипе pclaims (без заголовка над каруселью).
 - Гейты: сторож токенов, tsc, oxlint, сборка, ruff — зелёные; скриншоты карусели сняты.
+
+## G17-S5 — турнкей-деплой на @lunora_ai, 2026-12-05
+- Антон сменил бота на @lunora_ai и просит деплой под ключ.
+- Репозиторий подготовлен: .env.example комментарий токена → @lunora_ai; docker-compose биндит postgres/redis только на 127.0.0.1 (не публиковать БД с дефолтными lunora/lunora на публичном VPS); гайд G17-S5-деплой-staging.md обновлён (бот @lunora_ai, разовая настройка BotFather menu-button, ожидание DNS, заметка по портам БД).
+- Вебхук ставится автоматически при старте (api/app.py lifespan из LUNORA_WEBHOOK_BASE_URL → /webhook). Кнопка «Открыть Lunora» приходит на /start. Меню-кнопка — разово в BotFather.

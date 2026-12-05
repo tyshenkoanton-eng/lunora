@@ -24,7 +24,9 @@ services:
     volumes:
       - pgdata:/var/lib/postgresql/data
     ports:
-      - "5432:5432"
+      # Только localhost: api ходит в БД по внутренней docker-сети, наружу
+      # публиковать порт (с дефолтными lunora/lunora) на публичном VPS нельзя.
+      - "127.0.0.1:5432:5432"
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U lunora"]
       interval: 5s
@@ -35,7 +37,8 @@ services:
   redis:
     image: redis:7-alpine
     ports:
-      - "6379:6379"
+      # Только localhost (как и postgres) — наружу не публикуем.
+      - "127.0.0.1:6379:6379"
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
       interval: 5s
