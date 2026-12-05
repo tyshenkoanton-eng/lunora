@@ -71,17 +71,6 @@ function scopeLine(themes: number): string {
   return `${nw(schools)} школы · ${nw(themes)} тем · ${nw(cells)} ${pluralRazbor(cells)}`
 }
 
-const SUN_SYMBOL: Record<string, string> = {
-  Aries: '♈', Taurus: '♉', Gemini: '♊', Cancer: '♋',
-  Leo: '♌', Virgo: '♍', Libra: '♎', Scorpio: '♏',
-  Sagittarius: '♐', Capricorn: '♑', Aquarius: '♒', Pisces: '♓',
-}
-const SUN_RU: Record<string, string> = {
-  Aries: 'Овне', Taurus: 'Тельце', Gemini: 'Близнецах', Cancer: 'Раке',
-  Leo: 'Льве', Virgo: 'Деве', Libra: 'Весах', Scorpio: 'Скорпионе',
-  Sagittarius: 'Стрельце', Capricorn: 'Козероге', Aquarius: 'Водолее', Pisces: 'Рыбах',
-}
-
 interface PortraitData {
   portrait: string
   claims?: string[]
@@ -220,14 +209,12 @@ function SegTabs({
 
 export function ProfileView({
   userId,
-  chartData,
   name,
   onOpenTheme,
   onOpenSchool,
   onOpenSettings,
 }: {
   userId: string
-  chartData: Record<string, unknown>
   name: string
   onOpenTheme?: (id: string) => void
   onOpenSchool?: (id: SchoolId) => void
@@ -248,15 +235,17 @@ export function ProfileView({
     }
   }, [userId])
 
-  const western = chartData?.western as
-    | { planets?: Array<{ name: string; sign: string }> }
-    | undefined
-  const sun = western?.planets?.find((p) => p.name === 'Sun')
-  const sunSign = sun?.sign ?? ''
+  // Аватар из Telegram — его фото, если доступно (photo_url в initDataUnsafe.user);
+  // иначе нейтральный плейсхолдер с первой буквой имени (НЕ знак зодиака — в прототипе
+  // Л-01 знака в шапке нет).
+  const photoUrl = typeof window !== 'undefined'
+    ? window.Telegram?.WebApp?.initDataUnsafe?.user?.photo_url
+    : undefined
+  const initial = name.trim().charAt(0).toUpperCase() || '☾'
 
   return (
     <div style={{ padding: 'var(--space-5)' }}>
-      {/* Шапка: аватар · имя · шестерёнка */}
+      {/* Шапка: аватар · имя и фамилия · шестерёнка настроек */}
       <header style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-4)' }}>
         <div
           aria-hidden
@@ -265,24 +254,22 @@ export function ProfileView({
             height: 'var(--space-6)',
             borderRadius: 'var(--radius-pill)',
             border: '1px solid var(--color-rule)',
-            background: 'var(--color-surface)',
+            background: photoUrl ? `center / cover no-repeat url("${photoUrl}")` : 'var(--color-accent-bg)',
+            color: 'var(--color-accent)',
+            fontWeight: 600,
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             flexShrink: 0,
+            overflow: 'hidden',
           }}
         >
-          {SUN_SYMBOL[sunSign] ?? '☽'}
+          {photoUrl ? '' : initial}
         </div>
         <div style={{ flex: 1, minWidth: 0 }}>
           <div style={{ fontSize: 'calc(var(--type-base) * var(--type-scale))', fontWeight: 600 }}>
             {name}
           </div>
-          {sunSign && (
-            <div style={{ fontSize: 'calc(var(--type-base) * 0.875)', color: 'var(--color-text-soft)' }}>
-              Солнце в {SUN_RU[sunSign] ?? sunSign}
-            </div>
-          )}
         </div>
         <button
           type="button"
@@ -301,11 +288,13 @@ export function ProfileView({
             fill="none"
             stroke="currentColor"
             strokeWidth={1.6}
+            strokeLinecap="round"
+            strokeLinejoin="round"
             style={{ width: 'var(--space-5)', height: 'var(--space-5)' }}
             aria-hidden
           >
-            <circle cx="12" cy="12" r="3.2" />
-            <path d="M12 2.6v2.2M12 19.2v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" strokeLinecap="round" />
+            <circle cx="12" cy="12" r="3" />
+            <path d="M19.4 13.5a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
           </svg>
         </button>
       </header>
