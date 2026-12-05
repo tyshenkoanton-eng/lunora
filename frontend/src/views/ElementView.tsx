@@ -19,6 +19,13 @@ const BUCKET_RU: Record<string, string> = {
   grey: 'сверка по источнику',
 }
 
+const SCHOOL_RU: Record<string, string> = {
+  western: 'Западная астрология',
+  vedic: 'Ведическая астрология',
+  bazi: 'Ба-Цзы',
+  numerology: 'Нумерология',
+}
+
 /**
  * Разбор одного элемента чертежа (Ш-60…69 / Ш-32–40 / Ш-39 / Ш-34).
  * Тап по элементу всегда отвечает: трактовка или честная заглушка.
@@ -61,7 +68,7 @@ export function ElementView({
           fontSize: 'calc(var(--type-base) * 0.875)', marginBottom: 'var(--space-4)',
         }}
       >
-        ‹ Назад к чертежу
+        ‹ Назад · {SCHOOL_RU[school] ?? 'Чертёж'}
       </button>
 
       <h1 style={{ fontSize: 'calc(var(--type-base) * var(--type-scale))', fontWeight: 600, margin: '0 0 var(--space-4)' }}>

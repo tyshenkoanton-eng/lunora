@@ -6,8 +6,9 @@ import { NumeroChart, type NumeroData } from './charts/NumeroChart'
 import type { ChartPlanet, WesternData } from './charts/types'
 
 const ORDER: SchoolId[] = ['west', 'ved', 'bazi', 'num']
+// Полные названия школ — дословно из прототипа (SCH_NAME/SCHOOLS в 02-report.html).
 const LABEL: Record<SchoolId, string> = {
-  west: 'Западная', ved: 'Ведическая', bazi: 'Ба-Цзы', num: 'Нумерология',
+  west: 'Западная астрология', ved: 'Ведическая астрология', bazi: 'Ба-Цзы', num: 'Нумерология',
 }
 const LEAD: Record<SchoolId, string> = {
   west: 'Круг планет, знаков и домов — от момента и места рождения.',
@@ -66,11 +67,11 @@ export function SchoolScreen({
           fontSize: 'calc(var(--type-base) * 0.875)', marginBottom: 'var(--space-4)',
         }}
       >
-        ‹ К профилю
+        ‹ Назад · Профиль
       </button>
 
       <div style={{ marginBottom: 'var(--space-2)' }}>
-        <SchoolChip school={school} />
+        <SchoolChip school={school} label={LABEL[school]} />
       </div>
       <p style={{ color: 'var(--color-text-soft)', margin: '0 0 var(--space-5)', lineHeight: 1.5 }}>
         {LEAD[school]}
@@ -147,8 +148,13 @@ export function SchoolScreen({
           fontFamily: 'var(--type-family)', fontSize: 'var(--type-base)',
         }}
       >
-        <span>Следующая школа: {LABEL[next]}</span>
-        <span aria-hidden style={{ color: 'var(--color-text-soft)' }}>›</span>
+        <span>
+          <span style={{ display: 'block', fontSize: 'calc(var(--type-base) * 0.75)', letterSpacing: '0.04em', textTransform: 'uppercase', color: 'var(--color-text-soft)' }}>
+            Следующая школа
+          </span>
+          <span style={{ display: 'block', fontWeight: 600 }}>{LABEL[next]}</span>
+        </span>
+        <span aria-hidden style={{ color: 'var(--color-text-soft)' }}>→</span>
       </button>
     </div>
   )

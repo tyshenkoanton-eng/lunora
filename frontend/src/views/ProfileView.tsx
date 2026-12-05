@@ -17,12 +17,31 @@ const THEMES: { id: string; title: string }[] = [
   { id: 'tCrisis', title: 'Кризисы и переломы' },
 ]
 
-const SCHOOLS: { id: SchoolId; blurb: string }[] = [
-  { id: 'west', blurb: 'Характер и психология через планеты, знаки и дома.' },
-  { id: 'ved', blurb: 'Судьба и периоды через накшатры, даши и дома.' },
-  { id: 'bazi', blurb: 'Опора и ресурс через четыре столпа и пять стихий.' },
-  { id: 'num', blurb: 'Числа даты и имени: задачи, циклы, склад характера.' },
+// Названия и подписи школ — дословно из прототипа (SCHOOLS в 02-report.html).
+const SCHOOLS: { id: SchoolId; name: string; blurb: string }[] = [
+  { id: 'west', name: 'Западная астрология', blurb: 'Колесо натальной карты · баллы планет' },
+  { id: 'ved', name: 'Ведическая астрология', blurb: 'Раши-чарта · накшатры · периоды жизни' },
+  { id: 'bazi', name: 'Ба-Цзы', blurb: 'Четыре столпа · баланс пяти стихий' },
+  { id: 'num', name: 'Нумерология', blurb: 'Квадрат Пифагора · числа даты и имени' },
 ]
+
+// Строка объёма — дословно по прототипу (scopeLine в 02-report.html): числа словами.
+const N_NOM: Record<number, string> = {
+  4: 'Четыре', 11: 'одиннадцать', 44: 'сорок четыре',
+}
+function pluralRazbor(n: number): string {
+  const d10 = n % 10
+  const d100 = n % 100
+  if (d10 === 1 && d100 !== 11) return 'разбор'
+  if (d10 >= 2 && d10 <= 4 && (d100 < 10 || d100 >= 20)) return 'разбора'
+  return 'разборов'
+}
+function scopeLine(themes: number): string {
+  const schools = 4
+  const cells = schools * themes
+  const nw = (n: number) => N_NOM[n] ?? String(n)
+  return `${nw(schools)} школы · ${nw(themes)} тем · ${nw(cells)} ${pluralRazbor(cells)}`
+}
 
 const SUN_SYMBOL: Record<string, string> = {
   Aries: '♈', Taurus: '♉', Gemini: '♊', Cancer: '♋',
@@ -236,8 +255,11 @@ export function ProfileView({
         )}
       </Card>
 
-      <div style={{ fontSize: 'calc(var(--type-base) * 0.875)', color: 'var(--color-text-soft)', marginBottom: 'var(--space-4)' }}>
-        Посчитано: 4 школы · {THEMES.length} тем. Темы — про вас целиком и бесплатно.
+      <div style={{ fontSize: 'calc(var(--type-base) * 0.75)', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 700, color: 'var(--color-text-soft)', margin: 'var(--space-6) 0 var(--space-2)' }}>
+        Подробно о вас
+      </div>
+      <div style={{ fontSize: 'calc(var(--type-base) * 0.8125)', color: 'var(--color-text-soft)', marginBottom: 'var(--space-4)' }}>
+        {scopeLine(THEMES.length)}
       </div>
 
       <SegTabs value={tab} onChange={setTab} />
@@ -271,7 +293,7 @@ export function ProfileView({
                 }}
               >
                 <div style={{ marginBottom: 'var(--space-2)' }}>
-                  <SchoolChip school={s.id} />
+                  <SchoolChip school={s.id} label={s.name} />
                 </div>
                 <div style={{ fontSize: 'calc(var(--type-base) * 0.875)', color: 'var(--color-text-soft)' }}>
                   {s.blurb}
