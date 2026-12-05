@@ -36,13 +36,25 @@ sets:
     notes: >-
       GeoNames не версионируется — версия = дата снимка (Last-Modified cities15000.zip:
       2026-11-21 02:49:22 GMT). cities15000 — города от 15 000 жителей и столицы (~33 тыс.),
-      хватает для массовой сверки S1. Справочник мест рантайма (мелкие населённые пункты,
-      русские названия из alternateNames) — отдельное решение, отдельный снимок.
+      хватает для массовой сверки S1 (используется calc.timezone). cities5000 — города и
+      посёлки от 5000 жителей + адм. центры (~70 тыс.) — справочник мест рантайма для
+      подбора города в онбординге (calc.places). places_ru.tsv — предпочтительные русские
+      названия для cities5000 по РФ и странам бывшего СССР, ПРОИЗВОДНЫЙ файл: собран из
+      GeoNames alternatenames скриптом scripts/spike/build_places_ru.py (не докачивается,
+      лежит в git).
     files:
       - path: geonames/cities15000.zip
         url: https://download.geonames.org/export/dump/cities15000.zip
         bytes: 3368987
         sha256: df53bb7aade75a0fa2160a98405e5e1d014fe4c6f4b0db1d6078b9fd7b50486b
+      - path: geonames/cities5000.zip
+        url: https://download.geonames.org/export/dump/cities5000.zip
+        bytes: 5734516
+        sha256: e0421a0e64d0dbb138ae616b874cbd64a0d2c33ca1c6e1ec4a4c3f64c36783f9
+      - path: geonames/places_ru.tsv
+        built_by: scripts/spike/build_places_ru.py
+        bytes: 123072
+        sha256: 49b135cb235d56928508c516c9929c812d4a06620dc383ca50637c388759acf0
       - path: geonames/admin1CodesASCII.txt
         url: https://download.geonames.org/export/dump/admin1CodesASCII.txt
         bytes: 151571
