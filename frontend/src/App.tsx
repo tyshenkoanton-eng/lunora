@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { StarField } from './components/StarField'
 import { WelcomeScreen } from './screens/WelcomeScreen'
-import { OnboardScreen } from './screens/OnboardScreen'
+import { OnboardFlow } from './views/OnboardFlow'
 import { AppShell } from './views/AppShell'
 import { ProfileView } from './views/ProfileView'
 import { PlaceholderView } from './views/PlaceholderView'
@@ -64,12 +64,7 @@ export default function App() {
   }
 
   if (stage === 'onboard') {
-    return (
-      <>
-        <StarField />
-        <OnboardScreen onComplete={handleOnboardComplete} />
-      </>
-    )
+    return <OnboardFlow onComplete={handleOnboardComplete} />
   }
 
   const name = localStorage.getItem('lunora_name') || 'Ваша карта'

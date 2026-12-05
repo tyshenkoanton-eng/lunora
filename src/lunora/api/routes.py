@@ -147,12 +147,17 @@ async def onboard(req: OnboardRequest, telegram_id: int = Depends(require_telegr
         )
         # F04/F09 (В-1): ФИО латиницей/смешанным алфавитом на онбординге — отказ 422, карта
         # не сохраняется (§1.3). Движок вне API (пересчёты) считает контур имени not_computed.
+        # Канон онбординга (Ф-08, F-02): имя обязательно (gate OB.name), а фамилия и
+        # отчество — нет. Пустая фамилия/отчество НЕ блокирует онбординг: именная
+        # нумерология отдаётся движком как not_computed (fail-closed), дата-часть считается.
+        # Латиница/смешанный алфавит ПРЕДОСТАВЛЕННОГО поля — исправимая ошибка ввода → 422.
         try:
             normalize_name(birth.full_name)
             if birth.name_current is not None:
                 normalize_name(birth.name_current)
         except NumerologyInputError as exc:
-            raise HTTPException(422, _name_reject_detail(exc)) from exc
+            if exc.code != "empty_name_part":
+                raise HTTPException(422, _name_reject_detail(exc)) from exc
 
         moment = resolve_moment(birth)
         # §1.4: часы читаются только на границе (здесь), не внутри движка —

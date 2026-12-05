@@ -121,6 +121,24 @@ async def test_v1_latin_name_onboard_rejected_and_chart_not_saved(session_factor
     assert charts == []
 
 
+async def test_optional_surname_does_not_block_onboard(session_factory):
+    # Канон онбординга (Ф-08, F-02): фамилия и отчество необязательны. Онбординг с одним
+    # именем проходит (422 нет), пользователь и карта сохраняются, а именная нумерология
+    # отдаётся как not_computed — дата-часть при этом посчитана.
+    resp = await _onboard(
+        telegram_id=700_100_005,
+        name_birth=NamePayload(surname="", given="Анна", patronymic=None),
+    )
+    assert resp.user_id
+    async with session_factory() as s:
+        user = (await s.execute(select(User).where(User.telegram_id == 700_100_005))).scalar_one()
+        assert user.name_given == "Анна"
+        chart = (await s.execute(select(NatalChart))).scalars().first()
+    nn = chart.numerology["name_numbers"]
+    assert nn["expression"]["value"] is None  # имя не подтверждено → контур имени not_computed
+    assert chart.numerology["life_path"]  # дата-часть посчитана
+
+
 async def test_name_contour_stored_in_chart(session_factory):
     await _onboard(telegram_id=700_100_004,
                               name_birth=NamePayload(surname="Куликов", given="Роман",
