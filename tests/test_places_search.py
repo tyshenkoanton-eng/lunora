@@ -60,6 +60,15 @@ def test_ex_ussr_capitals_in_russian():
         assert r and r[0]["name"].startswith(city), (q, r[:1])
 
 
+def test_yo_normalized_both_ways():
+    # люди набирают «е» вместо «ё» — «Вешенская» должна находить «Вёшенскую»,
+    # и наоборот; в выдаче имя остаётся с «ё»
+    for q in ("Вешенская", "Вёшенская"):
+        r = search_places(q)
+        assert r and r[0]["name"].startswith("Вёшенская"), (q, r[:1])
+    assert search_places("Орел")[0]["name"].startswith("Орёл")
+
+
 def test_geocode_city_wrapper_matches():
     assert asyncio.run(geocode_city("Волг")) == search_places("Волг")
 

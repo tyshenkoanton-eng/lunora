@@ -52,6 +52,12 @@ def _is_cyrillic(s: str) -> bool:
     return any("Ѐ" <= ch <= "ӿ" for ch in s)
 
 
+def _norm(s: str) -> str:
+    """Нормализация ключа поиска: регистр + ё→е (люди набирают «е» вместо «ё»,
+    напр. «Вешенская» должна находить «Вёшенскую»)."""
+    return s.lower().replace("ё", "е")
+
+
 @lru_cache(maxsize=1)
 def _country_names() -> dict[str, str]:
     path = _VENDOR / "countryInfo.txt"
@@ -105,8 +111,8 @@ def _index() -> tuple[list[_City], list[str], list[int]]:
             rec["timezone"], int(rec["population"] or 0),
         ))
         alts = rec["alternatenames"].split(",") if rec["alternatenames"] else []
-        keys = {rec["name"].lower(), rec["asciiname"].lower(), display.lower()}
-        keys.update(a.lower() for a in alts if _is_cyrillic(a))
+        keys = {_norm(rec["name"]), _norm(rec["asciiname"]), _norm(display)}
+        keys.update(_norm(a) for a in alts if _is_cyrillic(a))
         for k in keys:
             if k:
                 pairs.append((k, idx))
@@ -118,7 +124,7 @@ def _index() -> tuple[list[_City], list[str], list[int]]:
 
 def search_places(query: str, limit: int = 6) -> list[dict]:
     """Города по префиксу запроса, по населению сверху. Пусто при коротком запросе."""
-    q = query.strip().lower()
+    q = _norm(query.strip())
     if len(q) < 2:
         return []
     cities, keys, idxs = _index()
