@@ -59,6 +59,16 @@ class GeoResult(BaseModel):
     timezone: str
 
 
+class ReverseGeoResult(BaseModel):
+    """Ответ реверс-геокодинга по точке (пин на карте): ближайший город и пояс.
+    Координаты расчёта — это точка пользователя (lat/lon запроса), не города."""
+
+    timezone: str
+    nearby: str  # имя ближайшего города (для подписи)
+    nearby_country: str
+    distance_km: float
+
+
 class InterpretationBlock(BaseModel):
     planet: str
     planet_ru: str

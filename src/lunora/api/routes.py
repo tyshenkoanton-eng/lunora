@@ -16,12 +16,14 @@ from lunora.api.schemas import (
     OnboardRequest,
     OnboardResponse,
     PortraitResponse,
+    ReverseGeoResult,
     ThemeLuna,
     ThemeResponse,
     ThemeSchoolVoice,
 )
 from lunora.calc.engine import calculate, provenance, resolve_moment
 from lunora.calc.geocode import geocode_city
+from lunora.calc.places import nearest_place
 from lunora.calc.serialize import chart_to_dict
 from lunora.calc.timezone import timezone_for
 from lunora.calc.types import BirthData
@@ -438,3 +440,19 @@ async def geocode(q: str = Query(min_length=2, max_length=200)):
         if tz:
             out.append(GeoResult(name=r["name"], lat=r["lat"], lon=r["lon"], timezone=tz))
     return out
+
+
+@router.get("/geocode/reverse", response_model=ReverseGeoResult)
+async def geocode_reverse(
+    lat: float = Query(ge=-90, le=90), lon: float = Query(ge=-180, le=180)
+):
+    """Точка рождения на карте → ближайший город и часовой пояс. Координаты для
+    расчёта — это сама точка (хранит фронт); здесь только пояс и подпись «рядом»."""
+    p = nearest_place(lat, lon)
+    tz = (p or {}).get("timezone") or timezone_for(lat, lon)
+    if not p or not tz:
+        raise HTTPException(404, {"error": "no_place", "message": "рядом нет города"})
+    return ReverseGeoResult(
+        timezone=tz, nearby=p["name"], nearby_country=p["country"],
+        distance_km=p["distance_km"],
+    )
