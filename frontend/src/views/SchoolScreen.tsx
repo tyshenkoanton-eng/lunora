@@ -2,6 +2,7 @@ import { SchoolChip, type SchoolId } from '../ui'
 import { WesternChart } from './charts/WesternChart'
 import { VedicChart, type VedicData } from './charts/VedicChart'
 import { BaziChart, type BaziData, STEM_CHARS, STEM_RU, STEM_PINYIN } from './charts/BaziChart'
+import { NumeroChart, type NumeroData } from './charts/NumeroChart'
 import type { ChartPlanet, WesternData } from './charts/types'
 
 const ORDER: SchoolId[] = ['west', 'ved', 'bazi', 'num']
@@ -52,6 +53,7 @@ export function SchoolScreen({
   const western = chartData?.western as WesternData | undefined
   const vedic = chartData?.vedic as VedicData | undefined
   const bazi = chartData?.chinese as BaziData | undefined
+  const numero = chartData?.numerology as NumeroData | undefined
 
   return (
     <div style={{ padding: 'var(--space-5)' }}>
@@ -106,6 +108,17 @@ export function SchoolScreen({
             Нажмите столп дня — откроется разбор дневного господина.
           </p>
           <DayMasterRow dayMaster={bazi.day_master} onOpenElement={onOpenElement} />
+        </>
+      ) : school === 'num' && numero ? (
+        <>
+          <NumeroChart
+            data={numero}
+            onSelect={(key, label) => onOpenElement(API_SCHOOL.num, key, label)}
+          />
+          <p style={{ textAlign: 'center', fontSize: 'calc(var(--type-base) * 0.8125)', color: 'var(--color-text-soft)', margin: 'var(--space-4) 0 var(--space-2)' }}>
+            Нажмите клетку — откроется её разбор.
+          </p>
+          <NumbersTable numero={numero} onOpenElement={onOpenElement} />
         </>
       ) : (
         <div
@@ -174,6 +187,43 @@ function PositionsTable({
             </tr>
           )
         })}
+      </tbody>
+    </table>
+  )
+}
+
+function NumbersTable({
+  numero,
+  onOpenElement,
+}: {
+  numero: NumeroData
+  onOpenElement: (apiSchool: string, key: string, label: string) => void
+}) {
+  const rows: { title: string; value?: number; key: string }[] = []
+  if (numero.life_path) {
+    rows.push({ title: 'Жизненный путь', value: numero.life_path, key: `numerology.life_path.${numero.life_path}` })
+  }
+  if (numero.birthday_number) {
+    rows.push({ title: 'Число рождения', value: numero.birthday_number, key: `numerology.birthday.${numero.birthday_number}` })
+  }
+  if (!rows.length) return null
+  return (
+    <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 'calc(var(--type-base) * 0.875)' }}>
+      <tbody>
+        {rows.map((r) => (
+          <tr
+            key={r.key}
+            onClick={() => onOpenElement('numerology', r.key, `${r.title} · ${r.value}`)}
+            style={{ cursor: 'pointer' }}
+          >
+            <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text)' }}>
+              {r.title}
+            </td>
+            <td style={{ padding: 'var(--space-3)', borderBottom: '1px solid var(--color-rule)', color: 'var(--color-text-soft)', textAlign: 'right' }}>
+              {r.value}
+            </td>
+          </tr>
+        ))}
       </tbody>
     </table>
   )

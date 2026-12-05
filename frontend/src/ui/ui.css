@@ -47,9 +47,21 @@
   to { opacity: 1; }
 }
 
+/* Кнопки-треугольники линий квадрата Пифагора: подсветка остриём на ховере */
+.numline-tri polygon {
+  transition: fill var(--motion-duration-fast) var(--motion-ease-standard),
+    stroke var(--motion-duration-fast) var(--motion-ease-standard);
+}
+.numline-tri:hover polygon,
+.numline-tri:focus-visible polygon {
+  fill: var(--color-accent);
+  stroke: var(--color-accent);
+}
+
 /* Доступность: уважать системные режимы */
 @media (prefers-reduced-motion: reduce) {
   .lu-btn { transition: none; }
   .lu-btn:active { transform: none; }
   .lu-skeleton { animation: none; }
+  .numline-tri polygon { transition: none; }
 }
