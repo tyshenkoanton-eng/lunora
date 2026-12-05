@@ -8,7 +8,7 @@
 import asyncio
 
 from lunora.calc.geocode import geocode_city
-from lunora.calc.places import search_places
+from lunora.calc.places import nearest_place, search_places
 
 
 def test_volg_ranks_volgograd_first():
@@ -71,3 +71,26 @@ def test_yo_normalized_both_ways():
 
 def test_geocode_city_wrapper_matches():
     assert asyncio.run(geocode_city("Волг")) == search_places("Волг")
+
+
+# ── Реверс по точке карты (пин → ближайший город + пояс) ───────────────────────
+
+
+def test_nearest_place_returns_city_and_zone():
+    # точка в Москве → Москва, доли км, Europe/Moscow
+    p = nearest_place(55.7522, 37.6156)
+    assert p and p["name"] == "Москва" and p["timezone"] == "Europe/Moscow"
+    assert p["distance_km"] < 2
+
+
+def test_nearest_place_for_small_point_gives_nearby_town_and_right_zone():
+    # глухая точка под Волгоградом → ближайший город в зоне Волгограда
+    p = nearest_place(48.5, 44.6)
+    assert p and p["timezone"] == "Europe/Volgograd"
+    assert p["distance_km"] < 60  # город действительно рядом, не за сотни км
+
+
+def test_nearest_place_distance_is_sane():
+    # координаты самого города → расстояние почти ноль
+    p = nearest_place(55.7522, 37.6156)
+    assert 0 <= p["distance_km"] < 1

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties, KeyboardEvent, ReactNode } from 'react'
 import { Button } from '../ui'
 import { api } from '../hooks/useApi'
+import { MapPicker } from './MapPicker'
 
 // ── Канонический онбординг (spec/onboarding.md, прототип 01-onboarding.html) ───────
 // Четыре шага: ① Имя + пол → ② Место → ③ Дата/время → ④ Согласие → проверка (О-06)
@@ -224,6 +225,8 @@ export function OnboardFlow({ onComplete }: { onComplete: (data: OnboardResult) 
   const [knowAddress, setKnowAddress] = useState(false)
   const [addr, setAddr] = useState('')
   const [addrErr, setAddrErr] = useState(false)
+  const [mapOpen, setMapOpen] = useState(false)
+  const [nearby, setNearby] = useState('')  // подпись «рядом: …» при выборе на карте
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
 
   // Шаг 3 — дата и время
@@ -274,8 +277,20 @@ export function OnboardFlow({ onComplete }: { onComplete: (data: OnboardResult) 
 
   const pickCity = (item: GeoItem) => {
     setCity(item.name); setLat(item.lat); setLon(item.lon); setTz(item.timezone)
-    setSuggestions([])
+    setSuggestions([]); setNearby('')
   }
+
+  // Точка на карте: храним координаты пользователя, ближайший город и пояс — с бэка.
+  const pickOnMap = useCallback((la: number, lo: number) => {
+    setLat(la); setLon(lo); setSuggestions([])
+    api<{ timezone: string; nearby: string; nearby_country: string; distance_km: number }>(
+      `/api/geocode/reverse?lat=${la}&lon=${lo}`,
+    ).then(r => {
+      setTz(r.timezone)
+      setNearby(`${r.nearby}, ${r.nearby_country}`)
+      setCity(`${r.nearby} (точка на карте)`)
+    }).catch(() => { setTz(''); setNearby('') })
+  }, [])
 
   const runOnboard = useCallback(async () => {
     const pad = (v: string) => v.padStart(2, '0')
@@ -396,6 +411,30 @@ export function OnboardFlow({ onComplete }: { onComplete: (data: OnboardResult) 
             )}
           </div>
         </Field>
+
+        <button
+          type="button"
+          onClick={() => setMapOpen(v => !v)}
+          style={{
+            border: 'none', background: 'none', cursor: 'pointer', padding: 0,
+            marginTop: 'var(--space-1)', textAlign: 'left',
+            color: 'var(--color-accent)', fontFamily: 'var(--type-family)',
+            fontSize: fs(0.8125), fontWeight: 600,
+          }}
+        >
+          {mapOpen ? 'Скрыть карту' : 'Не нашли место? Указать на карте'}
+        </button>
+
+        {mapOpen && (
+          <div style={{ marginTop: 'var(--space-3)', display: 'flex', flexDirection: 'column', gap: 'var(--space-2)' }}>
+            <MapPicker lat={lat} lon={lon} onPick={pickOnMap} />
+            <span style={{ fontSize: fs(0.8125), color: 'var(--color-text-soft)', lineHeight: 1.45 }}>
+              {nearby
+                ? `Точка выбрана. Ближайший город: ${nearby}.`
+                : 'Нажмите на карте там, где вы родились.'}
+            </span>
+          </div>
+        )}
 
         <div
           role="checkbox" aria-checked={knowAddress} tabIndex={0} onClick={toggleAddr}

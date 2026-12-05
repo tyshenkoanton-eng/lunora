@@ -153,3 +153,36 @@ def search_places(query: str, limit: int = 6) -> list[dict]:
         if len(out) >= limit:
             break
     return out
+
+
+def nearest_place(lat: float, lon: float) -> dict | None:
+    """Ближайший населённый пункт к точке (пин на карте). Отдаёт его имя, страну,
+    часовой пояс и расстояние в км. Для расчёта фронт хранит точные координаты
+    пользователя — этот ответ нужен лишь для подписи «рядом: …» и для пояса.
+
+    Метрика — равнопромежуточная с поправкой cos φ (на малых расстояниях точна),
+    этого достаточно: ближайший город на масштабах десятков км не перепутать.
+    """
+    import math
+
+    cities, _keys, _idxs = _index()
+    if not cities:
+        return None
+    coslat = math.cos(math.radians(lat))
+    best: _City | None = None
+    best_d2 = float("inf")
+    for c in cities:
+        dlat = c[2] - lat
+        dlon = (c[3] - lon) * coslat
+        d2 = dlat * dlat + dlon * dlon
+        if d2 < best_d2:
+            best_d2 = d2
+            best = c
+    if best is None:
+        return None
+    name, country, clat, clon, tz, _pop = best
+    km = math.sqrt(best_d2) * 111.195  # dlat/dlon уже в градусах; 1° ≈ 111.195 км
+    return {
+        "name": name, "country": country, "lat": clat, "lon": clon,
+        "timezone": tz, "distance_km": round(km, 1),
+    }
